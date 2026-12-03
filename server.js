@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 "use strict";
 
+const fs = require("fs");
 const path = require("path");
 const { spawn } = require("child_process");
 
@@ -10,6 +11,8 @@ const TSSERVER = path.join(ROOT, "runtime-ts", "lib", "tsserver.js");
 const TLS = path.join(ROOT, "node_modules", ".bin", "typescript-language-server");
 const TLS_SCRIPT = path.join(ROOT, "node_modules", "typescript-language-server", "lib", "cli.mjs");
 const PLUGIN_DIR = path.join(RUNTIME, "jsservice", "out", "tsplugins", "node_modules");
+
+fs.mkdirSync(path.join(ROOT, ".data", "hx", "HBuilder X", "newIndexDb"), { recursive: true });
 
 const DEFAULT_INIT_OPTIONS = {
   hostInfo: "neovim",

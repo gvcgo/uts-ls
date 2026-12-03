@@ -8,6 +8,10 @@ Neovim 可用的 uni-app x `.uts` 语言服务器。基于
 
 ```bash
 cd uts-ls
+
+# 首次使用或 runtime/ 不存在时，先解包原始 vsix
+scripts/extract.sh /path/to/dcloud-ide.hbuilderx-language-services-latest.vsix
+
 bun install        # 或 npm install
 ```
 
