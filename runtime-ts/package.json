@@ -1,0 +1,6 @@
+{
+  "name": "uts-ls-tsserver",
+  "version": "5.2.2",
+  "private": true,
+  "main": "lib/tsserver.js"
+}

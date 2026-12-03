@@ -1,0 +1,18 @@
+{
+  "lockfileVersion": 2,
+  "configVersion": 0,
+  "workspaces": {
+    "": {
+      "name": "uts-ls",
+      "dependencies": {
+        "typescript": "5.2.2",
+        "typescript-language-server": "6.1.0",
+      },
+    },
+  },
+  "packages": {
+    "typescript": ["typescript@5.2.2", "https://registry.npmmirror.com/typescript/-/typescript-5.2.2.tgz", { "bin": { "tsc": "bin/tsc", "tsserver": "bin/tsserver" } }, "sha512-mI4WrpHsbCIcwT9cF4FZvr80QUeKvsUsUvKDoR+X/7XHQH98xYD8YHZg7ANtz2GtZt/CBq2QJ0thkGJMHfqc1w=="],
+
+    "typescript-language-server": ["typescript-language-server@6.1.0", "https://registry.npmmirror.com/typescript-language-server/-/typescript-language-server-6.1.0.tgz", { "bin": "lib/cli.mjs" }, "sha512-/O/dr2CbvDS1W9jKJcBQxk4WagUQ97oBb8k/eq9cOslsbtAuC2BDPpkcULxE2SEZiPIJvVNLeNjLZe9hQl1zCQ=="],
+  }
+}

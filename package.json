@@ -1,0 +1,16 @@
+{
+  "name": "uts-ls",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Neovim-ready LSP server for uni-app x (.uts) based on the DCloud language services",
+  "bin": {
+    "uts-ls": "./bin/uts-ls"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "typescript": "5.2.2",
+    "typescript-language-server": "6.1.0"
+  }
+}
