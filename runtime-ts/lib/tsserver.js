@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 "use strict";
 
+const fs = require("fs");
 const path = require("path");
 
 const ROOT = path.resolve(__dirname, "..", "..");
@@ -38,12 +39,25 @@ projectService.getHostPreferences = function () {
   return preferences;
 };
 
-process.argv.push(
-  "--indexServerPipeName", process.env.UTS_LS_INDEX_PIPE || path.join(ROOT, ".data", "index.sock"),
-  "--indexServerType", "main",
+const indexPipe = process.env.UTS_LS_INDEX_PIPE || path.join(ROOT, ".data", "index.sock");
+fs.mkdirSync(path.dirname(indexPipe), { recursive: true });
+const argv = process.argv;
+const serverMode = argv.indexOf("--serverMode");
+// The syntax server answers requests before the semantic server exists. It has
+// no index connection: IndexPipeHandler falls back to on-disk queries for it.
+const isSyntaxServer =
+  argv.includes("--syntaxOnly") ||
+  (serverMode >= 0 && argv[serverMode + 1] === "partialSemantic");
+
+const extraArgs = [
+  "--indexServerPipeName", indexPipe,
+  "--indexServerType", isSyntaxServer ? "syntax" : "main",
   "--vscodeEnvAppData", process.env.UTS_LS_APPDATA || path.join(ROOT, ".data", "hx"),
   "--appVersion", "4.87.0",
   "--clientProcessId", String(process.ppid)
-);
+];
+process.argv.push(...extraArgs);
+// The DCloud plugin reads ts.sys.args, not process.argv.
+if (Array.isArray(ts.sys.args)) ts.sys.args.push(...extraArgs);
 
 require(REAL_TSSERVER);

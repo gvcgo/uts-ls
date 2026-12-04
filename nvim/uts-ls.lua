@@ -6,12 +6,13 @@ local UTS_LS_ROOT = vim.env.UTS_LS_ROOT or vim.fn.expand("~/uts-ls")
 vim.filetype.add({
   extension = {
     uts = "uts",
+    uvue = "uvue",
   },
 })
 
 vim.lsp.config("uts-ls", {
   cmd = { UTS_LS_ROOT .. "/bin/uts-ls" },
-  filetypes = { "uts" },
+  filetypes = { "uts", "uvue" },
   root_markers = { "manifest.json", "pages.json", "tsconfig.json" },
 })
 
