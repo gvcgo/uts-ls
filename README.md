@@ -147,7 +147,7 @@ vim.api.nvim_create_autocmd("FileType", {
 
 - 光标放在 `uni` 上执行 `K`，应显示 `const uni: Uni`；
 - 输入 `uni.` 应出现 API 补全；
-- 语法错误会有诊断提示。
+- 类型/语法错误会有诊断提示（例如 `2322`、`2304`）。
 
 ## 故障排查
 
@@ -166,18 +166,40 @@ vim.api.nvim_create_autocmd("FileType", {
    - 查看当前会使用哪个运行时：`command -v bun`、`command -v node`。
    - 若 bun 版本与依赖不兼容，可临时把 `bun` 从 `PATH` 移除，启动器会回退到 node。
 
-4. **语义诊断为空**
-   - 这是当前已知限制，见下文；补全和悬浮不受影响。
+4. **语义诊断与预期不符**
+   - 确认 `runtime-ts/lib/tsserver.js` 未被覆盖；语义诊断依赖其中的
+     `setDocument` 与 `uniappx.validate.settings` 补丁。
+
+## `.uvue` 现状（结论）
+
+原始插件本身已经实现了 SFC 拆分，不在 Neovim 侧做：
+
+- `vueservice/out/TsServerVuePlugin.js` 根据 `.uvue` 生成虚拟文件：
+  `App.uvue.ts`、`App.uvue.__VLS_template.tsx`、`App.uvue.html`、
+  `App.uvue.0.css`、`__VLS_types.ts` 等。
+- 通过覆写 `languageServiceHost` 的 `getScriptFileNames`、`getScriptSnapshot`、
+  `getScriptVersion`、`getScriptKind`、`fileExists` 把这些虚拟文件接入 tsserver。
+- 每个虚拟文件都有 source map，结果通过 `sourceMap.getSourceRange()` 映射回 `.uvue`。
+- 模板由 `htmlservice` 处理，样式由 `styleservice` 处理，脚本由 DCloud 定制 TypeScript
+  处理；没有独立的 Vue/HTML/CSS server 进程，全部在同一个 tsserver 进程内。
+
+当前 Neovim/TLS 路径能 attach `.uvue`，但诊断和部分位置映射不通。原因不是缺少 SFC 拆分，
+而是 tsserver 集成层没有把虚拟文件完整注册成 `ScriptInfo`、纳入 project 生命周期，
+导致 `geterr`、`quickinfo` 等请求命中不到嵌入文件。
+
+后续两条路线：
+
+1. **推荐**：复用插件现有拆分，只补 tsserver 侧虚拟文件集成
+   （`ScriptInfo` 注册、内容/版本同步、`setDocument` 兼容、诊断触发）。工作量较小。
+2. **不推荐**：在 Neovim 客户端自己拆分 SFC、生成虚拟 TS 并做全部位置映射。
+   等于重写 `vueservice`，工作量大。
 
 ## 已知限制
 
-1. **语义/类型诊断目前为空**。`dcloudio` 插件包装后的 language service 对
-   `getSemanticDiagnostics` 返回空数组；去掉插件时 tsserver 能正常报 `2322`、`2304`。
-   需要继续复刻原 VS Code 客户端打开 `.uts`/虚拟文件的方式，或给插件打补丁。
-2. **`.uvue` 未实现**。整文件会按 TypeScript 解析，模板会报语法错误。需要 SFC 拆分 +
-   虚拟 `.ts` + 位置映射。
-3. **indexservice 未启动**。跨文件索引相关能力可能退化；补全/悬浮不受影响。
-4. **需要 Node 或 Bun 运行时**。
+1. **`.uvue` 诊断/位置映射未完成**。拆分已由插件完成，缺 tsserver 侧虚拟文件集成，
+   见上节。
+2. **indexservice 未启动**。跨文件索引相关能力可能退化；补全/悬浮不受影响。
+3. **需要 Node 或 Bun 运行时**。
 
 ## 目录结构
 
@@ -187,7 +209,7 @@ uts-ls/
 ├── server.js               # LSP 代理：注入初始化参数后转发给 typescript-language-server
 ├── runtime-ts/
 │   ├── package.json        # 让 typescript-language-server 接受 tsserver.path
-│   └── lib/tsserver.js     # 包装 tsserver，补 DCloud 启动参数
+│   └── lib/tsserver.js     # 包装 tsserver：补启动参数、修复语义诊断
 ├── runtime/extension/      # 从 vsix 解出的 DCloud 语言服务（含 builtin-dts）
 ├── nvim/uts-ls.lua         # Neovim 0.11+ 配置示例
 ├── scripts/extract.sh      # 重新解包 vsix
