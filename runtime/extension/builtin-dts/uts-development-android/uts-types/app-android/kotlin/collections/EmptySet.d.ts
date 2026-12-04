@@ -1,0 +1,31 @@
+import Void from '../../java/lang/Void';
+import Iterator from '../../java/util/Iterator';
+import Collection from '../../java/util/Collection';
+import Set from '../../java/util/Set';
+import KMappedMarker from '../../kotlin/jvm/internal/markers/KMappedMarker';
+import Serializable from '../../java/io/Serializable';
+import Object from '../../java/lang/Object';
+import Class from '../../java/lang/Class';
+export default class EmptySet implements Set, Serializable, KMappedMarker {
+    public static class: Class<EmptySet>;
+    public static INSTANCE: EmptySet;
+    public static contains(param0: Void): boolean;
+    public static toString(): string;
+    public static contains(param0: Object): boolean;
+    public static equals(param0: Object | undefined): boolean;
+    public static iterator(): Iterator<any>;
+    public static remove(param0: Object): boolean;
+    public static removeAll(param0: Collection<any>): boolean;
+    public static toArray<T>(param0: Object[]): Object[];
+    public static isEmpty(): boolean;
+    public static containsAll(param0: Collection<any>): boolean;
+    public static add(param0: Void): boolean;
+    public static getSize(): number;
+    public static add(param0: Object): boolean;
+    public static addAll(param0: Collection<any>): boolean;
+    public static size(): number;
+    public static clear(): void;
+    public static retainAll(param0: Collection<any>): boolean;
+    public static toArray(): Object[];
+    public static hashCode(): number;
+}

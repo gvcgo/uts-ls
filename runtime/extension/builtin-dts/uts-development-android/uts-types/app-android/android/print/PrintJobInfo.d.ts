@@ -1,0 +1,34 @@
+import Parcelable from '../../android/os/Parcelable';
+import PrinterId from '../../android/print/PrinterId';
+import Creator from '../../android/os/Parcelable/Creator';
+import PrintJobId from '../../android/print/PrintJobId';
+import PageRange from '../../android/print/PageRange';
+import PrintAttributes from '../../android/print/PrintAttributes';
+import Parcel from '../../android/os/Parcel';
+import Class from '../../java/lang/Class';
+export default class PrintJobInfo implements Parcelable {
+    public static class: Class<PrintJobInfo>;
+    public static STATE_COMPLETED: number;
+    public static STATE_FAILED: number;
+    public static CREATOR: Creator<any>;
+    public static STATE_BLOCKED: number;
+    public static STATE_QUEUED: number;
+    public static STATE_CREATED: number;
+    public static STATE_CANCELED: number;
+    public static STATE_STARTED: number;
+    public constructor();
+    public getCreationTime(): number;
+    public getPrinterId(): PrinterId;
+    public toString(): string;
+    public getLabel(): string;
+    public getCopies(): number;
+    public getAttributes(): PrintAttributes;
+    public describeContents(): number;
+    public getState(): number;
+    public getId(): PrintJobId;
+    public writeToParcel(param0: Parcel, param1: number): void;
+    public getAdvancedStringOption(param0: string): string;
+    public getAdvancedIntOption(param0: string): number;
+    public getPages(): PageRange[];
+    public hasAdvancedOption(param0: string): boolean;
+}

@@ -1,0 +1,37 @@
+import Iterator from '../../../java/util/Iterator';
+import Collection from '../../../java/util/Collection';
+import AbstractQueue from '../../../java/util/AbstractQueue';
+import BlockingQueue from '../../../java/util/concurrent/BlockingQueue';
+import Serializable from '../../../java/io/Serializable';
+import { TimeUnit } from '../../../java/util/concurrent/TimeUnit';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+import Spliterator from '../../../java/util/Spliterator';
+export default class SynchronousQueue<E> extends AbstractQueue implements BlockingQueue, Serializable {
+    public static class: Class<SynchronousQueue<any>>;
+    public constructor(param0: boolean);
+    public constructor();
+    public contains(param0: Object): boolean;
+    public toString(): string;
+    public take(): Object;
+    public drainTo(param0: Collection<any>, param1: number): number;
+    public removeAll(param0: Collection<any>): boolean;
+    public containsAll(param0: Collection<any>): boolean;
+    public spliterator(): Spliterator<any>;
+    public drainTo(param0: Collection<any>): number;
+    public clear(): void;
+    public retainAll(param0: Collection<any>): boolean;
+    public iterator(): Iterator<any>;
+    public remove(param0: Object): boolean;
+    public toArray<T>(param0: Object[]): Object[];
+    public remainingCapacity(): number;
+    public offer(param0: Object): boolean;
+    public isEmpty(): boolean;
+    public peek(): Object;
+    public poll(param0: number, param1: TimeUnit): Object;
+    public offer(param0: Object, param1: number, param2: TimeUnit): boolean;
+    public size(): number;
+    public put(param0: Object): void;
+    public toArray(): Object[];
+    public poll(): Object;
+}

@@ -1,0 +1,1976 @@
+{
+  "name": "picker",
+  "description": {
+    "value": "从底部弹起的滚动选择器，现支持五种选择器，通过mode来区分，分别是普通选择器，多列选择器，时间选择器，日期选择器，省市区选择器，默认是普通选择器。",
+    "kind": "markdown"
+  },
+  "uniPlatform": {
+    "app": {
+      "android": {
+        "osVer": "5.0",
+        "uniVer": "√",
+        "unixVer": "x"
+      },
+      "ios": {
+        "osVer": "10.0",
+        "uniVer": "√",
+        "unixVer": "x"
+      },
+      "harmony": {
+        "osVer": "3.0",
+        "uniVer": "4.23",
+        "unixVer": "4.61"
+      }
+    },
+    "mp": {
+      "weixin": {
+        "hostVer": "√",
+        "uniVer": "√",
+        "unixVer": "4.41"
+      },
+      "alipay": {
+        "hostVer": "√",
+        "uniVer": "√",
+        "unixVer": "x"
+      },
+      "baidu": {
+        "hostVer": "√",
+        "uniVer": "√",
+        "unixVer": "x"
+      },
+      "toutiao": {
+        "hostVer": "√",
+        "uniVer": "√",
+        "unixVer": "x"
+      },
+      "lark": {
+        "hostVer": "√",
+        "uniVer": "√",
+        "unixVer": "x"
+      },
+      "qq": {
+        "hostVer": "√",
+        "uniVer": "√",
+        "unixVer": "x"
+      },
+      "kuaishou": {
+        "hostVer": "√",
+        "uniVer": "√",
+        "unixVer": "x"
+      },
+      "jd": {
+        "hostVer": "√",
+        "uniVer": "√",
+        "unixVer": "x"
+      }
+    },
+    "web": {
+      "uniVer": "√",
+      "unixVer": "4.0"
+    }
+  },
+  "attributes": [
+    {
+      "name": "disabled",
+      "description": {
+        "value": "是否禁用",
+        "kind": "markdown"
+      },
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "√",
+            "unixVer": "3.9"
+          },
+          "ios": {
+            "osVer": "10.0",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "harmony": {
+            "osVer": "3.0",
+            "uniVer": "4.23",
+            "unixVer": "4.61"
+          }
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "4.41"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          }
+        },
+        "web": {
+          "uniVer": "√",
+          "unixVer": "4.0"
+        }
+      },
+      "type": "boolean"
+    },
+    {
+      "name": "mode",
+      "description": {
+        "value": "选择器类型",
+        "kind": "markdown"
+      },
+      "values": [
+        {
+          "name": "selector",
+          "description": "普通选择器",
+          "uniPlatform": {
+            "app": {
+              "android": {
+                "osVer": "-",
+                "uniVer": "-",
+                "unixVer": "-"
+              },
+              "ios": {
+                "osVer": "-",
+                "uniVer": "-",
+                "unixVer": "-"
+              },
+              "harmony": {
+                "osVer": "3.0",
+                "uniVer": "4.23",
+                "unixVer": "4.61"
+              }
+            },
+            "mp": {
+              "weixin": {
+                "hostVer": "1.0.0+",
+                "uniVer": "√",
+                "unixVer": "4.41"
+              },
+              "alipay": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "baidu": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "toutiao": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "lark": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "qq": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "kuaishou": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "jd": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              }
+            },
+            "web": {
+              "uniVer": "-",
+              "unixVer": "-"
+            }
+          }
+        },
+        {
+          "name": "multiSelector",
+          "description": "多列选择器",
+          "uniPlatform": {
+            "app": {
+              "android": {
+                "osVer": "-",
+                "uniVer": "-",
+                "unixVer": "-"
+              },
+              "ios": {
+                "osVer": "-",
+                "uniVer": "-",
+                "unixVer": "-"
+              },
+              "harmony": {
+                "osVer": "3.0",
+                "uniVer": "4.23",
+                "unixVer": "4.61"
+              }
+            },
+            "mp": {
+              "weixin": {
+                "hostVer": "1.0.0+",
+                "uniVer": "√",
+                "unixVer": "4.41"
+              },
+              "alipay": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "baidu": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "toutiao": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "lark": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "qq": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "kuaishou": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "jd": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              }
+            },
+            "web": {
+              "uniVer": "-",
+              "unixVer": "-"
+            }
+          }
+        },
+        {
+          "name": "time",
+          "description": "时间选择器",
+          "uniPlatform": {
+            "app": {
+              "android": {
+                "osVer": "-",
+                "uniVer": "-",
+                "unixVer": "-"
+              },
+              "ios": {
+                "osVer": "-",
+                "uniVer": "-",
+                "unixVer": "-"
+              },
+              "harmony": {
+                "osVer": "3.0",
+                "uniVer": "4.23",
+                "unixVer": "4.61"
+              }
+            },
+            "mp": {
+              "weixin": {
+                "hostVer": "1.0.0+",
+                "uniVer": "√",
+                "unixVer": "4.41"
+              },
+              "alipay": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "baidu": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "toutiao": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "lark": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "qq": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "kuaishou": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "jd": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              }
+            },
+            "web": {
+              "uniVer": "-",
+              "unixVer": "-"
+            }
+          }
+        },
+        {
+          "name": "date",
+          "description": "日期选择器",
+          "uniPlatform": {
+            "app": {
+              "android": {
+                "osVer": "-",
+                "uniVer": "-",
+                "unixVer": "-"
+              },
+              "ios": {
+                "osVer": "-",
+                "uniVer": "-",
+                "unixVer": "-"
+              },
+              "harmony": {
+                "osVer": "3.0",
+                "uniVer": "4.23",
+                "unixVer": "4.61"
+              }
+            },
+            "mp": {
+              "weixin": {
+                "hostVer": "1.0.0+",
+                "uniVer": "√",
+                "unixVer": "4.41"
+              },
+              "alipay": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "baidu": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "toutiao": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "lark": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "qq": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "kuaishou": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "jd": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              }
+            },
+            "web": {
+              "uniVer": "-",
+              "unixVer": "-"
+            }
+          }
+        },
+        {
+          "name": "region",
+          "description": "省市选择器",
+          "uniPlatform": {
+            "app": {
+              "android": {
+                "osVer": "-",
+                "uniVer": "-",
+                "unixVer": "-"
+              },
+              "ios": {
+                "osVer": "-",
+                "uniVer": "-",
+                "unixVer": "-"
+              },
+              "harmony": {
+                "osVer": "-",
+                "uniVer": "-",
+                "unixVer": "-"
+              }
+            },
+            "mp": {
+              "weixin": {
+                "hostVer": "1.0.0+",
+                "uniVer": "√",
+                "unixVer": "4.41"
+              },
+              "alipay": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "baidu": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "toutiao": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "lark": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "qq": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "kuaishou": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "jd": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              }
+            },
+            "web": {
+              "uniVer": "-",
+              "unixVer": "-"
+            }
+          }
+        }
+      ],
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "√",
+            "unixVer": "3.9"
+          },
+          "ios": {
+            "osVer": "10.0",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "harmony": {
+            "osVer": "3.0",
+            "uniVer": "4.23",
+            "unixVer": "4.61"
+          }
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "1.0.0+",
+            "uniVer": "√",
+            "unixVer": "4.41"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          }
+        },
+        "web": {
+          "uniVer": "√",
+          "unixVer": "4.0"
+        }
+      },
+      "type": "string"
+    },
+    {
+      "name": "range",
+      "description": {
+        "value": "mode为 selector 或 multiSelector 时，range 有效",
+        "kind": "markdown"
+      },
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "√",
+            "unixVer": "3.9"
+          },
+          "ios": {
+            "osVer": "10.0",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "harmony": {
+            "osVer": "3.0",
+            "uniVer": "4.23",
+            "unixVer": "4.61"
+          }
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "1.0.0+",
+            "uniVer": "√",
+            "unixVer": "4.41"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          }
+        },
+        "web": {
+          "uniVer": "√",
+          "unixVer": "4.0"
+        }
+      },
+      "type": "array"
+    },
+    {
+      "name": "range-key",
+      "description": {
+        "value": "当 range 是一个 Object Array 时，通过 range-key 来指定 Object 中 key 的值作为选择器显示内容",
+        "kind": "markdown"
+      },
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "√",
+            "unixVer": "3.9"
+          },
+          "ios": {
+            "osVer": "10.0",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "harmony": {
+            "osVer": "3.0",
+            "uniVer": "4.23",
+            "unixVer": "4.61"
+          }
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "1.0.0+",
+            "uniVer": "√",
+            "unixVer": "4.41"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          }
+        },
+        "web": {
+          "uniVer": "√",
+          "unixVer": "4.0"
+        }
+      },
+      "type": "string"
+    },
+    {
+      "name": "value",
+      "description": {
+        "value": "mode为select或multiSelector时：value 的值表示选择了 range 中的第几个（下标从 0 开始）；mode为time时：表示选中的时间，格式为\"hh:mm\"；mode为date时：表示选中的日期，格式为\"YYYY-MM-DD\"；mode为region时：\r\n\t\t表示选中的省市区，默认选中每一列的第一个值。",
+        "kind": "markdown"
+      },
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "√",
+            "unixVer": "3.9"
+          },
+          "ios": {
+            "osVer": "10.0",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "harmony": {
+            "osVer": "3.0",
+            "uniVer": "4.23",
+            "unixVer": "4.61"
+          }
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "1.0.0+",
+            "uniVer": "√",
+            "unixVer": "4.41"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          }
+        },
+        "web": {
+          "uniVer": "√",
+          "unixVer": "4.0"
+        }
+      },
+      "type": "string"
+    },
+    {
+      "name": "start",
+      "description": {
+        "value": "mode为time：表示有效时间范围的开始，字符串格式为\"hh:mm\"；mode为date：表示有效日期范围的开始，字符串格式为\"YYYY-MM-DD\"",
+        "kind": "markdown"
+      },
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "√",
+            "unixVer": "3.9"
+          },
+          "ios": {
+            "osVer": "10.0",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "harmony": {
+            "osVer": "3.0",
+            "uniVer": "4.23",
+            "unixVer": "4.61"
+          }
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "1.0.0+",
+            "uniVer": "√",
+            "unixVer": "4.41"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          }
+        },
+        "web": {
+          "uniVer": "√",
+          "unixVer": "4.0"
+        }
+      },
+      "type": "string"
+    },
+    {
+      "name": "end",
+      "description": {
+        "value": "mode为time：表示有效时间范围的结束，字符串格式为\"hh:mm\"；mode为date：表示有效日期范围的结束，字符串格式为\"YYYY-MM-DD\"",
+        "kind": "markdown"
+      },
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "√",
+            "unixVer": "3.9"
+          },
+          "ios": {
+            "osVer": "10.0",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "harmony": {
+            "osVer": "3.0",
+            "uniVer": "4.23",
+            "unixVer": "4.61"
+          }
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "1.0.0+",
+            "uniVer": "√",
+            "unixVer": "4.41"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          }
+        },
+        "web": {
+          "uniVer": "√",
+          "unixVer": "4.0"
+        }
+      },
+      "type": "string"
+    },
+    {
+      "name": "fields",
+      "description": {
+        "value": "有效值 year,month,day，表示选择器的粒度",
+        "kind": "markdown"
+      },
+      "values": [
+        {
+          "name": "year",
+          "description": "选择器粒度为年",
+          "uniPlatform": {
+            "app": {
+              "android": {
+                "osVer": "-",
+                "uniVer": "-",
+                "unixVer": "-"
+              },
+              "ios": {
+                "osVer": "-",
+                "uniVer": "-",
+                "unixVer": "-"
+              },
+              "harmony": {
+                "osVer": "3.0",
+                "uniVer": "4.23",
+                "unixVer": "4.61"
+              }
+            },
+            "mp": {
+              "weixin": {
+                "hostVer": "1.0.0+",
+                "uniVer": "√",
+                "unixVer": "4.41"
+              },
+              "alipay": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "baidu": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "toutiao": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "lark": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "qq": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "kuaishou": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "jd": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              }
+            },
+            "web": {
+              "uniVer": "-",
+              "unixVer": "-"
+            }
+          }
+        },
+        {
+          "name": "month",
+          "description": "选择器粒度为月份",
+          "uniPlatform": {
+            "app": {
+              "android": {
+                "osVer": "-",
+                "uniVer": "-",
+                "unixVer": "-"
+              },
+              "ios": {
+                "osVer": "-",
+                "uniVer": "-",
+                "unixVer": "-"
+              },
+              "harmony": {
+                "osVer": "3.0",
+                "uniVer": "4.23",
+                "unixVer": "4.61"
+              }
+            },
+            "mp": {
+              "weixin": {
+                "hostVer": "1.0.0+",
+                "uniVer": "√",
+                "unixVer": "4.41"
+              },
+              "alipay": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "baidu": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "toutiao": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "lark": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "qq": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "kuaishou": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "jd": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              }
+            },
+            "web": {
+              "uniVer": "-",
+              "unixVer": "-"
+            }
+          }
+        },
+        {
+          "name": "day",
+          "description": "选择器粒度为天",
+          "uniPlatform": {
+            "app": {
+              "android": {
+                "osVer": "-",
+                "uniVer": "-",
+                "unixVer": "-"
+              },
+              "ios": {
+                "osVer": "-",
+                "uniVer": "-",
+                "unixVer": "-"
+              },
+              "harmony": {
+                "osVer": "3.0",
+                "uniVer": "4.23",
+                "unixVer": "4.61"
+              }
+            },
+            "mp": {
+              "weixin": {
+                "hostVer": "1.0.0+",
+                "uniVer": "√",
+                "unixVer": "4.41"
+              },
+              "alipay": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "baidu": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "toutiao": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "lark": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "qq": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "kuaishou": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "jd": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              }
+            },
+            "web": {
+              "uniVer": "-",
+              "unixVer": "-"
+            }
+          }
+        }
+      ],
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "√",
+            "unixVer": "3.9"
+          },
+          "ios": {
+            "osVer": "10.0",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "harmony": {
+            "osVer": "3.0",
+            "uniVer": "4.23",
+            "unixVer": "4.61"
+          }
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "1.0.0+",
+            "uniVer": "√",
+            "unixVer": "4.41"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          }
+        },
+        "web": {
+          "uniVer": "√",
+          "unixVer": "4.0"
+        }
+      },
+      "type": "string"
+    },
+    {
+      "name": "custom-item",
+      "description": {
+        "value": "可为每一列的顶部添加一个自定义的项",
+        "kind": "markdown"
+      },
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "√",
+            "unixVer": "3.9"
+          },
+          "ios": {
+            "osVer": "10.0",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "harmony": {
+            "osVer": "3.0",
+            "uniVer": "4.23",
+            "unixVer": "4.61"
+          }
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "1.5.0+",
+            "uniVer": "√",
+            "unixVer": "4.41"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          }
+        },
+        "web": {
+          "uniVer": "√",
+          "unixVer": "4.0"
+        }
+      },
+      "type": "string"
+    },
+    {
+      "name": "[event]change",
+      "description": {
+        "value": "value 改变时触发 change 事件，event.detail = {value: value}",
+        "kind": "markdown"
+      },
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "√",
+            "unixVer": "3.9"
+          },
+          "ios": {
+            "osVer": "10.0",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "harmony": {
+            "osVer": "3.0",
+            "uniVer": "4.23",
+            "unixVer": "4.61"
+          }
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "1.0.0+",
+            "uniVer": "√",
+            "unixVer": "4.41"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          }
+        },
+        "web": {
+          "uniVer": "√",
+          "unixVer": "4.0"
+        }
+      },
+      "type": "(event: UniPickerChangeEvent) => void"
+    },
+    {
+      "name": "[event]columnchange",
+      "description": {
+        "value": "某一列的值改变时触发 columnchange 事件，event.detail = {column: column, value: value}，column 的值表示改变了第几列（下标从0开始），value 的值表示变更值的下标",
+        "kind": "markdown"
+      },
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "√",
+            "unixVer": "3.9"
+          },
+          "ios": {
+            "osVer": "10.0",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "harmony": {
+            "osVer": "3.0",
+            "uniVer": "4.23",
+            "unixVer": "4.61"
+          }
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "1.0.0+",
+            "uniVer": "√",
+            "unixVer": "4.41"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          }
+        },
+        "web": {
+          "uniVer": "√",
+          "unixVer": "4.0"
+        }
+      },
+      "type": "(event: UniPickerColumnChangeEvent) => void"
+    },
+    {
+      "name": "[event]cancel",
+      "description": {
+        "value": "取消选择时触发",
+        "kind": "markdown"
+      },
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "√",
+            "unixVer": "3.9"
+          },
+          "ios": {
+            "osVer": "10.0",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "harmony": {
+            "osVer": "3.0",
+            "uniVer": "4.23",
+            "unixVer": "4.61"
+          }
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "1.0.0+",
+            "uniVer": "√",
+            "unixVer": "4.41"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          }
+        },
+        "web": {
+          "uniVer": "√",
+          "unixVer": "4.0"
+        }
+      },
+      "type": "(event: UniPickerCancelEvent) => void"
+    },
+    {
+      "name": "header-text",
+      "description": "选择器的标题，仅微信小程序安卓端可用",
+      "type": "string",
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "-",
+            "uniVer": "-",
+            "unixVer": "-"
+          },
+          "ios": {
+            "osVer": "-",
+            "uniVer": "-",
+            "unixVer": "-"
+          },
+          "harmony": {
+            "osVer": "-",
+            "uniVer": "-",
+            "unixVer": "-"
+          }
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "2.11.0+",
+            "uniVer": "√",
+            "unixVer": "4.41"
+          },
+          "alipay": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        },
+        "web": {
+          "uniVer": "-",
+          "unixVer": "-"
+        }
+      }
+    },
+    {
+      "name": "level",
+      "description": {
+        "kind": "markdown",
+        "value": "mode=\"region\" 时有效，选择器层级"
+      },
+      "values": [
+        {
+          "name": "province",
+          "description": {
+            "kind": "markdown",
+            "value": "省级选择器"
+          },
+          "references": [
+            {
+              "name": "微信小程序文档",
+              "url": "https://developers.weixin.qq.com/miniprogram/dev/component/picker.html"
+            }
+          ],
+          "uniPlatform": {
+            "app": {
+              "android": {
+                "osVer": "-",
+                "uniVer": "-",
+                "unixVer": "-"
+              },
+              "ios": {
+                "osVer": "-",
+                "uniVer": "-",
+                "unixVer": "-"
+              },
+              "harmony": {
+                "osVer": "-",
+                "uniVer": "-",
+                "unixVer": "-"
+              }
+            },
+            "mp": {
+              "weixin": {
+                "hostVer": "2.21.1+",
+                "uniVer": "√",
+                "unixVer": "4.41"
+              },
+              "alipay": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "baidu": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "toutiao": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "lark": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "qq": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "kuaishou": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "jd": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              }
+            },
+            "web": {
+              "uniVer": "-",
+              "unixVer": "-"
+            }
+          }
+        },
+        {
+          "name": "city",
+          "description": {
+            "kind": "markdown",
+            "value": "市级选择器"
+          },
+          "references": [
+            {
+              "name": "微信小程序文档",
+              "url": "https://developers.weixin.qq.com/miniprogram/dev/component/picker.html"
+            }
+          ],
+          "uniPlatform": {
+            "app": {
+              "android": {
+                "osVer": "-",
+                "uniVer": "-",
+                "unixVer": "-"
+              },
+              "ios": {
+                "osVer": "-",
+                "uniVer": "-",
+                "unixVer": "-"
+              },
+              "harmony": {
+                "osVer": "-",
+                "uniVer": "-",
+                "unixVer": "-"
+              }
+            },
+            "mp": {
+              "weixin": {
+                "hostVer": "2.21.1+",
+                "uniVer": "√",
+                "unixVer": "4.41"
+              },
+              "alipay": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "baidu": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "toutiao": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "lark": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "qq": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "kuaishou": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "jd": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              }
+            },
+            "web": {
+              "uniVer": "-",
+              "unixVer": "-"
+            }
+          }
+        },
+        {
+          "name": "region",
+          "description": {
+            "kind": "markdown",
+            "value": "\t区级选择器"
+          },
+          "references": [
+            {
+              "name": "微信小程序文档",
+              "url": "https://developers.weixin.qq.com/miniprogram/dev/component/picker.html"
+            }
+          ],
+          "uniPlatform": {
+            "app": {
+              "android": {
+                "osVer": "-",
+                "uniVer": "-",
+                "unixVer": "-"
+              },
+              "ios": {
+                "osVer": "-",
+                "uniVer": "-",
+                "unixVer": "-"
+              },
+              "harmony": {
+                "osVer": "-",
+                "uniVer": "-",
+                "unixVer": "-"
+              }
+            },
+            "mp": {
+              "weixin": {
+                "hostVer": "2.21.1+",
+                "uniVer": "√",
+                "unixVer": "4.41"
+              },
+              "alipay": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "baidu": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "toutiao": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "lark": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "qq": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "kuaishou": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "jd": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              }
+            },
+            "web": {
+              "uniVer": "-",
+              "unixVer": "-"
+            }
+          }
+        },
+        {
+          "name": "sub-district",
+          "description": {
+            "kind": "markdown",
+            "value": "街道选择器"
+          },
+          "references": [
+            {
+              "name": "微信小程序文档",
+              "url": "https://developers.weixin.qq.com/miniprogram/dev/component/picker.html"
+            }
+          ],
+          "uniPlatform": {
+            "app": {
+              "android": {
+                "osVer": "-",
+                "uniVer": "-",
+                "unixVer": "-"
+              },
+              "ios": {
+                "osVer": "-",
+                "uniVer": "-",
+                "unixVer": "-"
+              },
+              "harmony": {
+                "osVer": "-",
+                "uniVer": "-",
+                "unixVer": "-"
+              }
+            },
+            "mp": {
+              "weixin": {
+                "hostVer": "2.21.1+",
+                "uniVer": "√",
+                "unixVer": "4.41"
+              },
+              "alipay": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "baidu": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "toutiao": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "lark": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "qq": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "kuaishou": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "jd": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              }
+            },
+            "web": {
+              "uniVer": "-",
+              "unixVer": "-"
+            }
+          }
+        }
+      ],
+      "type": "string",
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "-",
+            "uniVer": "-",
+            "unixVer": "-"
+          },
+          "ios": {
+            "osVer": "-",
+            "uniVer": "-",
+            "unixVer": "-"
+          },
+          "harmony": {
+            "osVer": "-",
+            "uniVer": "-",
+            "unixVer": "-"
+          }
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "2.21.1+",
+            "uniVer": "√",
+            "unixVer": "4.41"
+          },
+          "alipay": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        },
+        "web": {
+          "uniVer": "-",
+          "unixVer": "-"
+        }
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "uni-app",
+      "name": "参见uni-app相关文档",
+      "url": "https://uniapp.dcloud.io/component/picker.html"
+    },
+    {
+      "name": "微信小程序文档",
+      "url": "https://developers.weixin.qq.com/miniprogram/dev/component/picker.html"
+    }
+  ],
+  "hasGeneralAttrs": true,
+  "hasGeneralEvents": true
+}

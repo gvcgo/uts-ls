@@ -1,0 +1,33 @@
+import AssetManager from '../../android/content/res/AssetManager';
+import Builder from '../../android/graphics/Typeface/Builder';
+import Object from '../../java/lang/Object';
+import Class from '../../java/lang/Class';
+import CustomFallbackBuilder from '../../android/graphics/Typeface/CustomFallbackBuilder';
+import File from '../../java/io/File';
+export default class Typeface {
+    public static class: Class<Typeface>;
+    public static MONOSPACE: Typeface;
+    public static BOLD_ITALIC: number;
+    public static DEFAULT_BOLD: Typeface;
+    public static ITALIC: number;
+    public static NORMAL: number;
+    public static SERIF: Typeface;
+    public static BOLD: number;
+    public static SANS_SERIF: Typeface;
+    public static DEFAULT: Typeface;
+    static Builder: typeof Builder;
+    static CustomFallbackBuilder: typeof CustomFallbackBuilder;
+    public isItalic(): boolean;
+    public getWeight(): number;
+    public isBold(): boolean;
+    public hashCode(): number;
+    public getStyle(): number;
+    public equals(param0: Object): boolean;
+    public static create(param0: string, param1: number): Typeface;
+    public static createFromAsset(param0: AssetManager, param1: string): Typeface;
+    public static defaultFromStyle(param0: number): Typeface;
+    public static create(param0: Typeface, param1: number, param2: boolean): Typeface;
+    public static createFromFile(param0: string): Typeface;
+    public static createFromFile(param0: File): Typeface;
+    public static create(param0: Typeface, param1: number): Typeface;
+}

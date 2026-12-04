@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.registerRequest=void 0;class RegisterRequest{constructor(){}addProtocolHandler(e,s,t){const r=e.tsinfo.session;if(!r)return;const o=r.handlers,i=o&&!o.has(s);r&&i&&r.addProtocolHandler(s,t)}}const registerRequest=new RegisterRequest;exports.registerRequest=registerRequest;

@@ -1,0 +1,1637 @@
+{
+  "name": "web-view",
+  "type": "UniWebViewElement",
+  "nativeView": {
+    "android": {
+      "type": "WebView",
+      "url": "https://developer.android.google.cn/reference/android/webkit/WebView"
+    },
+    "ios": {
+      "type": "WKWebView",
+      "url": "https://developer.apple.com/documentation/webkit/wkwebview"
+    }
+  },
+  "description": {
+    "value": "承载网页的容器",
+    "kind": "markdown"
+  },
+  "attributes": [
+    {
+      "name": "src",
+      "description": {
+        "value": "webview 指向网页的链接",
+        "kind": "markdown"
+      },
+      "valueSet": "string.HTMLURIString",
+      "type": "string",
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "√",
+            "unixVer": "3.9+"
+          },
+          "ios": {
+            "osVer": "12.0",
+            "uniVer": "√",
+            "unixVer": "4.11"
+          },
+          "harmony": {
+            "osVer": "3.0",
+            "uniVer": "4.23",
+            "unixVer": "4.61"
+          }
+        },
+        "web": {
+          "uniVer": "√",
+          "unixVer": "4.0"
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "1.6.4+",
+            "uniVer": "√",
+            "unixVer": "4.41"
+          },
+          "alipay": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        }
+      }
+    },
+    {
+      "name": "allow",
+      "description": {
+        "value": "用于为 [iframe](https://developer.mozilla.org/zh-CN/docs/Web/HTML/Element/iframe) 指定其[特征策略](https://developer.mozilla.org/zh-CN/docs/Web/HTTP/策略特征)",
+        "kind": "markdown"
+      },
+      "type": "string",
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "ios": {
+            "osVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "harmony": {
+            "osVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        },
+        "web": {
+          "uniVer": "√",
+          "unixVer": "4.0"
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "alipay": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        }
+      }
+    },
+    {
+      "name": "sandbox",
+      "description": {
+        "value": "该属性对呈现在 [iframe](https://developer.mozilla.org/zh-CN/docs/Web/HTML/Element/iframe) 框架中的内容启用一些额外的限制条件。",
+        "kind": "markdown"
+      },
+      "type": "string",
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "ios": {
+            "osVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "harmony": {
+            "osVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        },
+        "web": {
+          "uniVer": "√",
+          "unixVer": "4.0"
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "alipay": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        }
+      }
+    },
+    {
+      "name": "fullscreen",
+      "description": {
+        "value": "是否铺满整个页面，默认值：`true`。",
+        "kind": "markdown"
+      },
+      "type": "boolean",
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "ios": {
+            "osVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "harmony": {
+            "osVer": "3.0",
+            "uniVer": "4.23",
+            "unixVer": "x"
+          }
+        },
+        "web": {
+          "uniVer": "3.5.4",
+          "unixVer": "4.0"
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "alipay": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        }
+      }
+    },
+    {
+      "name": "webview-styles",
+      "description": {
+        "value": "webview 网络地址页面加载进度条样式",
+        "kind": "markdown"
+      },
+      "type": "WebViewStyles",
+      "defaultValue": {
+        "progress": {
+          "color": "#00FF00"
+        }
+      },
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "x",
+            "unixVer": "3.9+"
+          },
+          "ios": {
+            "osVer": "12.0",
+            "uniVer": "√",
+            "unixVer": "4.11"
+          },
+          "harmony": {
+            "osVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        },
+        "web": {
+          "uniVer": "x",
+          "unixVer": "x"
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "alipay": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        }
+      }
+    },
+    {
+      "name": "horizontalScrollBarAccess",
+      "description": {
+        "value": "设置是否显示横向滚动条",
+        "kind": "markdown"
+      },
+      "type": "boolean",
+      "defaultValue": true,
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "x",
+            "unixVer": "4.11"
+          },
+          "ios": {
+            "osVer": "12.0",
+            "uniVer": "x",
+            "unixVer": "4.13"
+          },
+          "harmony": {
+            "osVer": "x",
+            "uniVer": "x",
+            "unixVer": "4.61"
+          }
+        },
+        "web": {
+          "uniVer": "x",
+          "unixVer": "x"
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "alipay": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        }
+      }
+    },
+    {
+      "name": "verticalScrollBarAccess",
+      "description": {
+        "value": "设置是否显示纵向滚动条",
+        "kind": "markdown"
+      },
+      "type": "boolean",
+      "defaultValue": true,
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "x",
+            "unixVer": "4.11"
+          },
+          "ios": {
+            "osVer": "12.0",
+            "uniVer": "x",
+            "unixVer": "4.13"
+          },
+          "harmony": {
+            "osVer": "x",
+            "uniVer": "x",
+            "unixVer": "4.61"
+          }
+        },
+        "web": {
+          "uniVer": "x",
+          "unixVer": "x"
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "alipay": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        }
+      }
+    },
+    {
+      "name": "bounces",
+      "description": {
+        "value": "设置是否开启回弹效果",
+        "kind": "markdown"
+      },
+      "type": "boolean",
+      "defaultValue": true,
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "x",
+            "unixVer": "4.61"
+          },
+          "ios": {
+            "osVer": "12.0",
+            "uniVer": "x",
+            "unixVer": "4.61"
+          },
+          "harmony": {
+            "osVer": "5.0.0",
+            "uniVer": "x",
+            "unixVer": "4.63"
+          }
+        },
+        "web": {
+          "uniVer": "x",
+          "unixVer": "x"
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "alipay": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        }
+      }
+    },
+    {
+      "name": "android-nested-scroll",
+      "description": {
+        "value": "设置嵌套滚动方向",
+        "kind": "markdown"
+      },
+      "type": "string",
+      "defaultValue": "all",
+      "values": [
+        {
+          "name": "all",
+          "description": "横向竖向均可嵌套滚动",
+          "uniPlatform": {
+            "app": {
+              "android": {
+                "osVer": "5.0",
+                "uniVer": "x",
+                "unixVer": "4.61"
+              },
+              "ios": {
+                "osVer": "12.0",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "harmony": {
+                "osVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              }
+            },
+            "web": {
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "mp": {
+              "weixin": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "baidu": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "toutiao": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "lark": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "qq": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "kuaishou": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "jd": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              }
+            }
+          }
+        },
+        {
+          "name": "vertical",
+          "description": "竖向可嵌套滚动",
+          "uniPlatform": {
+            "app": {
+              "android": {
+                "osVer": "5.0",
+                "uniVer": "x",
+                "unixVer": "4.61"
+              },
+              "ios": {
+                "osVer": "12.0",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "harmony": {
+                "osVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              }
+            },
+            "web": {
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "mp": {
+              "weixin": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "baidu": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "toutiao": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "lark": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "qq": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "kuaishou": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "jd": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              }
+            }
+          }
+        },
+        {
+          "name": "horizontal",
+          "description": "横向均可嵌套滚动",
+          "uniPlatform": {
+            "app": {
+              "android": {
+                "osVer": "5.0",
+                "uniVer": "x",
+                "unixVer": "4.61"
+              },
+              "ios": {
+                "osVer": "12.0",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "harmony": {
+                "osVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              }
+            },
+            "web": {
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "mp": {
+              "weixin": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "baidu": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "toutiao": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "lark": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "qq": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "kuaishou": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "jd": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              }
+            }
+          }
+        },
+        {
+          "name": "none",
+          "description": "横向竖向均不可嵌套滚动",
+          "uniPlatform": {
+            "app": {
+              "android": {
+                "osVer": "5.0",
+                "uniVer": "x",
+                "unixVer": "4.61"
+              },
+              "ios": {
+                "osVer": "12.0",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "harmony": {
+                "osVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              }
+            },
+            "web": {
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "mp": {
+              "weixin": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "baidu": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "toutiao": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "lark": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "qq": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "kuaishou": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              },
+              "jd": {
+                "hostVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              }
+            }
+          }
+        }
+      ],
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "x",
+            "unixVer": "4.61"
+          },
+          "ios": {
+            "osVer": "12.0",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "harmony": {
+            "osVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        },
+        "web": {
+          "uniVer": "x",
+          "unixVer": "x"
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "alipay": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        }
+      }
+    },
+    {
+      "name": "disable-user-select-menu",
+      "description": {
+        "value": "设置是否禁用文本选择时弹出的系统菜单",
+        "kind": "markdown"
+      },
+      "type": "boolean",
+      "defaultValue":  false,
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "x",
+            "unixVer": "4.81"
+          },
+          "ios": {
+            "osVer": "12.0",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "harmony": {
+            "osVer": "5.0.0",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        },
+        "web": {
+          "uniVer": "x",
+          "unixVer": "x"
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "alipay": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        }
+      }
+    },
+    {
+      "name": "[event]message",
+      "description": {
+        "value": "网页向应用 postMessage 时触发。e.detail = { data }",
+        "kind": "markdown"
+      },
+      "type": "(event: UniWebViewMessageEvent) => void",
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "√",
+            "unixVer": "3.9+"
+          },
+          "ios": {
+            "osVer": "12.0",
+            "uniVer": "√",
+            "unixVer": "4.11"
+          },
+          "harmony": {
+            "osVer": "3.0",
+            "uniVer": "4.23",
+            "unixVer": "4.61"
+          }
+        },
+        "web": {
+          "uniVer": "x",
+          "unixVer": "x"
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "1.6.4+",
+            "uniVer": "√",
+            "unixVer": "4.41"
+          },
+          "alipay": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        }
+      }
+    },
+    {
+      "name": "[event]error",
+      "description": {
+        "value": "网页加载错误时触发。e.detail = { errSubject, errCode, errMsg, url, fullUrl, src }",
+        "kind": "markdown"
+      },
+      "type": "(event: UniWebViewErrorEvent) => void",
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "√",
+            "unixVer": "3.9+"
+          },
+          "ios": {
+            "osVer": "12.0",
+            "uniVer": "√",
+            "unixVer": "4.11"
+          },
+          "harmony": {
+            "osVer": "5.0.0",
+            "uniVer": "x",
+            "unixVer": "4.61"
+          }
+        },
+        "web": {
+          "uniVer": "x",
+          "unixVer": "x"
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "1.6.4+",
+            "uniVer": "√",
+            "unixVer": "4.41"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        }
+      }
+    },
+    {
+      "name": "[event]load",
+      "description": {
+        "value": "网页加载完成后触发。e.detail = { url, src }",
+        "kind": "markdown"
+      },
+      "type": "(event: UniWebViewLoadEvent) => void",
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "√",
+            "unixVer": "4.0"
+          },
+          "ios": {
+            "osVer": "12.0",
+            "uniVer": "√",
+            "unixVer": "4.11"
+          },
+          "harmony": {
+            "osVer": "5.0.0",
+            "uniVer": "x",
+            "unixVer": "4.61"
+          }
+        },
+        "web": {
+          "uniVer": "4.66",
+          "unixVer": "4.72"
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "1.6.4+",
+            "uniVer": "√",
+            "unixVer": "4.41"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        }
+      }
+    },
+    {
+      "name": "[event]loaded",
+      "deprecated": true,
+      "description": {
+        "value": "网页加载完成后触发。e.detail = { url, src }。已废弃，请改用load",
+        "kind": "markdown"
+      },
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "ios": {
+            "osVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "harmony": {
+            "osVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        },
+        "web": {
+          "uniVer": "x",
+          "unixVer": "x"
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "x",
+            "uniVer": "√",
+            "unixVer": "4.41"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        }
+      },
+      "type": "(event: UniWebViewLoadEvent) => void"
+    },
+    {
+      "name": "[event]loading",
+      "description": {
+        "value": "网页加载中触发。e.detail = { url, src }",
+        "kind": "markdown"
+      },
+      "type": "(event: UniWebViewLoadingEvent) => void",
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "√",
+            "unixVer": "3.9+"
+          },
+          "ios": {
+            "osVer": "12.0",
+            "uniVer": "√",
+            "unixVer": "4.11"
+          },
+          "harmony": {
+            "osVer": "x",
+            "uniVer": "x",
+            "unixVer": "4.61"
+          }
+        },
+        "web": {
+          "uniVer": "x",
+          "unixVer": "x"
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "alipay": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        }
+      }
+    },
+    {
+      "name": "[event]download",
+      "description": {
+        "value": "点击网页中可下载链接时触发。e.detail = { url, userAgent, contentDisposition, mimetype, contentLength }",
+        "kind": "markdown"
+      },
+      "type": "(event: UniWebViewDownloadEvent) => void",
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "√",
+            "unixVer": "3.9+"
+          },
+          "ios": {
+            "osVer": "12.0",
+            "uniVer": "x",
+            "unixVer": "4.11"
+          },
+          "harmony": {
+            "osVer": "x",
+            "uniVer": "x",
+            "unixVer": "4.61"
+          }
+        },
+        "web": {
+          "uniVer": "x",
+          "unixVer": "x"
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "alipay": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        }
+      }
+    },
+    {
+      "name": "[event]contentheightchange",
+      "description": {
+        "value": "网页内容高度变化时触发。e.detail = { height }",
+        "kind": "markdown"
+      },
+      "type": "(event: UniWebViewContentHeightChangeEvent) => void",
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "x",
+            "unixVer": "4.63"
+          },
+          "ios": {
+            "osVer": "12.0",
+            "uniVer": "x",
+            "unixVer": "4.63"
+          },
+          "harmony": {
+            "osVer": "5.0.0",
+            "uniVer": "x",
+            "unixVer": "4.63"
+          }
+        },
+        "web": {
+          "uniVer": "x",
+          "unixVer": "x"
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "alipay": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        }
+      }
+    }
+  ],
+  "references": [
+    {
+      "type": "uni-app",
+      "name": "参见uni-app相关文档",
+      "url": "https://uniapp.dcloud.io/component/web-view.html"
+    },
+    {
+      "type": "uni-app-x",
+      "name": "参见uni-app x相关文档",
+      "url": "https://doc.dcloud.net.cn/uni-app-x/component/web-view.html"
+    },
+    {
+      "name": "微信小程序文档",
+      "url": "https://developers.weixin.qq.com/miniprogram/dev/component/web-view.html"
+    }
+  ],
+  "uniPlatform": {
+    "app": {
+      "android": {
+        "osVer": "5.0",
+        "uniVer": "√",
+        "unixVer": "3.9+"
+      },
+      "ios": {
+        "osVer": "12.0",
+        "uniVer": "√",
+        "unixVer": "4.11"
+      },
+      "harmony": {
+        "osVer": "3.0",
+        "uniVer": "4.23",
+        "unixVer": "4.61"
+      }
+    },
+    "web": {
+      "uniVer": "√",
+      "unixVer": "4.0"
+    },
+    "mp": {
+      "weixin": {
+        "hostVer": "1.6.4+",
+        "uniVer": "√",
+        "unixVer": "4.41"
+      },
+      "alipay": {
+        "hostVer": "√",
+        "uniVer": "√",
+        "unixVer": "x"
+      },
+      "baidu": {
+        "hostVer": "√",
+        "uniVer": "√",
+        "unixVer": "x"
+      },
+      "toutiao": {
+        "hostVer": "√",
+        "uniVer": "√",
+        "unixVer": "x"
+      },
+      "lark": {
+        "hostVer": "√",
+        "uniVer": "√",
+        "unixVer": "x"
+      },
+      "qq": {
+        "hostVer": "√",
+        "uniVer": "√",
+        "unixVer": "x"
+      },
+      "kuaishou": {
+        "hostVer": "√",
+        "uniVer": "√",
+        "unixVer": "x"
+      },
+      "jd": {
+        "hostVer": "√",
+        "uniVer": "√",
+        "unixVer": "x"
+      }
+    }
+  },
+  "childrenTags": [
+    "!*"
+  ],
+  "hasGeneralAttrs": true,
+  "hasGeneralEvents": true
+}

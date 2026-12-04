@@ -1,0 +1,33 @@
+import Parcelable from '../../../android/os/Parcelable';
+import UsbConfiguration from '../../../android/hardware/usb/UsbConfiguration';
+import Object from '../../../java/lang/Object';
+import Creator from '../../../android/os/Parcelable/Creator';
+import Class from '../../../java/lang/Class';
+import UsbInterface from '../../../android/hardware/usb/UsbInterface';
+import Parcel from '../../../android/os/Parcel';
+export default class UsbDevice implements Parcelable {
+    public static class: Class<UsbDevice>;
+    public static CREATOR: Creator<any>;
+    public getVersion(): string;
+    public getInterface(param0: number): UsbInterface;
+    public toString(): string;
+    public equals(param0: Object): boolean;
+    public getSerialNumber(): string;
+    public getDeviceClass(): number;
+    public getManufacturerName(): string;
+    public getConfigurationCount(): number;
+    public getDeviceId(): number;
+    public describeContents(): number;
+    public getProductId(): number;
+    public writeToParcel(param0: Parcel, param1: number): void;
+    public getProductName(): string;
+    public getInterfaceCount(): number;
+    public getDeviceSubclass(): number;
+    public getDeviceName(): string;
+    public getVendorId(): number;
+    public getDeviceProtocol(): number;
+    public getConfiguration(param0: number): UsbConfiguration;
+    public hashCode(): number;
+    public static getDeviceId(param0: string): number;
+    public static getDeviceName(param0: number): string;
+}

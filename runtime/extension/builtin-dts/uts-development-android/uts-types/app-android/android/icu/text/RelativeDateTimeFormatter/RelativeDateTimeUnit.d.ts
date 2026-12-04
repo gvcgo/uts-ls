@@ -1,0 +1,17 @@
+export enum RelativeDateTimeUnit {
+    MONTH,
+    THURSDAY,
+    SUNDAY,
+    HOUR,
+    TUESDAY,
+    FRIDAY,
+    WEDNESDAY,
+    MONDAY,
+    QUARTER,
+    YEAR,
+    SATURDAY,
+    MINUTE,
+    SECOND,
+    WEEK,
+    DAY,
+}

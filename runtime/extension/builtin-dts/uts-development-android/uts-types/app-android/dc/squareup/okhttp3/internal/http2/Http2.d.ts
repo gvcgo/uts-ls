@@ -1,0 +1,34 @@
+import ByteString from '../../../../../dc/squareup/okio/ByteString';
+import Object from '../../../../../java/lang/Object';
+import IOException from '../../../../../java/io/IOException';
+import Class from '../../../../../java/lang/Class';
+import IllegalArgumentException from '../../../../../java/lang/IllegalArgumentException';
+export default class Http2 {
+    public static class: Class<Http2>;
+    public static TYPE_WINDOW_UPDATE: number;
+    public static TYPE_SETTINGS: number;
+    public static TYPE_HEADERS: number;
+    public static TYPE_GOAWAY: number;
+    public static TYPE_CONTINUATION: number;
+    public static FLAGS: string[];
+    public static TYPE_PING: number;
+    public static FLAG_COMPRESSED: number;
+    public static FLAG_NONE: number;
+    public static FLAG_END_HEADERS: number;
+    public static INITIAL_MAX_FRAME_SIZE: number;
+    public static FLAG_END_PUSH_PROMISE: number;
+    public static FLAG_END_STREAM: number;
+    public static FLAG_PADDED: number;
+    public static TYPE_DATA: number;
+    public static CONNECTION_PREFACE: ByteString;
+    public static FLAG_PRIORITY: number;
+    public static FLAG_ACK: number;
+    public static TYPE_PRIORITY: number;
+    public static BINARY: string[];
+    public static TYPE_RST_STREAM: number;
+    public static TYPE_PUSH_PROMISE: number;
+    public static frameLog(param0: boolean, param1: number, param2: number, param3: number, param4: number): string;
+    public static formatFlags(param0: number, param1: number): string;
+    public static illegalArgument(param0: string, param1: Object[]): IllegalArgumentException;
+    public static ioException(param0: string, param1: Object[]): IOException;
+}

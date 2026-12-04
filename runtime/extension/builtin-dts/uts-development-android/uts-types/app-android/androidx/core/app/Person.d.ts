@@ -1,0 +1,31 @@
+import Bundle from '../../../android/os/Bundle';
+import CharSequence from '../../../java/lang/CharSequence';
+import IconCompat from '../../../androidx/core/graphics/drawable/IconCompat';
+import PersistableBundle from '../../../android/os/PersistableBundle';
+import Person from '../../../android/app/Person';
+import Class from '../../../java/lang/Class';
+import Builder from '../../../androidx/core/app/Person/Builder';
+export default class Person {
+    public static class: Class<Person>;
+    public mIsBot: boolean;
+    public mIsImportant: boolean;
+    public mKey: string;
+    public mUri: string;
+    public mIcon: IconCompat;
+    public mName: CharSequence;
+    public constructor(param0: Builder);
+    public toAndroidPerson(): Person;
+    public getKey(): string;
+    public toBundle(): Bundle;
+    public isBot(): boolean;
+    public toPersistableBundle(): PersistableBundle;
+    public getUri(): string;
+    public toBuilder(): Builder;
+    public getIcon(): IconCompat;
+    public isImportant(): boolean;
+    public resolveToLegacyUri(): string;
+    public getName(): CharSequence;
+    public static fromPersistableBundle(param0: PersistableBundle): Person;
+    public static fromBundle(param0: Bundle): Person;
+    public static fromAndroidPerson(param0: Person): Person;
+}

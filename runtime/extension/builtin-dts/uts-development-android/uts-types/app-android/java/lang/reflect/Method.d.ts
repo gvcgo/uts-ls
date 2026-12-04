@@ -1,0 +1,33 @@
+import TypeVariable from '../../../java/lang/reflect/TypeVariable';
+import Type from '../../../java/lang/reflect/Type';
+import Annotation from '../../../java/lang/annotation/Annotation';
+import Executable from '../../../java/lang/reflect/Executable';
+import Class from '../../../java/lang/Class';
+import Object from '../../../java/lang/Object';
+export default class Method extends Executable {
+    public static class: Class<Method>;
+    public getGenericExceptionTypes(): Type[];
+    public toString(): string;
+    public getGenericParameterTypes(): Type[];
+    public isBridge(): boolean;
+    public isVarArgs(): boolean;
+    public getParameterAnnotations(): Annotation[][];
+    public getDeclaredAnnotations(): Annotation[];
+    public getParameterCount(): number;
+    public getAnnotation<T>(param0: Class<any>): Annotation;
+    public toGenericString(): string;
+    public hashCode(): number;
+    public invoke(param0: Object, param1: Object[]): Object;
+    public getTypeParameters(): TypeVariable<any>[];
+    public getExceptionTypes(): Class<any>[];
+    public equals(param0: Object): boolean;
+    public getGenericReturnType(): Type;
+    public getName(): string;
+    public getModifiers(): number;
+    public isSynthetic(): boolean;
+    public getParameterTypes(): Class<any>[];
+    public getDeclaringClass(): Class<any>;
+    public isDefault(): boolean;
+    public getReturnType(): Class<any>;
+    public getDefaultValue(): Object;
+}

@@ -1,0 +1,35 @@
+import OutputStream from '../../java/io/OutputStream';
+import Enumeration from '../../java/util/Enumeration';
+import Date from '../../java/util/Date';
+import Key from '../../java/security/Key';
+import Certificate from '../../java/security/cert/Certificate';
+import ProtectionParameter from '../../java/security/KeyStore/ProtectionParameter';
+import Entry from '../../java/security/KeyStore/Entry';
+import LoadStoreParameter from '../../java/security/KeyStore/LoadStoreParameter';
+import Class from '../../java/lang/Class';
+import InputStream from '../../java/io/InputStream';
+export default class KeyStoreSpi {
+    public static class: Class<KeyStoreSpi>;
+    public constructor();
+    public engineStore(param0: OutputStream, param1: string[]): void;
+    public engineLoad(param0: InputStream, param1: string[]): void;
+    public engineLoad(param0: LoadStoreParameter): void;
+    public engineGetKey(param0: string, param1: string[]): Key;
+    public engineSetCertificateEntry(param0: string, param1: Certificate): void;
+    public engineGetCertificate(param0: string): Certificate;
+    public engineSetKeyEntry(param0: string, param1: number[], param2: Certificate[]): void;
+    public engineGetEntry(param0: string, param1: ProtectionParameter): Entry;
+    public engineGetCreationDate(param0: string): Date;
+    public engineSetKeyEntry(param0: string, param1: Key, param2: string[], param3: Certificate[]): void;
+    public engineSetEntry(param0: string, param1: Entry, param2: ProtectionParameter): void;
+    public engineIsKeyEntry(param0: string): boolean;
+    public engineIsCertificateEntry(param0: string): boolean;
+    public engineGetCertificateChain(param0: string): Certificate[];
+    public engineAliases(): Enumeration<any>;
+    public engineSize(): number;
+    public engineDeleteEntry(param0: string): void;
+    public engineGetCertificateAlias(param0: Certificate): string;
+    public engineStore(param0: LoadStoreParameter): void;
+    public engineContainsAlias(param0: string): boolean;
+    public engineEntryInstanceOf(param0: string, param1: Class<any>): boolean;
+}

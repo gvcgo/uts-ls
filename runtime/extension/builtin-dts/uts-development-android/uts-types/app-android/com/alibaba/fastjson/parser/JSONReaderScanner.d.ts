@@ -1,0 +1,33 @@
+import ThreadLocal from '../../../../java/lang/ThreadLocal';
+import Reader from '../../../../java/io/Reader';
+import SymbolTable from '../../../../com/alibaba/fastjson/parser/SymbolTable';
+import BigDecimal from '../../../../java/math/BigDecimal';
+import JSONLexerBase from '../../../../com/alibaba/fastjson/parser/JSONLexerBase';
+import Class from '../../../../java/lang/Class';
+import Number from '../../../../java/lang/Number';
+export default class JSONReaderScanner extends JSONLexerBase {
+    public static class: Class<JSONReaderScanner>;
+    public constructor(param0: string, param1: number);
+    public constructor(param0: string);
+    public constructor(param0: string[], param1: number, param2: number);
+    public constructor(param0: Reader, param1: number);
+    public constructor(param0: Reader);
+    public constructor(param0: string[], param1: number);
+    public indexOf(param0: string, param1: number): number;
+    public decimalValue(param0: boolean): Number;
+    public subString(param0: number, param1: number): string;
+    public close(): void;
+    public charAt(param0: number): string;
+    public bytesValue(): number[];
+    protected copyTo(param0: number, param1: number, param2: string[]): void;
+    public charArrayCompare(param0: string[]): boolean;
+    public isEOF(): boolean;
+    public next(): string;
+    public decimalValue(): BigDecimal;
+    public stringVal(): string;
+    public isBlankInput(): boolean;
+    protected arrayCopy(param0: number, param1: string[], param2: number, param3: number): void;
+    public numberString(): string;
+    public addSymbol(param0: number, param1: number, param2: number, param3: SymbolTable): string;
+    public sub_chars(param0: number, param1: number): string[];
+}

@@ -1,0 +1,36 @@
+import GregorianCalendar from '../../../java/util/GregorianCalendar';
+import XMLGregorianCalendar from '../../../javax/xml/datatype/XMLGregorianCalendar';
+import BigDecimal from '../../../java/math/BigDecimal';
+import Duration from '../../../javax/xml/datatype/Duration';
+import BigInteger from '../../../java/math/BigInteger';
+import Class from '../../../java/lang/Class';
+import ClassLoader from '../../../java/lang/ClassLoader';
+export default class DatatypeFactory {
+    public static class: Class<DatatypeFactory>;
+    public static DATATYPEFACTORY_PROPERTY: string;
+    public static DATATYPEFACTORY_IMPLEMENTATION_CLASS: string;
+    protected constructor();
+    public newXMLGregorianCalendar(param0: BigInteger, param1: number, param2: number, param3: number, param4: number, param5: number, param6: BigDecimal, param7: number): XMLGregorianCalendar;
+    public newDurationYearMonth(param0: number): Duration;
+    public newXMLGregorianCalendarTime(param0: number, param1: number, param2: number, param3: BigDecimal, param4: number): XMLGregorianCalendar;
+    public newDurationDayTime(param0: string): Duration;
+    public newDurationDayTime(param0: boolean, param1: BigInteger, param2: BigInteger, param3: BigInteger, param4: BigInteger): Duration;
+    public newDuration(param0: boolean, param1: BigInteger, param2: BigInteger, param3: BigInteger, param4: BigInteger, param5: BigInteger, param6: BigDecimal): Duration;
+    public newDurationDayTime(param0: number): Duration;
+    public newXMLGregorianCalendar(): XMLGregorianCalendar;
+    public newXMLGregorianCalendar(param0: number, param1: number, param2: number, param3: number, param4: number, param5: number, param6: number, param7: number): XMLGregorianCalendar;
+    public newXMLGregorianCalendarDate(param0: number, param1: number, param2: number, param3: number): XMLGregorianCalendar;
+    public newDurationDayTime(param0: boolean, param1: number, param2: number, param3: number, param4: number): Duration;
+    public newDuration(param0: number): Duration;
+    public newDurationYearMonth(param0: boolean, param1: number, param2: number): Duration;
+    public newDurationYearMonth(param0: string): Duration;
+    public newXMLGregorianCalendar(param0: GregorianCalendar): XMLGregorianCalendar;
+    public newDuration(param0: string): Duration;
+    public newDurationYearMonth(param0: boolean, param1: BigInteger, param2: BigInteger): Duration;
+    public newXMLGregorianCalendarTime(param0: number, param1: number, param2: number, param3: number): XMLGregorianCalendar;
+    public newDuration(param0: boolean, param1: number, param2: number, param3: number, param4: number, param5: number, param6: number): Duration;
+    public newXMLGregorianCalendarTime(param0: number, param1: number, param2: number, param3: number, param4: number): XMLGregorianCalendar;
+    public newXMLGregorianCalendar(param0: string): XMLGregorianCalendar;
+    public static newInstance(param0: string, param1: ClassLoader): DatatypeFactory;
+    public static newInstance(): DatatypeFactory;
+}

@@ -1,0 +1,34 @@
+import List from '../../../../java/util/List';
+import CharSequence from '../../../../java/lang/CharSequence';
+import ShortcutInfo from '../../../../android/content/pm/ShortcutInfo';
+import NotificationChannel from '../../../../android/app/NotificationChannel';
+import Object from '../../../../java/lang/Object';
+import Class from '../../../../java/lang/Class';
+export default class Ranking {
+    public static class: Class<Ranking>;
+    public static USER_SENTIMENT_NEGATIVE: number;
+    public static USER_SENTIMENT_POSITIVE: number;
+    public static USER_SENTIMENT_NEUTRAL: number;
+    public static VISIBILITY_NO_OVERRIDE: number;
+    public constructor();
+    public getImportance(): number;
+    public getKey(): string;
+    public getUserSentiment(): number;
+    public isAmbient(): boolean;
+    public getConversationShortcutInfo(): ShortcutInfo;
+    public canBubble(): boolean;
+    public getSmartActions(): List<any>;
+    public getLockscreenVisibilityOverride(): number;
+    public getOverrideGroupKey(): string;
+    public equals(param0: Object): boolean;
+    public getSmartReplies(): List<any>;
+    public getLastAudiblyAlertedMillis(): number;
+    public isSuspended(): boolean;
+    public getRank(): number;
+    public getSuppressedVisualEffects(): number;
+    public matchesInterruptionFilter(): boolean;
+    public isConversation(): boolean;
+    public canShowBadge(): boolean;
+    public getChannel(): NotificationChannel;
+    public getImportanceExplanation(): CharSequence;
+}

@@ -1,0 +1,36 @@
+import Parcelable from '../../../android/os/Parcelable';
+import CharSequence from '../../../java/lang/CharSequence';
+import DataSetObservable from '../../../android/database/DataSetObservable';
+import ViewGroup from '../../../android/view/ViewGroup';
+import View from '../../../android/view/View';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+import ClassLoader from '../../../java/lang/ClassLoader';
+import DataSetObserver from '../../../android/database/DataSetObserver';
+export default class PagerAdapter {
+    public static class: Class<PagerAdapter>;
+    public static POSITION_UNCHANGED: number;
+    public static POSITION_NONE: number;
+    public constructor();
+    public destroyItem(param0: View, param1: number, param2: Object): void;
+    public unregisterDataSetObserver(param0: DataSetObserver): void;
+    public instantiateItem(param0: ViewGroup, param1: number): Object;
+    public destroyItem(param0: ViewGroup, param1: number, param2: Object): void;
+    public startUpdate(param0: View): void;
+    public registerDataSetObserver(param0: DataSetObserver): void;
+    public getCount(): number;
+    public getPageTitle(param0: number): CharSequence;
+    public startUpdate(param0: ViewGroup): void;
+    public finishUpdate(param0: View): void;
+    public restoreState(param0: Parcelable, param1: ClassLoader): void;
+    public notifyDataSetChanged(): void;
+    public getPageWidth(param0: number): number;
+    public saveState(): Parcelable;
+    public isViewFromObject(param0: View, param1: Object): boolean;
+    public setViewPagerObserver(param0: DataSetObserver): void;
+    public instantiateItem(param0: View, param1: number): Object;
+    public setPrimaryItem(param0: View, param1: number, param2: Object): void;
+    public getItemPosition(param0: Object): number;
+    public setPrimaryItem(param0: ViewGroup, param1: number, param2: Object): void;
+    public finishUpdate(param0: ViewGroup): void;
+}

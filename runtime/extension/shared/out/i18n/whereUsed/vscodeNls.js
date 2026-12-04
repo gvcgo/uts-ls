@@ -1,0 +1,1 @@
+"use strict";function setVscodeNls(s){s.addGlossary("lsstatus.activate.success","✅uni-app x语言服务已激活","✅uni-app x Language Service is activated"),s.addGlossary("lsstatus.activate.failed","❌语法助手服务激活失败","❌Initializing language server failed")}Object.defineProperty(exports,"__esModule",{value:!0}),exports.setVscodeNls=void 0,exports.setVscodeNls=setVscodeNls;

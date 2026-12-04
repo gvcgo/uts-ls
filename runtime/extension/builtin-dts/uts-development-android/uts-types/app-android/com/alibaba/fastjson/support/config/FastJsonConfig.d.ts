@@ -1,0 +1,33 @@
+import SerializeFilter from '../../../../../com/alibaba/fastjson/serializer/SerializeFilter';
+import { SerializerFeature } from '../../../../../com/alibaba/fastjson/serializer/SerializerFeature';
+import SerializeConfig from '../../../../../com/alibaba/fastjson/serializer/SerializeConfig';
+import Charset from '../../../../../java/nio/charset/Charset';
+import ParseProcess from '../../../../../com/alibaba/fastjson/parser/deserializer/ParseProcess';
+import Map from '../../../../../java/util/Map';
+import Class from '../../../../../java/lang/Class';
+import { Feature } from '../../../../../com/alibaba/fastjson/parser/Feature';
+import ParserConfig from '../../../../../com/alibaba/fastjson/parser/ParserConfig';
+export default class FastJsonConfig {
+    public static class: Class<FastJsonConfig>;
+    public constructor();
+    public setDateFormat(param0: string): void;
+    public setWriteContentLength(param0: boolean): void;
+    public setFeatures(param0: Feature[]): void;
+    public setParseProcess(param0: ParseProcess): void;
+    public getFeatures(): Feature[];
+    public getDateFormat(): string;
+    public getParseProcess(): ParseProcess;
+    public setCharset(param0: Charset): void;
+    public getSerializeConfig(): SerializeConfig;
+    public isWriteContentLength(): boolean;
+    public setParserConfig(param0: ParserConfig): void;
+    public setClassSerializeFilters(param0: Map<any, any>): void;
+    public setSerializeFilters(param0: SerializeFilter[]): void;
+    public getCharset(): Charset;
+    public getSerializeFilters(): SerializeFilter[];
+    public getClassSerializeFilters(): Map<any, any>;
+    public getSerializerFeatures(): SerializerFeature[];
+    public getParserConfig(): ParserConfig;
+    public setSerializeConfig(param0: SerializeConfig): void;
+    public setSerializerFeatures(param0: SerializerFeature[]): void;
+}

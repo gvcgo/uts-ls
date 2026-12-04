@@ -1,0 +1,32 @@
+import Context from '../../android/content/Context';
+import CharSequence from '../../java/lang/CharSequence';
+import Editable from '../../android/text/Editable';
+import { TruncateAt } from '../../android/text/TextUtils/TruncateAt';
+import TextView from '../../android/widget/TextView';
+import AttributeSet from '../../android/util/AttributeSet';
+import Class from '../../java/lang/Class';
+import { BufferType } from '../../android/widget/TextView/BufferType';
+import MovementMethod from '../../android/text/method/MovementMethod';
+export default class EditText extends TextView {
+    public static class: Class<EditText>;
+    public constructor(param0: Context, param1: AttributeSet);
+    public constructor(param0: Context);
+    public constructor(param0: Context, param1: AttributeSet, param2: number);
+    public constructor(param0: Context, param1: AttributeSet, param2: number, param3: number);
+    public selectAll(): void;
+    public setText(param0: number): void;
+    public setText(param0: CharSequence): void;
+    protected getDefaultMovementMethod(): MovementMethod;
+    public getText(): Editable;
+    protected getDefaultEditable(): boolean;
+    public setText(param0: CharSequence, param1: BufferType): void;
+    public getText(): CharSequence;
+    public setSelection(param0: number, param1: number): void;
+    public setEllipsize(param0: TruncateAt): void;
+    public setText(param0: string[], param1: number, param2: number): void;
+    public extendSelection(param0: number): void;
+    public setSelection(param0: number): void;
+    public getFreezesText(): boolean;
+    public setText(param0: number, param1: BufferType): void;
+    public getAccessibilityClassName(): CharSequence;
+}

@@ -1,0 +1,38 @@
+import Iterator from '../../../java/util/Iterator';
+import Collection from '../../../java/util/Collection';
+import AbstractQueue from '../../../java/util/AbstractQueue';
+import BlockingQueue from '../../../java/util/concurrent/BlockingQueue';
+import { TimeUnit } from '../../../java/util/concurrent/TimeUnit';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+import Delayed from '../../../java/util/concurrent/Delayed';
+export default class DelayQueue<E> extends AbstractQueue implements BlockingQueue {
+    public static class: Class<DelayQueue<any>>;
+    public constructor(param0: Collection<any>);
+    public constructor();
+    public drainTo(param0: Collection<any>, param1: number): number;
+    public take(): Object;
+    public put(param0: Delayed): void;
+    public add(param0: Delayed): boolean;
+    public drainTo(param0: Collection<any>): number;
+    public peek(): Delayed;
+    public clear(): void;
+    public offer(param0: Delayed): boolean;
+    public poll(): Delayed;
+    public iterator(): Iterator<any>;
+    public remove(param0: Object): boolean;
+    public toArray<T>(param0: Object[]): Object[];
+    public remainingCapacity(): number;
+    public offer(param0: Object): boolean;
+    public poll(param0: number, param1: TimeUnit): Delayed;
+    public take(): Delayed;
+    public peek(): Object;
+    public offer(param0: Delayed, param1: number, param2: TimeUnit): boolean;
+    public poll(param0: number, param1: TimeUnit): Object;
+    public add(param0: Object): boolean;
+    public size(): number;
+    public offer(param0: Object, param1: number, param2: TimeUnit): boolean;
+    public put(param0: Object): void;
+    public toArray(): Object[];
+    public poll(): Object;
+}

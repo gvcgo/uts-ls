@@ -1,0 +1,10 @@
+export function component2(param0: Location): number;
+export function component1(param0: Location): number;
+import GnssStatusCompat from './GnssStatusCompat';
+export { GnssStatusCompat };
+import GpsStatusWrapper from './GpsStatusWrapper';
+export { GpsStatusWrapper };
+import LocationManagerCompat from './LocationManagerCompat';
+export { LocationManagerCompat };
+import GnssStatusWrapper from './GnssStatusWrapper';
+export { GnssStatusWrapper };

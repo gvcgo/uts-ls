@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.styleDataProviderHandler=void 0;const serviceTypes_1=require("../serviceTypes"),styleDataProviderHandler=new serviceTypes_1.StyleDataProviderHandler;exports.styleDataProviderHandler=styleDataProviderHandler;

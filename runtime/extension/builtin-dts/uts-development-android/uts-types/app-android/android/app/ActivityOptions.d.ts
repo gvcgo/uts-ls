@@ -1,0 +1,34 @@
+import Context from '../../android/content/Context';
+import Rect from '../../android/graphics/Rect';
+import Bundle from '../../android/os/Bundle';
+import Pair from '../../android/util/Pair';
+import PendingIntent from '../../android/app/PendingIntent';
+import Bitmap from '../../android/graphics/Bitmap';
+import View from '../../android/view/View';
+import Class from '../../java/lang/Class';
+import Activity from '../../android/app/Activity';
+export default class ActivityOptions {
+    public static class: Class<ActivityOptions>;
+    public static EXTRA_USAGE_TIME_REPORT_PACKAGES: string;
+    public static EXTRA_USAGE_TIME_REPORT: string;
+    public constructor();
+    public getLaunchDisplayId(): number;
+    public toString(): string;
+    public requestUsageTimeReport(param0: PendingIntent): void;
+    public setLockTaskEnabled(param0: boolean): ActivityOptions;
+    public getLaunchBounds(): Rect;
+    public update(param0: ActivityOptions): void;
+    public toBundle(): Bundle;
+    public getLockTaskMode(): boolean;
+    public setLaunchDisplayId(param0: number): ActivityOptions;
+    public setLaunchBounds(param0: Rect): ActivityOptions;
+    public setAppVerificationBundle(param0: Bundle): ActivityOptions;
+    public static makeClipRevealAnimation(param0: View, param1: number, param2: number, param3: number, param4: number): ActivityOptions;
+    public static makeScaleUpAnimation(param0: View, param1: number, param2: number, param3: number, param4: number): ActivityOptions;
+    public static makeBasic(): ActivityOptions;
+    public static makeSceneTransitionAnimation(param0: Activity, param1: View, param2: string): ActivityOptions;
+    public static makeCustomAnimation(param0: Context, param1: number, param2: number): ActivityOptions;
+    public static makeTaskLaunchBehind(): ActivityOptions;
+    public static makeSceneTransitionAnimation(param0: Activity, param1: Pair<any, any>[]): ActivityOptions;
+    public static makeThumbnailScaleUpAnimation(param0: View, param1: Bitmap, param2: number, param3: number): ActivityOptions;
+}

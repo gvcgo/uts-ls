@@ -1,0 +1,34 @@
+import ZenPolicy from '../../android/service/notification/ZenPolicy';
+import Parcelable from '../../android/os/Parcelable';
+import ComponentName from '../../android/content/ComponentName';
+import Uri from '../../android/net/Uri';
+import Creator from '../../android/os/Parcelable/Creator';
+import Parcel from '../../android/os/Parcel';
+import Object from '../../java/lang/Object';
+import Class from '../../java/lang/Class';
+export default class AutomaticZenRule implements Parcelable {
+    public static class: Class<AutomaticZenRule>;
+    public static CREATOR: Creator<any>;
+    public constructor(param0: Parcel);
+    public constructor(param0: string, param1: ComponentName, param2: ComponentName, param3: Uri, param4: ZenPolicy, param5: number, param6: boolean);
+    public constructor(param0: string, param1: ComponentName, param2: Uri, param3: number, param4: boolean);
+    public getCreationTime(): number;
+    public toString(): string;
+    public equals(param0: Object): boolean;
+    public getConfigurationActivity(): ComponentName;
+    public getInterruptionFilter(): number;
+    public getName(): string;
+    public setInterruptionFilter(param0: number): void;
+    public getZenPolicy(): ZenPolicy;
+    public isEnabled(): boolean;
+    public setConfigurationActivity(param0: ComponentName): void;
+    public getConditionId(): Uri;
+    public setEnabled(param0: boolean): void;
+    public describeContents(): number;
+    public getOwner(): ComponentName;
+    public setZenPolicy(param0: ZenPolicy): void;
+    public setName(param0: string): void;
+    public writeToParcel(param0: Parcel, param1: number): void;
+    public setConditionId(param0: Uri): void;
+    public hashCode(): number;
+}

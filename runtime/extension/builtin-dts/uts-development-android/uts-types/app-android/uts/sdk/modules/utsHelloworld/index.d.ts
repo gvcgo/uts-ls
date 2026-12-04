@@ -1,0 +1,12 @@
+import JsonParamOptionsJSONObject from './JsonParamOptionsJSONObject';
+export { JsonParamOptionsJSONObject };
+import JsonParamOptions from './JsonParamOptions';
+export { JsonParamOptions };
+export function callWithoutParamByJs(param0: io.dcloud.uts.UTSCallback): io.dcloud.uts.UTSJSONObject;
+export function callWithJSONParam(param0: JsonParamOptions): io.dcloud.uts.UTSJSONObject;
+export function callWithJSONParamByJs(param0: JsonParamOptionsJSONObject): io.dcloud.uts.UTSJSONObject;
+export function callWithoutParam(param0: Function0<any>): io.dcloud.uts.UTSJSONObject;
+export function callWithStringParamByJs(param0: string, param1: io.dcloud.uts.UTSCallback): io.dcloud.uts.UTSJSONObject;
+export function callWithStringParam(param0: string, param1: Function1<any>): io.dcloud.uts.UTSJSONObject;
+import inputJSON from './inputJSON';
+export { inputJSON };

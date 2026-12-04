@@ -1,0 +1,33 @@
+import Context from '../../android/content/Context';
+import ImageView from '../../android/widget/ImageView';
+import Filter from '../../android/widget/Filter';
+import ThemedSpinnerAdapter from '../../android/widget/ThemedSpinnerAdapter';
+import ViewGroup from '../../android/view/ViewGroup';
+import List from '../../java/util/List';
+import TextView from '../../android/widget/TextView';
+import BaseAdapter from '../../android/widget/BaseAdapter';
+import View from '../../android/view/View';
+import Object from '../../java/lang/Object';
+import Class from '../../java/lang/Class';
+import Filterable from '../../android/widget/Filterable';
+import Theme from '../../android/content/res/Resources/Theme';
+import ViewBinder from '../../android/widget/SimpleAdapter/ViewBinder';
+export default class SimpleAdapter extends BaseAdapter implements Filterable, ThemedSpinnerAdapter {
+    public static class: Class<SimpleAdapter>;
+    static ViewBinder: typeof ViewBinder;
+    public constructor(param0: Context, param1: List<any>, param2: number, param3: string[], param4: number[]);
+    public getItem(param0: number): Object;
+    public getDropDownViewTheme(): Theme;
+    public setDropDownViewTheme(param0: Theme): void;
+    public getItemId(param0: number): number;
+    public getViewBinder(): ViewBinder;
+    public getFilter(): Filter;
+    public setViewImage(param0: ImageView, param1: string): void;
+    public getDropDownView(param0: number, param1: View, param2: ViewGroup): View;
+    public setDropDownViewResource(param0: number): void;
+    public setViewBinder(param0: ViewBinder): void;
+    public getCount(): number;
+    public setViewImage(param0: ImageView, param1: number): void;
+    public setViewText(param0: TextView, param1: string): void;
+    public getView(param0: number, param1: View, param2: ViewGroup): View;
+}

@@ -1,0 +1,31 @@
+import Context from '../../../../../android/content/Context';
+import WXSDKInstance from '../../../../../com/taobao/weex/WXSDKInstance';
+import WXSlider from '../../../../../com/taobao/weex/ui/component/WXSlider';
+import WXVContainer from '../../../../../com/taobao/weex/ui/component/WXVContainer';
+import BasicComponentData from '../../../../../com/taobao/weex/ui/action/BasicComponentData';
+import View from '../../../../../android/view/View';
+import Creator from '../../../../../com/taobao/weex/ui/component/WXSliderNeighbor/Creator';
+import Object from '../../../../../java/lang/Object';
+import Class from '../../../../../java/lang/Class';
+import BaseFrameLayout from '../../../../../com/taobao/weex/ui/view/BaseFrameLayout';
+import ZoomTransformer from '../../../../../com/taobao/weex/ui/component/WXSliderNeighbor/ZoomTransformer';
+import WXComponent from '../../../../../com/taobao/weex/ui/component/WXComponent';
+export default class WXSliderNeighbor extends WXSlider {
+    public static class: Class<WXSliderNeighbor>;
+    public static NEIGHBOR_SPACE: string;
+    public static NEIGHBOR_SCALE: string;
+    public static CURRENT_ITEM_SCALE: string;
+    public static NEIGHBOR_ALPHA: string;
+    static Creator: typeof Creator;
+    public constructor(param0: WXSDKInstance, param1: WXVContainer<any>, param2: BasicComponentData<any>);
+    public setNeighborAlpha(param0: string): void;
+    public createTransformer(): ZoomTransformer;
+    public addSubView(param0: View, param1: number): void;
+    protected initComponentHostView(param0: Context): BaseFrameLayout;
+    protected initComponentHostView(param0: Context): View;
+    protected setProperty(param0: string, param1: Object): boolean;
+    public setNeighborSpace(param0: string): void;
+    public setCurrentItemScale(param0: string): void;
+    public setNeighborScale(param0: string): void;
+    public bindData(param0: WXComponent<any>): void;
+}

@@ -1,0 +1,34 @@
+import Parcelable from '../../../android/os/Parcelable';
+import Creator from '../../../android/os/Parcelable/Creator';
+import Class from '../../../java/lang/Class';
+import Printer from '../../../android/util/Printer';
+import ComponentInfo from '../../../android/content/pm/ComponentInfo';
+import Parcel from '../../../android/os/Parcel';
+export default class ServiceInfo extends ComponentInfo implements Parcelable {
+    public static class: Class<ServiceInfo>;
+    public flags: number;
+    public permission: string;
+    public static FOREGROUND_SERVICE_TYPE_MEDIA_PROJECTION: number;
+    public static FOREGROUND_SERVICE_TYPE_MEDIA_PLAYBACK: number;
+    public static FOREGROUND_SERVICE_TYPE_CONNECTED_DEVICE: number;
+    public static FLAG_ISOLATED_PROCESS: number;
+    public static FOREGROUND_SERVICE_TYPE_CAMERA: number;
+    public static FOREGROUND_SERVICE_TYPE_DATA_SYNC: number;
+    public static FOREGROUND_SERVICE_TYPE_PHONE_CALL: number;
+    public static CREATOR: Creator<any>;
+    public static FLAG_SINGLE_USER: number;
+    public static FOREGROUND_SERVICE_TYPE_MICROPHONE: number;
+    public static FOREGROUND_SERVICE_TYPE_LOCATION: number;
+    public static FOREGROUND_SERVICE_TYPE_MANIFEST: number;
+    public static FLAG_EXTERNAL_SERVICE: number;
+    public static FLAG_USE_APP_ZYGOTE: number;
+    public static FOREGROUND_SERVICE_TYPE_NONE: number;
+    public static FLAG_STOP_WITH_TASK: number;
+    public constructor(param0: ServiceInfo);
+    public constructor();
+    public toString(): string;
+    public getForegroundServiceType(): number;
+    public dump(param0: Printer, param1: string): void;
+    public describeContents(): number;
+    public writeToParcel(param0: Parcel, param1: number): void;
+}

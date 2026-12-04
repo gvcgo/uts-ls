@@ -1,0 +1,31 @@
+import Cloneable from '../../java/lang/Cloneable';
+import Collection from '../../java/util/Collection';
+import Set from '../../java/util/Set';
+import Serializable from '../../java/io/Serializable';
+import AbstractMap from '../../java/util/AbstractMap';
+import Enum from '../../java/lang/Enum';
+import Map from '../../java/util/Map';
+import Object from '../../java/lang/Object';
+import Class from '../../java/lang/Class';
+export default class EnumMap<K, V> extends AbstractMap implements Serializable, Cloneable {
+    public static class: Class<EnumMap<any, any>>;
+    public constructor(param0: Map<any, any>);
+    public constructor(param0: Class<any>);
+    public constructor(param0: EnumMap<any, any>);
+    public get(param0: Object): Object;
+    public containsValue(param0: Object): boolean;
+    public equals(param0: Object): boolean;
+    public clone(): EnumMap<any, any>;
+    public put(param0: Enum<any>, param1: Object): Object;
+    public values(): Collection<any>;
+    public put(param0: Object, param1: Object): Object;
+    public putAll(param0: Map<any, any>): void;
+    public keySet(): Set<any>;
+    public size(): number;
+    public containsKey(param0: Object): boolean;
+    public remove(param0: Object): Object;
+    public clone(): Object;
+    public clear(): void;
+    public entrySet(): Set<any>;
+    public hashCode(): number;
+}

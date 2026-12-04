@@ -1,0 +1,31 @@
+import IOException from '../../../../java/io/IOException';
+import Reader from '../../../../java/io/Reader';
+import { JsonToken } from '../../../../com/google/gson/stream/JsonToken';
+import Closeable from '../../../../java/io/Closeable';
+import Class from '../../../../java/lang/Class';
+export default class JsonReader implements Closeable {
+    public static class: Class<JsonReader>;
+    public peeked: number;
+    public constructor(param0: Reader);
+    public getPath(): string;
+    public toString(): string;
+    public beginArray(): void;
+    public nextLong(): number;
+    public close(): void;
+    public endObject(): void;
+    public endArray(): void;
+    public nextString(): string;
+    public skipValue(): void;
+    public nextDouble(): number;
+    public isLenient(): boolean;
+    public nextInt(): number;
+    public nextName(): string;
+    public doPeek(): number;
+    public nextBoolean(): boolean;
+    public peek(): JsonToken;
+    public setLenient(param0: boolean): void;
+    public beginObject(): void;
+    public nextNull(): void;
+    public hasNext(): boolean;
+    public locationString(): string;
+}

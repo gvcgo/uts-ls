@@ -1,0 +1,32 @@
+import Builder from '../../../android/view/textclassifier/TextClassification/Builder';
+import Bundle from '../../../android/os/Bundle';
+import Parcelable from '../../../android/os/Parcelable';
+import CharSequence from '../../../java/lang/CharSequence';
+import Request from '../../../android/view/textclassifier/TextClassification/Request';
+import Creator from '../../../android/os/Parcelable/Creator';
+import Intent from '../../../android/content/Intent';
+import Drawable from '../../../android/graphics/drawable/Drawable';
+import Parcel from '../../../android/os/Parcel';
+import List from '../../../java/util/List';
+import Class from '../../../java/lang/Class';
+import OnClickListener from '../../../android/view/View/OnClickListener';
+export default class TextClassification implements Parcelable {
+    public static class: Class<TextClassification>;
+    public static CREATOR: Creator<any>;
+    static Builder: typeof Builder;
+    static Request: typeof Request;
+    public getId(): string;
+    public getConfidenceScore(param0: string): number;
+    public getIcon(): Drawable;
+    public toString(): string;
+    public getText(): string;
+    public getExtras(): Bundle;
+    public getOnClickListener(): OnClickListener;
+    public getIntent(): Intent;
+    public describeContents(): number;
+    public getEntityCount(): number;
+    public getEntity(param0: number): string;
+    public getLabel(): CharSequence;
+    public writeToParcel(param0: Parcel, param1: number): void;
+    public getActions(): List<any>;
+}

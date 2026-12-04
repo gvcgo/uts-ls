@@ -1,0 +1,38 @@
+import Context from '../../../android/content/Context';
+import Creator from '../../../android/os/Parcelable/Creator';
+import Parcel from '../../../android/os/Parcel';
+import TextPaint from '../../../android/text/TextPaint';
+import Locale from '../../../java/util/Locale';
+import CharacterStyle from '../../../android/text/style/CharacterStyle';
+import Class from '../../../java/lang/Class';
+import Object from '../../../java/lang/Object';
+import ParcelableSpan from '../../../android/text/ParcelableSpan';
+export default class SuggestionSpan extends CharacterStyle implements ParcelableSpan {
+    public static class: Class<SuggestionSpan>;
+    public static SUGGESTIONS_MAX_SIZE: number;
+    public static ACTION_SUGGESTION_PICKED: string;
+    public static FLAG_MISSPELLED: number;
+    public static FLAG_AUTO_CORRECTION: number;
+    public static FLAG_GRAMMAR_ERROR: number;
+    public static SUGGESTION_SPAN_PICKED_AFTER: string;
+    public static CREATOR: Creator<any>;
+    public static FLAG_EASY_CORRECT: number;
+    public static SUGGESTION_SPAN_PICKED_BEFORE: string;
+    public static SUGGESTION_SPAN_PICKED_HASHCODE: string;
+    public constructor(param0: Locale, param1: string[], param2: number);
+    public constructor(param0: Context, param1: Locale, param2: string[], param3: number, param4: Class<any>);
+    public constructor(param0: Parcel);
+    public constructor(param0: Context, param1: string[], param2: number);
+    public updateDrawState(param0: TextPaint): void;
+    public getLocale(): string;
+    public hashCode(): number;
+    public getUnderlineColor(): number;
+    public getSpanTypeId(): number;
+    public equals(param0: Object): boolean;
+    public describeContents(): number;
+    public setFlags(param0: number): void;
+    public getFlags(): number;
+    public getSuggestions(): string[];
+    public writeToParcel(param0: Parcel, param1: number): void;
+    public getLocaleObject(): Locale;
+}

@@ -1,0 +1,41 @@
+import * as ObjectiveC from 'ObjectiveC';
+import * as Foundation from 'Foundation';
+import * as Metal from 'Metal';
+import * as MetalPerformanceShaders from 'MetalPerformanceShaders';
+import * as Swift from 'Swift';
+
+/**
+ * A filter that finds the maximum pixel value in a rectangular region centered around each pixel in the source image. 
+ */
+export class MPSImageAreaMax extends MetalPerformanceShaders.MPSUnaryImageKernel{
+    /**
+     * The height of the filter window. Must be an odd number.
+     */
+    kernelHeight: Swift.Int
+    /**
+     * The width of the filter window. Must be an odd number.
+     */
+    kernelWidth: Swift.Int
+    /**
+     * Initializes the kernel with a specified width and height.
+     * @paramLabel device
+     * @paramLabel kernelWidth
+     * @paramLabel kernelHeight
+     */
+    constructor(device: Metal.MTLDevice, kernelWidth: Swift.Int, kernelHeight: Swift.Int);
+    /**
+     * Initializes the kernel with a specified width and height.
+     * @paramLabel coder
+     * @paramLabel device
+     */
+    constructor(coder: Foundation.NSCoder, device: Metal.MTLDevice);
+    /**
+     * Initializes the kernel with a specified width and height.
+     * @paramLabel coder
+     */
+    constructor(coder: Foundation.NSCoder);
+    /**
+     * Initializes the kernel with a specified width and height.
+     */
+    constructor();
+}

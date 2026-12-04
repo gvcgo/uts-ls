@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.providers=exports.jqlPrefix=void 0;const providers=["alipay","aliyun","tcb"];exports.providers=providers;const jqlPrefix="let db = uniCloud.database();";exports.jqlPrefix=jqlPrefix;

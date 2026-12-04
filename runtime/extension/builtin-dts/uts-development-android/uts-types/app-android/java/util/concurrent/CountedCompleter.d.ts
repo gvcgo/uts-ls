@@ -1,0 +1,30 @@
+import Throwable from '../../../java/lang/Throwable';
+import ForkJoinTask from '../../../java/util/concurrent/ForkJoinTask';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+export default class CountedCompleter<T> extends ForkJoinTask {
+    public static class: Class<CountedCompleter<any>>;
+    protected constructor(param0: CountedCompleter<any>);
+    protected constructor(param0: CountedCompleter<any>, param1: number);
+    protected constructor();
+    public compute(): void;
+    public complete(param0: Object): void;
+    public nextComplete(): CountedCompleter<any>;
+    public setPendingCount(param0: number): void;
+    public decrementPendingCountUnlessZero(): number;
+    public firstComplete(): CountedCompleter<any>;
+    public helpComplete(param0: number): void;
+    public addToPendingCount(param0: number): void;
+    public onExceptionalCompletion(param0: Throwable, param1: CountedCompleter<any>): boolean;
+    public onCompletion(param0: CountedCompleter<any>): void;
+    public getCompleter(): CountedCompleter<any>;
+    public getRoot(): CountedCompleter<any>;
+    public propagateCompletion(): void;
+    public quietlyCompleteRoot(): void;
+    protected exec(): boolean;
+    public getRawResult(): Object;
+    public tryComplete(): void;
+    public getPendingCount(): number;
+    public compareAndSetPendingCount(param0: number, param1: number): boolean;
+    protected setRawResult(param0: Object): void;
+}

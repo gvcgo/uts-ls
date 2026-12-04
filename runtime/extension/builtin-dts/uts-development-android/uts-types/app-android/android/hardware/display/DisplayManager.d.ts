@@ -1,0 +1,30 @@
+import DisplayListener from '../../../android/hardware/display/DisplayManager/DisplayListener';
+import Surface from '../../../android/view/Surface';
+import Handler from '../../../android/os/Handler';
+import Display from '../../../android/view/Display';
+import Callback from '../../../android/hardware/display/VirtualDisplay/Callback';
+import Class from '../../../java/lang/Class';
+import VirtualDisplay from '../../../android/hardware/display/VirtualDisplay';
+export default class DisplayManager {
+    public static class: Class<DisplayManager>;
+    public static MATCH_CONTENT_FRAMERATE_UNKNOWN: number;
+    public static VIRTUAL_DISPLAY_FLAG_PRESENTATION: number;
+    public static MATCH_CONTENT_FRAMERATE_ALWAYS: number;
+    public static MATCH_CONTENT_FRAMERATE_SEAMLESSS_ONLY: number;
+    public static VIRTUAL_DISPLAY_FLAG_AUTO_MIRROR: number;
+    public static VIRTUAL_DISPLAY_FLAG_SECURE: number;
+    public static VIRTUAL_DISPLAY_FLAG_PUBLIC: number;
+    public static DISPLAY_CATEGORY_PRESENTATION: string;
+    public static MATCH_CONTENT_FRAMERATE_NEVER: number;
+    public static VIRTUAL_DISPLAY_FLAG_OWN_CONTENT_ONLY: number;
+    static DisplayListener: typeof DisplayListener;
+    public constructor();
+    public unregisterDisplayListener(param0: DisplayListener): void;
+    public getDisplays(param0: string): Display[];
+    public getDisplay(param0: number): Display;
+    public createVirtualDisplay(param0: string, param1: number, param2: number, param3: number, param4: Surface, param5: number, param6: Callback, param7: Handler): VirtualDisplay;
+    public createVirtualDisplay(param0: string, param1: number, param2: number, param3: number, param4: Surface, param5: number): VirtualDisplay;
+    public getMatchContentFrameRateUserPreference(): number;
+    public getDisplays(): Display[];
+    public registerDisplayListener(param0: DisplayListener, param1: Handler): void;
+}

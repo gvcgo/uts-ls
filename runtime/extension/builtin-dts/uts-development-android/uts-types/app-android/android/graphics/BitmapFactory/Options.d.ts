@@ -1,0 +1,31 @@
+import { Config } from '../../../android/graphics/Bitmap/Config';
+import Bitmap from '../../../android/graphics/Bitmap';
+import Class from '../../../java/lang/Class';
+import ColorSpace from '../../../android/graphics/ColorSpace';
+export default class Options {
+    public static class: Class<Options>;
+    public inPremultiplied: boolean;
+    public outColorSpace: ColorSpace;
+    public inJustDecodeBounds: boolean;
+    public inMutable: boolean;
+    public outMimeType: string;
+    public inTargetDensity: number;
+    public inPreferredConfig: Config;
+    public inPurgeable: boolean;
+    public inTempStorage: number[];
+    public inBitmap: Bitmap;
+    public mCancel: boolean;
+    public outConfig: Config;
+    public inScaled: boolean;
+    public inScreenDensity: number;
+    public inDensity: number;
+    public inDither: boolean;
+    public inPreferredColorSpace: ColorSpace;
+    public inSampleSize: number;
+    public outWidth: number;
+    public inInputShareable: boolean;
+    public outHeight: number;
+    public inPreferQualityOverSpeed: boolean;
+    public constructor();
+    public requestCancelDecode(): void;
+}

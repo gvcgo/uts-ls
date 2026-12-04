@@ -1,0 +1,15 @@
+export enum ILMessageFilterSubAction{
+    none,
+    transactionalOthers,
+    transactionalFinance,
+    transactionalOrders,
+    transactionalReminders,
+    transactionalHealth,
+    transactionalWeather,
+    transactionalCarrier,
+    transactionalRewards,
+    transactionalPublicServices,
+    promotionalOthers,
+    promotionalOffers,
+    promotionalCoupons,
+}

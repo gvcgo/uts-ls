@@ -1,0 +1,30 @@
+import Symbol from '../../../kotlinx/coroutines/internal/Symbol';
+import WhenMappings from '../../../kotlinx/coroutines/channels/ArrayChannel/WhenMappings';
+import ReentrantLock from '../../../java/util/concurrent/locks/ReentrantLock';
+import { BufferOverflow } from '../../../kotlinx/coroutines/channels/BufferOverflow';
+import Function1 from '../../../kotlin/jvm/functions/Function1';
+import AbstractChannel from '../../../kotlinx/coroutines/channels/AbstractChannel';
+import SelectInstance from '../../../kotlinx/coroutines/selects/SelectInstance';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+import Receive from '../../../kotlinx/coroutines/channels/Receive';
+import Send from '../../../kotlinx/coroutines/channels/Send';
+export default class ArrayChannel<E> extends AbstractChannel {
+    public static class: Class<ArrayChannel<any>>;
+    static WhenMappings: typeof WhenMappings;
+    public constructor(param0: number, param1: BufferOverflow, param2: Function1<any> | undefined);
+    protected isBufferEmpty(): boolean;
+    protected isBufferAlwaysFull(): boolean;
+    protected isBufferFull(): boolean;
+    protected offerSelectInternal(param0: Object, param1: SelectInstance<any>): Object;
+    protected enqueueReceiveInternal(param0: Receive<any>): boolean;
+    protected isBufferAlwaysEmpty(): boolean;
+    protected enqueueSend(param0: Send): Object | undefined;
+    protected getBufferDebugString(): string;
+    public isEmpty(): boolean;
+    protected offerInternal(param0: Object): Object;
+    protected onCancelIdempotent(param0: boolean): void;
+    protected pollInternal(): Object | undefined;
+    public isClosedForReceive(): boolean;
+    protected pollSelectInternal(param0: SelectInstance<any>): Object | undefined;
+}

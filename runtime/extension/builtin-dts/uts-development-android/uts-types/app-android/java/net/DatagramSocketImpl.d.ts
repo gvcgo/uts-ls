@@ -1,0 +1,32 @@
+import InetAddress from '../../java/net/InetAddress';
+import SocketOptions from '../../java/net/SocketOptions';
+import SocketAddress from '../../java/net/SocketAddress';
+import FileDescriptor from '../../java/io/FileDescriptor';
+import NetworkInterface from '../../java/net/NetworkInterface';
+import Class from '../../java/lang/Class';
+import DatagramPacket from '../../java/net/DatagramPacket';
+export default class DatagramSocketImpl implements SocketOptions {
+    public static class: Class<DatagramSocketImpl>;
+    protected fd: FileDescriptor;
+    protected localPort: number;
+    public constructor();
+    protected leave(param0: InetAddress): void;
+    protected joinGroup(param0: SocketAddress, param1: NetworkInterface): void;
+    protected send(param0: DatagramPacket): void;
+    protected leaveGroup(param0: SocketAddress, param1: NetworkInterface): void;
+    protected receive(param0: DatagramPacket): void;
+    protected close(): void;
+    protected peek(param0: InetAddress): number;
+    protected create(): void;
+    protected setTTL(param0: number): void;
+    protected bind(param0: number, param1: InetAddress): void;
+    protected getFileDescriptor(): FileDescriptor;
+    protected getTTL(): number;
+    protected join(param0: InetAddress): void;
+    protected getLocalPort(): number;
+    protected setTimeToLive(param0: number): void;
+    protected connect(param0: InetAddress, param1: number): void;
+    protected peekData(param0: DatagramPacket): number;
+    protected disconnect(): void;
+    protected getTimeToLive(): number;
+}

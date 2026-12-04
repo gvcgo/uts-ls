@@ -1,0 +1,32 @@
+import Class from '../../java/lang/Class';
+export default class MtpObjectInfo {
+    public static class: Class<MtpObjectInfo>;
+    public getThumbCompressedSize(): number;
+    public getCompressedSizeLong(): number;
+    public getStorageId(): number;
+    public getThumbPixHeightLong(): number;
+    public getCompressedSize(): number;
+    public getImagePixDepth(): number;
+    public getThumbPixHeight(): number;
+    public getAssociationType(): number;
+    public getSequenceNumberLong(): number;
+    public getAssociationDesc(): number;
+    public getProtectionStatus(): number;
+    public getSequenceNumber(): number;
+    public getThumbFormat(): number;
+    public getThumbPixWidth(): number;
+    public getImagePixHeightLong(): number;
+    public getImagePixWidth(): number;
+    public getParent(): number;
+    public getKeywords(): string;
+    public getThumbPixWidthLong(): number;
+    public getName(): string;
+    public getImagePixDepthLong(): number;
+    public getFormat(): number;
+    public getImagePixWidthLong(): number;
+    public getImagePixHeight(): number;
+    public getDateCreated(): number;
+    public getThumbCompressedSizeLong(): number;
+    public getDateModified(): number;
+    public getObjectHandle(): number;
+}

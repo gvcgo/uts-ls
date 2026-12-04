@@ -1,0 +1,36 @@
+import Class from '../../../java/lang/Class';
+export default class Modifier {
+    public static class: Class<Modifier>;
+    public static NATIVE: number;
+    public static VOLATILE: number;
+    public static TRANSIENT: number;
+    public static STATIC: number;
+    public static STRICT: number;
+    public static SYNCHRONIZED: number;
+    public static PUBLIC: number;
+    public static ABSTRACT: number;
+    public static PROTECTED: number;
+    public static INTERFACE: number;
+    public static PRIVATE: number;
+    public static FINAL: number;
+    public constructor();
+    public static isAbstract(param0: number): boolean;
+    public static isProtected(param0: number): boolean;
+    public static methodModifiers(): number;
+    public static constructorModifiers(): number;
+    public static parameterModifiers(): number;
+    public static isPrivate(param0: number): boolean;
+    public static isFinal(param0: number): boolean;
+    public static fieldModifiers(): number;
+    public static isVolatile(param0: number): boolean;
+    public static classModifiers(): number;
+    public static isNative(param0: number): boolean;
+    public static interfaceModifiers(): number;
+    public static isSynchronized(param0: number): boolean;
+    public static isInterface(param0: number): boolean;
+    public static isTransient(param0: number): boolean;
+    public static isStrict(param0: number): boolean;
+    public static isPublic(param0: number): boolean;
+    public static toString(param0: number): string;
+    public static isStatic(param0: number): boolean;
+}

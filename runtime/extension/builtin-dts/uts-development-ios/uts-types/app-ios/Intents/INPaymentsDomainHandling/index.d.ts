@@ -1,0 +1,2 @@
+export interface INPaymentsDomainHandling<INPaymentsDomainHandling> extends INRequestPaymentIntentHandling, NSObjectProtocol, INSendPaymentIntentHandling{
+}

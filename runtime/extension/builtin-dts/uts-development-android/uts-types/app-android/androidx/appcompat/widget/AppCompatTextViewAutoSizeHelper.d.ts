@@ -1,0 +1,35 @@
+import RectF from '../../../android/graphics/RectF';
+import StaticLayout from '../../../android/text/StaticLayout';
+import Context from '../../../android/content/Context';
+import CharSequence from '../../../java/lang/CharSequence';
+import ConcurrentHashMap from '../../../java/util/concurrent/ConcurrentHashMap';
+import Field from '../../../java/lang/reflect/Field';
+import TypedArray from '../../../android/content/res/TypedArray';
+import TextView from '../../../android/widget/TextView';
+import AttributeSet from '../../../android/util/AttributeSet';
+import TextPaint from '../../../android/text/TextPaint';
+import { Alignment } from '../../../android/text/Layout/Alignment';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+import Method from '../../../java/lang/reflect/Method';
+import Impl from '../../../androidx/appcompat/widget/AppCompatTextViewAutoSizeHelper/Impl';
+export default class AppCompatTextViewAutoSizeHelper {
+    public static class: Class<AppCompatTextViewAutoSizeHelper>;
+    public static UNSET_AUTO_SIZE_UNIFORM_CONFIGURATION_VALUE: number;
+    public constructor(param0: TextView);
+    public setAutoSizeTextTypeUniformWithPresetSizes(param0: number[], param1: number): void;
+    public getAutoSizeStepGranularity(): number;
+    public setTextSizeInternal(param0: number, param1: number): void;
+    public getAutoSizeTextAvailableSizes(): number[];
+    public createLayout(param0: CharSequence, param1: Alignment, param2: number, param3: number): StaticLayout;
+    public setAutoSizeTextTypeUniformWithConfiguration(param0: number, param1: number, param2: number, param3: number): void;
+    public initTempTextPaint(param0: number): void;
+    public getAutoSizeMinTextSize(): number;
+    public setAutoSizeTextTypeWithDefaults(param0: number): void;
+    public getAutoSizeTextType(): number;
+    public getAutoSizeMaxTextSize(): number;
+    public isAutoSizeEnabled(): boolean;
+    public autoSizeText(): void;
+    public loadFromAttributes(param0: AttributeSet, param1: number): void;
+    public static invokeAndReturnWithDefault<T>(param0: Object, param1: string, param2: Object): Object;
+}

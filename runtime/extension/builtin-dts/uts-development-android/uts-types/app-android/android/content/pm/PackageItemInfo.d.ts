@@ -1,0 +1,33 @@
+import Bundle from '../../../android/os/Bundle';
+import CharSequence from '../../../java/lang/CharSequence';
+import PackageManager from '../../../android/content/pm/PackageManager';
+import DisplayNameComparator from '../../../android/content/pm/PackageItemInfo/DisplayNameComparator';
+import XmlResourceParser from '../../../android/content/res/XmlResourceParser';
+import Drawable from '../../../android/graphics/drawable/Drawable';
+import Parcel from '../../../android/os/Parcel';
+import Class from '../../../java/lang/Class';
+import Printer from '../../../android/util/Printer';
+export default class PackageItemInfo {
+    public static class: Class<PackageItemInfo>;
+    public icon: number;
+    public name: string;
+    public banner: number;
+    public metaData: Bundle;
+    public labelRes: number;
+    public packageName: string;
+    public nonLocalizedLabel: CharSequence;
+    public logo: number;
+    static DisplayNameComparator: typeof DisplayNameComparator;
+    protected constructor(param0: Parcel);
+    public constructor();
+    public constructor(param0: PackageItemInfo);
+    protected dumpFront(param0: Printer, param1: string): void;
+    public loadLabel(param0: PackageManager): CharSequence;
+    public loadBanner(param0: PackageManager): Drawable;
+    public loadXmlMetaData(param0: PackageManager, param1: string): XmlResourceParser;
+    public loadLogo(param0: PackageManager): Drawable;
+    public writeToParcel(param0: Parcel, param1: number): void;
+    protected dumpBack(param0: Printer, param1: string): void;
+    public loadUnbadgedIcon(param0: PackageManager): Drawable;
+    public loadIcon(param0: PackageManager): Drawable;
+}

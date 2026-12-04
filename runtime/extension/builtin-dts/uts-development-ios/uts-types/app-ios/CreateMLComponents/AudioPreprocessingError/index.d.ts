@@ -1,0 +1,3 @@
+export enum AudioPreprocessingError{
+    incompatibleTargetFormatForConversion,
+}

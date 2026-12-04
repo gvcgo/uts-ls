@@ -1,0 +1,33 @@
+import 1 from '../../../../../../../com/dcloud/android/v4/view/accessibility/AccessibilityNodeInfoCompat/1';
+import CharSequence from '../../../../../../../java/lang/CharSequence';
+import Object from '../../../../../../../java/lang/Object';
+import Class from '../../../../../../../java/lang/Class';
+export default class AccessibilityActionCompat {
+    public static class: Class<AccessibilityActionCompat>;
+    public static ACTION_NEXT_AT_MOVEMENT_GRANULARITY: AccessibilityActionCompat;
+    public static ACTION_COPY: AccessibilityActionCompat;
+    public static ACTION_CLEAR_SELECTION: AccessibilityActionCompat;
+    public static ACTION_EXPAND: AccessibilityActionCompat;
+    public static ACTION_PREVIOUS_HTML_ELEMENT: AccessibilityActionCompat;
+    public static ACTION_COLLAPSE: AccessibilityActionCompat;
+    public static ACTION_SCROLL_FORWARD: AccessibilityActionCompat;
+    public static ACTION_CUT: AccessibilityActionCompat;
+    public static ACTION_FOCUS: AccessibilityActionCompat;
+    public static ACTION_CLEAR_FOCUS: AccessibilityActionCompat;
+    public static ACTION_SET_SELECTION: AccessibilityActionCompat;
+    public static ACTION_CLICK: AccessibilityActionCompat;
+    public static ACTION_PASTE: AccessibilityActionCompat;
+    public static ACTION_ACCESSIBILITY_FOCUS: AccessibilityActionCompat;
+    public static ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY: AccessibilityActionCompat;
+    public static ACTION_CLEAR_ACCESSIBILITY_FOCUS: AccessibilityActionCompat;
+    public static ACTION_LONG_CLICK: AccessibilityActionCompat;
+    public static ACTION_NEXT_HTML_ELEMENT: AccessibilityActionCompat;
+    public static ACTION_SET_TEXT: AccessibilityActionCompat;
+    public static ACTION_DISMISS: AccessibilityActionCompat;
+    public static ACTION_SELECT: AccessibilityActionCompat;
+    public static ACTION_SCROLL_BACKWARD: AccessibilityActionCompat;
+    public constructor(param0: Object, param1: any);
+    public constructor(param0: number, param1: CharSequence);
+    public getLabel(): CharSequence;
+    public getId(): number;
+}

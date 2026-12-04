@@ -1,0 +1,17 @@
+export enum MTRDoorLockOperationEventCode{
+    unknownOrMfgSpecific,
+    lock,
+    unlock,
+    lockInvalidPinOrId,
+    lockInvalidSchedule,
+    unlockInvalidPinOrId,
+    unlockInvalidSchedule,
+    oneTouchLock,
+    keyLock,
+    keyUnlock,
+    autoLock,
+    scheduleLock,
+    scheduleUnlock,
+    manualLock,
+    manualUnlock,
+}

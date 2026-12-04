@@ -1,0 +1,30 @@
+import DrawableContainer from '../../../android/graphics/drawable/DrawableContainer';
+import DrawableContainerState from '../../../android/graphics/drawable/DrawableContainer/DrawableContainerState';
+import Runnable from '../../../java/lang/Runnable';
+import Drawable from '../../../android/graphics/drawable/Drawable';
+import Animatable from '../../../android/graphics/drawable/Animatable';
+import AttributeSet from '../../../android/util/AttributeSet';
+import Class from '../../../java/lang/Class';
+import Theme from '../../../android/content/res/Resources/Theme';
+import Resources from '../../../android/content/res/Resources';
+import XmlPullParser from '../../../org/xmlpull/v1/XmlPullParser';
+export default class AnimationDrawable extends DrawableContainer implements Runnable, Animatable {
+    public static class: Class<AnimationDrawable>;
+    public constructor();
+    public run(): void;
+    public unscheduleSelf(param0: Runnable): void;
+    protected setConstantState(param0: DrawableContainerState): void;
+    public start(): void;
+    public isRunning(): boolean;
+    public stop(): void;
+    public getNumberOfFrames(): number;
+    public mutate(): Drawable;
+    public getFrame(param0: number): Drawable;
+    public setOneShot(param0: boolean): void;
+    public inflate(param0: Resources, param1: XmlPullParser, param2: AttributeSet, param3: Theme): void;
+    public addFrame(param0: Drawable, param1: number): void;
+    public isOneShot(): boolean;
+    public inflate(param0: Resources, param1: XmlPullParser, param2: AttributeSet): void;
+    public getDuration(param0: number): number;
+    public setVisible(param0: boolean, param1: boolean): boolean;
+}

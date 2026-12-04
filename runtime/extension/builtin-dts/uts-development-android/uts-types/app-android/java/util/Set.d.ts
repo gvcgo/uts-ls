@@ -1,0 +1,36 @@
+import Iterator from '../../java/util/Iterator';
+import Collection from '../../java/util/Collection';
+import Object from '../../java/lang/Object';
+import Class from '../../java/lang/Class';
+import Spliterator from '../../java/util/Spliterator';
+export default interface Set<E> extends Collection {
+    contains(param0: Object): boolean;
+    removeAll(param0: Collection<any>): boolean;
+    containsAll(param0: Collection<any>): boolean;
+    spliterator(): Spliterator<any>;
+    addAll(param0: Collection<any>): boolean;
+    clear(): void;
+    retainAll(param0: Collection<any>): boolean;
+    hashCode(): number;
+    iterator(): Iterator<any>;
+    equals(param0: Object): boolean;
+    remove(param0: Object): boolean;
+    toArray<T>(param0: Object[]): Object[];
+    isEmpty(): boolean;
+    add(param0: Object): boolean;
+    size(): number;
+    toArray(): Object[];
+    static of<E>(param0: Object, param1: Object, param2: Object, param3: Object, param4: Object): Set<any>;
+    static of<E>(param0: Object, param1: Object, param2: Object): Set<any>;
+    static of<E>(param0: Object, param1: Object, param2: Object, param3: Object, param4: Object, param5: Object, param6: Object): Set<any>;
+    static of<E>(param0: Object[]): Set<any>;
+    static copyOf<E>(param0: Collection<any>): Set<any>;
+    static of<E>(param0: Object, param1: Object, param2: Object, param3: Object, param4: Object, param5: Object): Set<any>;
+    static of<E>(param0: Object, param1: Object): Set<any>;
+    static of<E>(param0: Object, param1: Object, param2: Object, param3: Object): Set<any>;
+    static of<E>(param0: Object, param1: Object, param2: Object, param3: Object, param4: Object, param5: Object, param6: Object, param7: Object, param8: Object, param9: Object): Set<any>;
+    static of<E>(param0: Object, param1: Object, param2: Object, param3: Object, param4: Object, param5: Object, param6: Object, param7: Object): Set<any>;
+    static of<E>(param0: Object, param1: Object, param2: Object, param3: Object, param4: Object, param5: Object, param6: Object, param7: Object, param8: Object): Set<any>;
+    static of<E>(): Set<any>;
+    static of<E>(param0: Object): Set<any>;
+}

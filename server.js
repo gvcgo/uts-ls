@@ -14,6 +14,14 @@ const TLS_SCRIPT = path.join(ROOT, "node_modules", "typescript-language-server",
 const PLUGIN_DIR = path.join(RUNTIME, "jsservice", "out", "tsplugins", "node_modules");
 const INDEX_SERVER = path.join(RUNTIME, "indexservice", "out", "server", "server.js");
 
+if (!fs.existsSync(PLUGIN_DIR)) {
+  process.stderr.write(
+    `[uts-ls] DCloud language services not found at ${RUNTIME}\n` +
+      `[uts-ls] run ${path.join(ROOT, "scripts", "extract.sh")} to download and extract them\n`
+  );
+  process.exit(1);
+}
+
 // Per-server pipe keeps multiple Neovim instances from sharing one index socket.
 const APPDATA_DIR = path.join(ROOT, ".data", "hx");
 const INDEX_PIPE = path.join(ROOT, ".data", `index-${process.pid}.sock`);

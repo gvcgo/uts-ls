@@ -1,0 +1,35 @@
+import RectF from '../../../android/graphics/RectF';
+import Parcelable from '../../../android/os/Parcelable';
+import CharSequence from '../../../java/lang/CharSequence';
+import Creator from '../../../android/os/Parcelable/Creator';
+import Parcel from '../../../android/os/Parcel';
+import Builder from '../../../android/view/inputmethod/CursorAnchorInfo/Builder';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+import Matrix from '../../../android/graphics/Matrix';
+export default class CursorAnchorInfo implements Parcelable {
+    public static class: Class<CursorAnchorInfo>;
+    public static CREATOR: Creator<any>;
+    public static FLAG_HAS_VISIBLE_REGION: number;
+    public static FLAG_IS_RTL: number;
+    public static FLAG_HAS_INVISIBLE_REGION: number;
+    static Builder: typeof Builder;
+    public constructor(param0: Parcel);
+    public getComposingTextStart(): number;
+    public toString(): string;
+    public equals(param0: Object): boolean;
+    public getInsertionMarkerFlags(): number;
+    public getInsertionMarkerTop(): number;
+    public getMatrix(): Matrix;
+    public getSelectionEnd(): number;
+    public describeContents(): number;
+    public getInsertionMarkerHorizontal(): number;
+    public getCharacterBounds(param0: number): RectF;
+    public getCharacterBoundsFlags(param0: number): number;
+    public getSelectionStart(): number;
+    public writeToParcel(param0: Parcel, param1: number): void;
+    public getComposingText(): CharSequence;
+    public getInsertionMarkerBaseline(): number;
+    public getInsertionMarkerBottom(): number;
+    public hashCode(): number;
+}

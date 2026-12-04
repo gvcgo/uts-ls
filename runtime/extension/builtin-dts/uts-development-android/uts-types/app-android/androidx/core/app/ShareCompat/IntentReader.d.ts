@@ -1,0 +1,33 @@
+import Context from '../../../../android/content/Context';
+import CharSequence from '../../../../java/lang/CharSequence';
+import ComponentName from '../../../../android/content/ComponentName';
+import Uri from '../../../../android/net/Uri';
+import Intent from '../../../../android/content/Intent';
+import Drawable from '../../../../android/graphics/drawable/Drawable';
+import ArrayList from '../../../../java/util/ArrayList';
+import StringBuilder from '../../../../java/lang/StringBuilder';
+import Class from '../../../../java/lang/Class';
+import Activity from '../../../../android/app/Activity';
+export default class IntentReader {
+    public static class: Class<IntentReader>;
+    public constructor(param0: Context, param1: Intent);
+    public getType(): string;
+    public isSingleShare(): boolean;
+    public getCallingApplicationIcon(): Drawable;
+    public getText(): CharSequence;
+    public getStream(): Uri;
+    public getSubject(): string;
+    public getCallingApplicationLabel(): CharSequence;
+    public getStream(param0: number): Uri;
+    public getEmailTo(): string[];
+    public getEmailCc(): string[];
+    public getHtmlText(): string;
+    public isMultipleShare(): boolean;
+    public getStreamCount(): number;
+    public getEmailBcc(): string[];
+    public getCallingPackage(): string;
+    public isShareIntent(): boolean;
+    public getCallingActivityIcon(): Drawable;
+    public getCallingActivity(): ComponentName;
+    public static from(param0: Activity): IntentReader;
+}

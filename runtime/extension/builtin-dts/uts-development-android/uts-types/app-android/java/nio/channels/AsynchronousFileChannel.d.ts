@@ -1,0 +1,31 @@
+import OpenOption from '../../../java/nio/file/OpenOption';
+import CompletionHandler from '../../../java/nio/channels/CompletionHandler';
+import Set from '../../../java/util/Set';
+import FileAttribute from '../../../java/nio/file/attribute/FileAttribute';
+import ByteBuffer from '../../../java/nio/ByteBuffer';
+import FileLock from '../../../java/nio/channels/FileLock';
+import AsynchronousChannel from '../../../java/nio/channels/AsynchronousChannel';
+import Future from '../../../java/util/concurrent/Future';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+import Path from '../../../java/nio/file/Path';
+import ExecutorService from '../../../java/util/concurrent/ExecutorService';
+export default class AsynchronousFileChannel implements AsynchronousChannel {
+    public static class: Class<AsynchronousFileChannel>;
+    protected constructor();
+    public tryLock(): FileLock;
+    public force(param0: boolean): void;
+    public lock(): Future<any>;
+    public write<A>(param0: ByteBuffer, param1: number, param2: Object, param3: CompletionHandler<any, any>): void;
+    public read(param0: ByteBuffer, param1: number): Future<any>;
+    public lock(param0: number, param1: number, param2: boolean): Future<any>;
+    public write(param0: ByteBuffer, param1: number): Future<any>;
+    public lock<A>(param0: number, param1: number, param2: boolean, param3: Object, param4: CompletionHandler<any, any>): void;
+    public size(): number;
+    public lock<A>(param0: Object, param1: CompletionHandler<any, any>): void;
+    public read<A>(param0: ByteBuffer, param1: number, param2: Object, param3: CompletionHandler<any, any>): void;
+    public truncate(param0: number): AsynchronousFileChannel;
+    public tryLock(param0: number, param1: number, param2: boolean): FileLock;
+    public static open(param0: Path, param1: OpenOption[]): AsynchronousFileChannel;
+    public static open(param0: Path, param1: Set<any>, param2: ExecutorService, param3: FileAttribute<any>[]): AsynchronousFileChannel;
+}

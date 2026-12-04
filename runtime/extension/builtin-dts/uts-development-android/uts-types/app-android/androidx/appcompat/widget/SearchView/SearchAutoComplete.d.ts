@@ -1,0 +1,32 @@
+import Context from '../../../../android/content/Context';
+import Rect from '../../../../android/graphics/Rect';
+import KeyEvent from '../../../../android/view/KeyEvent';
+import CharSequence from '../../../../java/lang/CharSequence';
+import InputConnection from '../../../../android/view/inputmethod/InputConnection';
+import AppCompatAutoCompleteTextView from '../../../../androidx/appcompat/widget/AppCompatAutoCompleteTextView';
+import SearchView from '../../../../androidx/appcompat/widget/SearchView';
+import Runnable from '../../../../java/lang/Runnable';
+import AttributeSet from '../../../../android/util/AttributeSet';
+import Class from '../../../../java/lang/Class';
+import EditorInfo from '../../../../android/view/inputmethod/EditorInfo';
+export default class SearchAutoComplete extends AppCompatAutoCompleteTextView {
+    public static class: Class<SearchAutoComplete>;
+    public mRunShowSoftInputIfNecessary: Runnable;
+    public constructor(param0: Context, param1: AttributeSet);
+    public constructor(param0: Context);
+    public constructor(param0: Context, param1: AttributeSet, param2: number);
+    protected replaceText(param0: CharSequence): void;
+    public onKeyPreIme(param0: number, param1: KeyEvent): boolean;
+    protected onFinishInflate(): void;
+    public enoughToFilter(): boolean;
+    public isEmpty(): boolean;
+    public onCreateInputConnection(param0: EditorInfo): InputConnection;
+    public ensureImeVisible(): void;
+    public setThreshold(param0: number): void;
+    protected onFocusChanged(param0: boolean, param1: number, param2: Rect): void;
+    public setSearchView(param0: SearchView): void;
+    public onWindowFocusChanged(param0: boolean): void;
+    public showSoftInputIfNecessary(): void;
+    public performCompletion(): void;
+    public setImeVisibility(param0: boolean): void;
+}

@@ -1,0 +1,944 @@
+{
+  "eventModifiers": {
+    "name": "事件修饰符",
+    "documentation": "在处理事件时调用 `event.preventDefault()` 或 `event.stopPropagation()` 是很常见的。尽管我们可以直接在方法内调用，但如果方法能更专注于数据逻辑而不用去处理 DOM 事件的细节会更好。",
+    "items": [
+      {
+        "label": "stop",
+        "documentation": "单击事件将停止传递",
+        "i18nKey": "eventModifiers.stop.documentation",
+        "uniPlatform": {
+          "app": {
+            "android": {
+              "osVer": "5.0",
+              "uniVer": "√",
+              "unixVer": "3.9"
+            },
+            "ios": {
+              "osVer": "10.0",
+              "uniVer": "√",
+              "unixVer": "4.11"
+            },
+            "harmony": {
+              "osVer": "5.0.0",
+              "uniVer": "√",
+              "unixVer": "4.61"
+            }
+          },
+          "mp": {
+            "weixin": {
+              "hostVer": "√",
+              "uniVer": "√",
+              "unixVer": "-"
+            }
+          },
+          "web": {
+            "uniVer": "√",
+            "unixVer": "4.0"
+          }
+        }
+      },
+      {
+        "label": "prevent",
+        "documentation": "提交事件将不再重新加载页面",
+        "i18nKey": "eventModifiers.prevent.documentation",
+        "uniPlatform": {
+          "app": {
+            "android": {
+              "osVer": "5.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "ios": {
+              "osVer": "10.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "harmony": {
+              "osVer": "5.0.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            }
+          },
+          "mp": {
+            "weixin": {
+              "hostVer": "√",
+              "uniVer": "x",
+              "unixVer": "-"
+            }
+          },
+          "web": {
+            "uniVer": "√",
+            "unixVer": "4.0"
+          }
+        }
+      },
+      {
+        "label": "capture",
+        "documentation": "添加事件监听器时，使用 `capture` 捕获模式（例如：指向内部元素的事件，在被内部元素处理前，先被外部处理）",
+        "i18nKey": "eventModifiers.capture.documentation",
+        "uniPlatform": {
+          "app": {
+            "android": {
+              "osVer": "5.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "ios": {
+              "osVer": "10.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "harmony": {
+              "osVer": "5.0.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            }
+          },
+          "mp": {
+            "weixin": {
+              "hostVer": "√",
+              "uniVer": "x",
+              "unixVer": "-"
+            }
+          },
+          "web": {
+            "uniVer": "√",
+            "unixVer": "4.0"
+          }
+        }
+      },
+      {
+        "label": "self",
+        "documentation": "仅当 event.target 是元素本身时才会触发事件处理器（仅当 event.target 是元素本身时才会触发事件处理器）",
+        "i18nKey": "eventModifiers.self.documentation",
+        "uniPlatform": {
+          "app": {
+            "android": {
+              "osVer": "5.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "ios": {
+              "osVer": "10.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "harmony": {
+              "osVer": "5.0.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            }
+          },
+          "mp": {
+            "weixin": {
+              "hostVer": "√",
+              "uniVer": "x",
+              "unixVer": "-"
+            }
+          },
+          "web": {
+            "uniVer": "√",
+            "unixVer": "4.0"
+          }
+        }
+      },
+      {
+        "label": "once",
+        "documentation": "点击事件最多被触发一次",
+        "i18nKey": "eventModifiers.once.documentation",
+        "uniPlatform": {
+          "app": {
+            "android": {
+              "osVer": "5.0",
+              "uniVer": "x",
+              "unixVer": "3.9"
+            },
+            "ios": {
+              "osVer": "10.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "harmony": {
+              "osVer": "5.0.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            }
+          },
+          "mp": {
+            "weixin": {
+              "hostVer": "√",
+              "uniVer": "x",
+              "unixVer": "-"
+            }
+          },
+          "web": {
+            "uniVer": "√",
+            "unixVer": "4.0"
+          }
+        }
+      },
+      {
+        "label": "passive",
+        "documentation": "滚动事件的默认行为 (scrolling) 将立即发生而非等待 `onScroll` 完成（滚动事件的默认行为 (scrolling) 将立即发生而非等待 `onScroll` 完成）",
+        "i18nKey": "eventModifiers.passive.documentation",
+        "uniPlatform": {
+          "app": {
+            "android": {
+              "osVer": "5.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "ios": {
+              "osVer": "10.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "harmony": {
+              "osVer": "5.0.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            }
+          },
+          "mp": {
+            "weixin": {
+              "hostVer": "√",
+              "uniVer": "x",
+              "unixVer": "-"
+            }
+          },
+          "web": {
+            "uniVer": "√",
+            "unixVer": "4.0"
+          }
+        }
+      }
+    ]
+  },
+  "keyModifiers": {
+    "name": "按键修饰符",
+    "items": [
+      {
+        "label": "enter",
+        "documentation": "仅在 `key` 为 `Enter` 时调用事件处理器（keycode 为 13）",
+        "i18nKey": "keyModifiers.enter.documentation",
+        "uniPlatform": {
+          "app": {
+            "android": {
+              "osVer": "5.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "ios": {
+              "osVer": "10.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "harmony": {
+              "osVer": "5.0.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            }
+          },
+          "mp": {
+            "weixin": {
+              "hostVer": "√",
+              "uniVer": "x",
+              "unixVer": "-"
+            }
+          },
+          "web": {
+            "uniVer": "√",
+            "unixVer": "4.0"
+          }
+        }
+      },
+      {
+        "label": "tab",
+        "documentation": "仅在 `key` 为 `Tab` 时调用事件处理器（keycode 为 9）",
+        "i18nKey": "keyModifiers.tab.documentation",
+        "uniPlatform": {
+          "app": {
+            "android": {
+              "osVer": "5.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "ios": {
+              "osVer": "10.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "harmony": {
+              "osVer": "5.0.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            }
+          },
+          "mp": {
+            "weixin": {
+              "hostVer": "√",
+              "uniVer": "x",
+              "unixVer": "-"
+            }
+          },
+          "web": {
+            "uniVer": "√",
+            "unixVer": "4.0"
+          }
+        }
+      },
+      {
+        "label": "delete",
+        "documentation": "仅在 `key` 为 `Delete` 或 `Backspace` 时调用事件处理器",
+        "i18nKey": "keyModifiers.delete.documentation",
+        "uniPlatform": {
+          "app": {
+            "android": {
+              "osVer": "5.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "ios": {
+              "osVer": "10.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "harmony": {
+              "osVer": "5.0.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            }
+          },
+          "mp": {
+            "weixin": {
+              "hostVer": "√",
+              "uniVer": "x",
+              "unixVer": "-"
+            }
+          },
+          "web": {
+            "uniVer": "√",
+            "unixVer": "4.0"
+          }
+        }
+      },
+      {
+        "label": "esc",
+        "documentation": "仅在 `key` 为 `Escape` 时调用事件处理器（keycode 为 27）",
+        "i18nKey": "keyModifiers.tab.documentation",
+        "uniPlatform": {
+          "app": {
+            "android": {
+              "osVer": "5.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "ios": {
+              "osVer": "10.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "harmony": {
+              "osVer": "5.0.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            }
+          },
+          "mp": {
+            "weixin": {
+              "hostVer": "√",
+              "uniVer": "x",
+              "unixVer": "-"
+            }
+          },
+          "web": {
+            "uniVer": "√",
+            "unixVer": "4.0"
+          }
+        }
+      },
+      {
+        "label": "space",
+        "documentation": "仅在 `key` 为 `Space` 时调用事件处理器（keycode 为 32）",
+        "i18nKey": "keyModifiers.space.documentation",
+        "uniPlatform": {
+          "app": {
+            "android": {
+              "osVer": "5.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "ios": {
+              "osVer": "10.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "harmony": {
+              "osVer": "5.0.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            }
+          },
+          "mp": {
+            "weixin": {
+              "hostVer": "√",
+              "uniVer": "x",
+              "unixVer": "-"
+            }
+          },
+          "web": {
+            "uniVer": "√",
+            "unixVer": "4.0"
+          }
+        }
+      },
+      {
+        "label": "up",
+        "documentation": "仅在 `key` 为 `ArrowUp` 时调用事件处理器（keycode 为 38）",
+        "i18nKey": "keyModifiers.up.documentation",
+        "uniPlatform": {
+          "app": {
+            "android": {
+              "osVer": "5.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "ios": {
+              "osVer": "10.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "harmony": {
+              "osVer": "5.0.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            }
+          },
+          "mp": {
+            "weixin": {
+              "hostVer": "√",
+              "uniVer": "x",
+              "unixVer": "-"
+            }
+          },
+          "web": {
+            "uniVer": "√",
+            "unixVer": "4.0"
+          }
+        }
+      },
+      {
+        "label": "down",
+        "documentation": "仅在 `key` 为 `ArrowDown` 时调用事件处理器（keycode 为 40）",
+        "i18nKey": "keyModifiers.down.documentation",
+        "uniPlatform": {
+          "app": {
+            "android": {
+              "osVer": "5.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "ios": {
+              "osVer": "10.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "harmony": {
+              "osVer": "5.0.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            }
+          },
+          "mp": {
+            "weixin": {
+              "hostVer": "√",
+              "uniVer": "x",
+              "unixVer": "-"
+            }
+          },
+          "web": {
+            "uniVer": "√",
+            "unixVer": "4.0"
+          }
+        }
+      },
+      {
+        "label": "left",
+        "documentation": "仅在 `key` 为 `ArrowLeft` 时调用事件处理器（keycode 为 37）",
+        "i18nKey": "keyModifiers.left.documentation",
+        "uniPlatform": {
+          "app": {
+            "android": {
+              "osVer": "5.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "ios": {
+              "osVer": "10.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "harmony": {
+              "osVer": "5.0.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            }
+          },
+          "mp": {
+            "weixin": {
+              "hostVer": "√",
+              "uniVer": "x",
+              "unixVer": "-"
+            }
+          },
+          "web": {
+            "uniVer": "√",
+            "unixVer": "4.0"
+          }
+        }
+      },
+      {
+        "label": "right",
+        "documentation": "仅在 `key` 为 `ArrowRight` 时调用事件处理器（keycode 为 39）",
+        "i18nKey": "keyModifiers.right.documentation",
+        "uniPlatform": {
+          "app": {
+            "android": {
+              "osVer": "5.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "ios": {
+              "osVer": "10.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "harmony": {
+              "osVer": "5.0.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            }
+          },
+          "mp": {
+            "weixin": {
+              "hostVer": "√",
+              "uniVer": "x",
+              "unixVer": "-"
+            }
+          },
+          "web": {
+            "uniVer": "√",
+            "unixVer": "4.0"
+          }
+        }
+      }
+    ]
+  },
+  "mouseModifiers": {
+    "name": "鼠标按键修饰符",
+    "items": [
+      {
+        "label": "left",
+        "documentation": "单击鼠标左键时触发鼠标事件。",
+        "i18nKey": "mouseModifiers.left.documentation",
+        "uniPlatform": {
+          "app": {
+            "android": {
+              "osVer": "5.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "ios": {
+              "osVer": "10.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "harmony": {
+              "osVer": "5.0.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            }
+          },
+          "mp": {
+            "weixin": {
+              "hostVer": "√",
+              "uniVer": "x",
+              "unixVer": "-"
+            }
+          },
+          "web": {
+            "uniVer": "√",
+            "unixVer": "4.0"
+          }
+        }
+      },
+      {
+        "label": "right",
+        "documentation": "单击鼠标右键时触发鼠标事件",
+        "i18nKey": "mouseModifiers.right.documentation",
+        "uniPlatform": {
+          "app": {
+            "android": {
+              "osVer": "5.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "ios": {
+              "osVer": "10.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "harmony": {
+              "osVer": "5.0.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            }
+          },
+          "mp": {
+            "weixin": {
+              "hostVer": "√",
+              "uniVer": "x",
+              "unixVer": "-"
+            }
+          },
+          "web": {
+            "uniVer": "√",
+            "unixVer": "4.0"
+          }
+        }
+      },
+      {
+        "label": "middle",
+        "documentation": "单击鼠标中键（滚轮）时触发鼠标事件",
+        "i18nKey": "mouseModifiers.middle.documentation",
+        "uniPlatform": {
+          "app": {
+            "android": {
+              "osVer": "5.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "ios": {
+              "osVer": "10.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "harmony": {
+              "osVer": "5.0.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            }
+          },
+          "mp": {
+            "weixin": {
+              "hostVer": "√",
+              "uniVer": "x",
+              "unixVer": "-"
+            }
+          },
+          "web": {
+            "uniVer": "√",
+            "unixVer": "4.0"
+          }
+        }
+      }
+    ]
+  },
+  "systemModifiers": {
+    "name": "系统按键修饰符",
+    "items": [
+      {
+        "label": "ctrl",
+        "documentation": "当按下 <Control> 时触发鼠标或键盘事件。",
+        "i18nKey": "systemModifiers.ctrl.documentation",
+        "uniPlatform": {
+          "app": {
+            "android": {
+              "osVer": "5.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "ios": {
+              "osVer": "10.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "harmony": {
+              "osVer": "5.0.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            }
+          },
+          "mp": {
+            "weixin": {
+              "hostVer": "√",
+              "uniVer": "x",
+              "unixVer": "-"
+            }
+          },
+          "web": {
+            "uniVer": "√",
+            "unixVer": "4.0"
+          }
+        }
+      },
+      {
+        "label": "alt",
+        "documentation": "当按下 <Alt> 时触发鼠标或键盘事件。",
+        "i18nKey": "systemModifiers.alt.documentation",
+        "uniPlatform": {
+          "app": {
+            "android": {
+              "osVer": "5.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "ios": {
+              "osVer": "10.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "harmony": {
+              "osVer": "5.0.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            }
+          },
+          "mp": {
+            "weixin": {
+              "hostVer": "√",
+              "uniVer": "x",
+              "unixVer": "-"
+            }
+          },
+          "web": {
+            "uniVer": "√",
+            "unixVer": "4.0"
+          }
+        }
+      },
+      {
+        "label": "shift",
+        "documentation": "当按下 <Shift> 时触发鼠标或键盘事件。",
+        "i18nKey": "systemModifiers.shift.documentation",
+        "uniPlatform": {
+          "app": {
+            "android": {
+              "osVer": "5.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "ios": {
+              "osVer": "10.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "harmony": {
+              "osVer": "5.0.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            }
+          },
+          "mp": {
+            "weixin": {
+              "hostVer": "√",
+              "uniVer": "x",
+              "unixVer": "-"
+            }
+          },
+          "web": {
+            "uniVer": "√",
+            "unixVer": "4.0"
+          }
+        }
+      },
+      {
+        "label": "meta",
+        "documentation": "当按下 <Meta> 时触发鼠标或键盘事件。",
+        "i18nKey": "systemModifiers.meta.documentation",
+        "uniPlatform": {
+          "app": {
+            "android": {
+              "osVer": "5.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "ios": {
+              "osVer": "10.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "harmony": {
+              "osVer": "5.0.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            }
+          },
+          "mp": {
+            "weixin": {
+              "hostVer": "√",
+              "uniVer": "x",
+              "unixVer": "-"
+            }
+          },
+          "web": {
+            "uniVer": "√",
+            "unixVer": "4.0"
+          }
+        }
+      },
+      {
+        "label": "exact",
+        "documentation": "`.exact` 修饰符允许控制触发事件所需的系统修饰符的精确组合。",
+        "i18nKey": "systemModifiers.exact.documentation",
+        "uniPlatform": {
+          "app": {
+            "android": {
+              "osVer": "5.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "ios": {
+              "osVer": "10.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "harmony": {
+              "osVer": "5.0.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            }
+          },
+          "mp": {
+            "weixin": {
+              "hostVer": "√",
+              "uniVer": "x",
+              "unixVer": "-"
+            }
+          },
+          "web": {
+            "uniVer": "√",
+            "unixVer": "4.0"
+          }
+        }
+      }
+    ]
+  },
+  "propsModifiers": {
+    "name": "props 修饰符",
+    "items": [
+      {
+        "label": "sync",
+        "documentation": ""
+      }
+    ]
+  },
+  "vModelModifiers": {
+    "name": "v-model 修饰符",
+    "items": [
+      {
+        "label": "lazy",
+        "documentation": "默认情况下，`v-model` 会在每次 `input` 事件后更新数据 (IME 拼字阶段的状态例外)。你可以添加 `lazy` 修饰符来改为在每次 `change` 事件后更新数据",
+        "uniPlatform": {
+          "app": {
+            "android": {
+              "osVer": "5.0",
+              "uniVer": "x",
+              "unixVer": "3.9"
+            },
+            "ios": {
+              "osVer": "10.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "harmony": {
+              "osVer": "5.0.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            }
+          },
+          "mp": {
+            "weixin": {
+              "hostVer": "√",
+              "uniVer": "x",
+              "unixVer": "-"
+            }
+          },
+          "web": {
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        }
+      },
+      {
+        "label": "number",
+        "documentation": "如果你想让用户输入自动转换为数字，你可以在 `v-model` 后添加 `.number` 修饰符来管理输入",
+        "uniPlatform": {
+          "app": {
+            "android": {
+              "osVer": "5.0",
+              "uniVer": "x",
+              "unixVer": "3.9"
+            },
+            "ios": {
+              "osVer": "10.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "harmony": {
+              "osVer": "5.0.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            }
+          },
+          "mp": {
+            "weixin": {
+              "hostVer": "√",
+              "uniVer": "x",
+              "unixVer": "-"
+            }
+          },
+          "web": {
+            "uniVer": "√",
+            "unixVer": "4.0"
+          }
+        }
+      },
+      {
+        "label": "trim",
+        "documentation": "如果你想要默认自动去除用户输入内容中两端的空格，你可以在 `v-model` 后添加 `.trim` 修饰符",
+        "uniPlatform": {
+          "app": {
+            "android": {
+              "osVer": "5.0",
+              "uniVer": "x",
+              "unixVer": "3.9"
+            },
+            "ios": {
+              "osVer": "10.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            },
+            "harmony": {
+              "osVer": "5.0.0",
+              "uniVer": "x",
+              "unixVer": "x"
+            }
+          },
+          "mp": {
+            "weixin": {
+              "hostVer": "√",
+              "uniVer": "x",
+              "unixVer": "-"
+            }
+          },
+          "web": {
+            "uniVer": "√",
+            "unixVer": "4.0"
+          }
+        }
+      }
+    ]
+  }
+}

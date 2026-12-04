@@ -1,0 +1,32 @@
+import IntStream from '../../java/util/stream/IntStream';
+import LongStream from '../../java/util/stream/LongStream';
+import DoubleStream from '../../java/util/stream/DoubleStream';
+import Serializable from '../../java/io/Serializable';
+import Class from '../../java/lang/Class';
+export default class Random implements Serializable {
+    public static class: Class<Random>;
+    public constructor(param0: number);
+    public constructor();
+    public doubles(): DoubleStream;
+    public nextFloat(): number;
+    public longs(param0: number, param1: number): LongStream;
+    public nextBoolean(): boolean;
+    public ints(param0: number): IntStream;
+    public doubles(param0: number): DoubleStream;
+    public nextGaussian(): number;
+    public nextLong(): number;
+    public nextBytes(param0: number[]): void;
+    public ints(param0: number, param1: number): IntStream;
+    public doubles(param0: number, param1: number, param2: number): DoubleStream;
+    public ints(param0: number, param1: number, param2: number): IntStream;
+    public longs(param0: number): LongStream;
+    protected next(param0: number): number;
+    public longs(param0: number, param1: number, param2: number): LongStream;
+    public nextInt(param0: number): number;
+    public setSeed(param0: number): void;
+    public nextDouble(): number;
+    public doubles(param0: number, param1: number): DoubleStream;
+    public nextInt(): number;
+    public longs(): LongStream;
+    public ints(): IntStream;
+}

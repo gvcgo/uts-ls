@@ -1,0 +1,31 @@
+import Float from '../../../../../../java/lang/Float';
+import Context from '../../../../../../android/content/Context';
+import WXSDKInstance from '../../../../../../com/taobao/weex/WXSDKInstance';
+import Creator from '../../../../../../com/taobao/weex/ui/component/list/WXListComponent/Creator';
+import WXVContainer from '../../../../../../com/taobao/weex/ui/component/WXVContainer';
+import ViewGroup from '../../../../../../android/view/ViewGroup';
+import BasicComponentData from '../../../../../../com/taobao/weex/ui/action/BasicComponentData';
+import Map from '../../../../../../java/util/Map';
+import BounceRecyclerView from '../../../../../../com/taobao/weex/ui/view/refresh/wrapper/BounceRecyclerView';
+import BasicListComponent from '../../../../../../com/taobao/weex/ui/component/list/BasicListComponent';
+import Class from '../../../../../../java/lang/Class';
+import WXComponent from '../../../../../../com/taobao/weex/ui/component/WXComponent';
+export default class WXListComponent extends BasicListComponent {
+    public static class: Class<WXListComponent>;
+    static Creator: typeof Creator;
+    public constructor(param0: WXSDKInstance, param1: WXVContainer<any>, param2: boolean, param3: BasicComponentData<any>);
+    public constructor(param0: WXSDKInstance, param1: WXVContainer<any>, param2: string, param3: boolean, param4: BasicComponentData<any>);
+    public getSpanOffsets(): Float[];
+    public setSpanOffsets(param0: string): void;
+    public updateProperties(param0: Map<any, any>): void;
+    public setColumnCount(param0: number): void;
+    protected generateListView(param0: Context, param1: number): BounceRecyclerView;
+    public remove(param0: WXComponent<any>, param1: boolean): void;
+    public setColumnGap(param0: number): void;
+    public setColumnWidth(param0: number): void;
+    public addChild(param0: WXComponent<any>): void;
+    public createChildViewAt(param0: number): void;
+    protected generateListView(param0: Context, param1: number): ViewGroup;
+    public setScrollable(param0: boolean): void;
+    public addChild(param0: WXComponent<any>, param1: number): void;
+}

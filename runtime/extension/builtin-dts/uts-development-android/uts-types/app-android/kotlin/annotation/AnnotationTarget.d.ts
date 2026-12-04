@@ -1,0 +1,17 @@
+export enum AnnotationTarget {
+    LOCAL_VARIABLE,
+    PROPERTY,
+    FIELD,
+    CLASS,
+    FUNCTION,
+    PROPERTY_SETTER,
+    TYPEALIAS,
+    PROPERTY_GETTER,
+    TYPE_PARAMETER,
+    VALUE_PARAMETER,
+    ANNOTATION_CLASS,
+    CONSTRUCTOR,
+    FILE,
+    TYPE,
+    EXPRESSION,
+}

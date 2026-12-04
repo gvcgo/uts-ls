@@ -1,0 +1,34 @@
+import OutputStream from '../../../java/io/OutputStream';
+import ByteString from '../../../dc/squareup/okio/ByteString';
+import Sink from '../../../dc/squareup/okio/Sink';
+import Source from '../../../dc/squareup/okio/Source';
+import Buffer from '../../../dc/squareup/okio/Buffer';
+import Charset from '../../../java/nio/charset/Charset';
+import WritableByteChannel from '../../../java/nio/channels/WritableByteChannel';
+import Class from '../../../java/lang/Class';
+export default interface BufferedSink extends Sink, WritableByteChannel {
+    writeUtf8(param0: string, param1: number, param2: number): BufferedSink;
+    writeLong(param0: number): BufferedSink;
+    flush(): void;
+    write(param0: number[], param1: number, param2: number): BufferedSink;
+    emit(): BufferedSink;
+    writeUtf8(param0: string): BufferedSink;
+    writeDecimalLong(param0: number): BufferedSink;
+    write(param0: number[]): BufferedSink;
+    writeLongLe(param0: number): BufferedSink;
+    writeByte(param0: number): BufferedSink;
+    writeShort(param0: number): BufferedSink;
+    outputStream(): OutputStream;
+    buffer(): Buffer;
+    writeAll(param0: Source): number;
+    write(param0: Source, param1: number): BufferedSink;
+    writeUtf8CodePoint(param0: number): BufferedSink;
+    writeShortLe(param0: number): BufferedSink;
+    writeString(param0: string, param1: Charset): BufferedSink;
+    emitCompleteSegments(): BufferedSink;
+    writeHexadecimalUnsignedLong(param0: number): BufferedSink;
+    writeString(param0: string, param1: number, param2: number, param3: Charset): BufferedSink;
+    write(param0: ByteString): BufferedSink;
+    writeIntLe(param0: number): BufferedSink;
+    writeInt(param0: number): BufferedSink;
+}

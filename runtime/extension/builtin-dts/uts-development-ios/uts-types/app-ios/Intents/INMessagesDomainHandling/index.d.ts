@@ -1,0 +1,2 @@
+export interface INMessagesDomainHandling<INMessagesDomainHandling> extends INSetMessageAttributeIntentHandling, NSObjectProtocol, INSearchForMessagesIntentHandling, INSendMessageIntentHandling{
+}

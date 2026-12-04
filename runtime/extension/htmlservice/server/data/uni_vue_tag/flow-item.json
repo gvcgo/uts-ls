@@ -1,0 +1,174 @@
+{
+  "name": "flow-item",
+  "type": "UniFlowItemElement",
+  "nativeView": {
+    "android": {
+      "type": "ViewGroup",
+      "url": "https://developer.android.google.cn/reference/android/view/ViewGroup"
+    },
+    "ios": {
+      "type": "UIView",
+      "url": "https://developer.apple.com/documentation/uikit/uiview"
+    }
+  },
+  "description": {
+    "value": "waterflow组件的唯一合法子组件",
+    "kind": "markdown"
+  },
+  "attributes": [
+    {
+      "name": "type",
+      "description": {
+        "value": "对应flow-item的类型 waterflow 将对同类型条目进行复用，所以合理的类型拆分，可以很好地提升 waterflow 性能",
+        "kind": "markdown"
+      },
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "x",
+            "uniVer": "x",
+            "unixVer": "4.41"
+          },
+          "ios": {
+            "osVer": "x",
+            "uniVer": "x",
+            "unixVer": "4.41"
+          },
+          "harmony": {
+            "osVer": "x",
+            "uniVer": "x",
+            "unixVer": "4.81"
+          }
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "alipay": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        },
+        "web": {
+          "uniVer": "x",
+          "unixVer": "x"
+        }
+      },
+      "type": "number",
+      "defaultValue": 0
+    }
+  ],
+  "parentTags": [
+    "waterflow"
+  ],
+  "childrenTags": [
+    "*"
+  ],
+  "uniPlatform": {
+    "app": {
+      "android": {
+        "osVer": "x",
+        "uniVer": "x",
+        "unixVer": "4.41"
+      },
+      "ios": {
+        "osVer": "x",
+        "uniVer": "x",
+        "unixVer": "4.41"
+      },
+      "harmony": {
+        "osVer": "x",
+        "uniVer": "x",
+        "unixVer": "4.81"
+      }
+    },
+    "mp": {
+      "weixin": {
+        "hostVer": "x",
+        "uniVer": "x",
+        "unixVer": "x"
+      },
+      "alipay": {
+        "hostVer": "x",
+        "uniVer": "x",
+        "unixVer": "x"
+      },
+      "baidu": {
+        "hostVer": "x",
+        "uniVer": "x",
+        "unixVer": "x"
+      },
+      "toutiao": {
+        "hostVer": "x",
+        "uniVer": "x",
+        "unixVer": "x"
+      },
+      "lark": {
+        "hostVer": "x",
+        "uniVer": "x",
+        "unixVer": "x"
+      },
+      "qq": {
+        "hostVer": "x",
+        "uniVer": "x",
+        "unixVer": "x"
+      },
+      "kuaishou": {
+        "hostVer": "x",
+        "uniVer": "x",
+        "unixVer": "x"
+      },
+      "jd": {
+        "hostVer": "x",
+        "uniVer": "x",
+        "unixVer": "x"
+      }
+    },
+    "web": {
+      "uniVer": "x",
+      "unixVer": "x"
+    }
+  },
+  "hasGeneralAttrs": true,
+  "hasGeneralEvents": true,
+  "references": [
+    {
+      "type": "uni-app-x",
+      "name": "参见uni-app x相关文档",
+      "url": "https://doc.dcloud.net.cn/uni-app-x/component/flow-item"
+    }
+  ]
+}

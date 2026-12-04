@@ -1,0 +1,36 @@
+import Typeface from '../../../android/graphics/Typeface';
+import Context from '../../../android/content/Context';
+import MetricAffectingSpan from '../../../android/text/style/MetricAffectingSpan';
+import LocaleList from '../../../android/os/LocaleList';
+import Parcel from '../../../android/os/Parcel';
+import ColorStateList from '../../../android/content/res/ColorStateList';
+import TextPaint from '../../../android/text/TextPaint';
+import Class from '../../../java/lang/Class';
+import ParcelableSpan from '../../../android/text/ParcelableSpan';
+export default class TextAppearanceSpan extends MetricAffectingSpan implements ParcelableSpan {
+    public static class: Class<TextAppearanceSpan>;
+    public constructor(param0: Parcel);
+    public constructor(param0: string, param1: number, param2: number, param3: ColorStateList, param4: ColorStateList);
+    public constructor(param0: Context, param1: number);
+    public constructor(param0: Context, param1: number, param2: number);
+    public getTextColor(): ColorStateList;
+    public getTextSize(): number;
+    public updateDrawState(param0: TextPaint): void;
+    public getSpanTypeId(): number;
+    public getTextStyle(): number;
+    public getShadowDy(): number;
+    public getTextLocales(): LocaleList;
+    public isElegantTextHeight(): boolean;
+    public getFontVariationSettings(): string;
+    public describeContents(): number;
+    public getTextFontWeight(): number;
+    public getFontFeatureSettings(): string;
+    public writeToParcel(param0: Parcel, param1: number): void;
+    public getLinkTextColor(): ColorStateList;
+    public getShadowRadius(): number;
+    public getShadowDx(): number;
+    public updateMeasureState(param0: TextPaint): void;
+    public getShadowColor(): number;
+    public getTypeface(): Typeface;
+    public getFamily(): string;
+}

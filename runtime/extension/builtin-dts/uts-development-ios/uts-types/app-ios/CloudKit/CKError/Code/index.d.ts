@@ -1,0 +1,43 @@
+export namespace CKError{
+    /**
+     * The error codes that CloudKit returns.
+     */
+    export enum Code{
+        internalError,
+        partialFailure,
+        networkUnavailable,
+        networkFailure,
+        badContainer,
+        serviceUnavailable,
+        requestRateLimited,
+        missingEntitlement,
+        notAuthenticated,
+        permissionFailure,
+        unknownItem,
+        invalidArguments,
+        resultsTruncated,
+        serverRecordChanged,
+        serverRejectedRequest,
+        assetFileNotFound,
+        assetFileModified,
+        incompatibleVersion,
+        constraintViolation,
+        operationCancelled,
+        changeTokenExpired,
+        batchRequestFailed,
+        zoneBusy,
+        badDatabase,
+        quotaExceeded,
+        zoneNotFound,
+        limitExceeded,
+        userDeletedZone,
+        tooManyParticipants,
+        alreadyShared,
+        referenceViolation,
+        managedAccountRestricted,
+        participantMayNeedVerification,
+        serverResponseLost,
+        assetNotAvailable,
+        accountTemporarilyUnavailable,
+    }
+}

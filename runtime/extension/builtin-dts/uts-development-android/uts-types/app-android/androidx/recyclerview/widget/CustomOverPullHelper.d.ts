@@ -1,0 +1,35 @@
+import MotionEvent from '../../../android/view/MotionEvent';
+import CustomOverPullListener from '../../../androidx/recyclerview/widget/CustomOverPullListener';
+import RecyclerViewBase from '../../../androidx/recyclerview/widget/RecyclerViewBase';
+import Class from '../../../java/lang/Class';
+import OnScrollListener from '../../../androidx/recyclerview/widget/RecyclerView/OnScrollListener';
+import Companion from '../../../androidx/recyclerview/widget/CustomOverPullHelper/Companion';
+import ValueAnimator from '../../../android/animation/ValueAnimator';
+export default class CustomOverPullHelper {
+    public static class: Class<CustomOverPullHelper>;
+    public static OVER_PULL_NORMAL: number;
+    public static OVER_PULL_UP_ING: number;
+    public static OVER_PULL_SETTLING: number;
+    public static OVER_PULL_DOWN_ING: number;
+    public static OVER_PULL_NONE: number;
+    public static Companion: Companion;
+    static Companion: typeof Companion;
+    public constructor(param0: RecyclerViewBase);
+    protected getLastRawY(): number;
+    public onTouchEvent(param0: MotionEvent): boolean;
+    public getOverPullState(): number;
+    public getOverPullUpOffset(): number;
+    protected setLastRawY(param0: number): void;
+    public getOverPullDownOffset(): number;
+    protected setDownRawY(param0: number): void;
+    public isPullUpAction(param0: MotionEvent): boolean;
+    public rollbackToBottomOrTop(): void;
+    public isPullDownAction(param0: MotionEvent): boolean;
+    public setOverPullState(param0: number): void;
+    public destroy(): void;
+    public setOverPullListener(param0: CustomOverPullListener | undefined): void;
+    public canOverPullDown(): boolean;
+    protected getDownRawY(): number;
+    public canOverPullUp(): boolean;
+    public handleEventUp(param0: MotionEvent): void;
+}

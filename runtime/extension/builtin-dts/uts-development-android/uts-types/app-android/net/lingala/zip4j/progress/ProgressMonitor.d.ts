@@ -1,0 +1,35 @@
+import { State } from '../../../../net/lingala/zip4j/progress/ProgressMonitor/State';
+import Class from '../../../../java/lang/Class';
+import { Result } from '../../../../net/lingala/zip4j/progress/ProgressMonitor/Result';
+import { Task } from '../../../../net/lingala/zip4j/progress/ProgressMonitor/Task';
+import Exception from '../../../../java/lang/Exception';
+export default class ProgressMonitor {
+    public static class: Class<ProgressMonitor>;
+    static Task: typeof Task;
+    static Result: typeof Result;
+    static State: typeof State;
+    public constructor();
+    public isPause(): boolean;
+    public setTotalWork(param0: number): void;
+    public setPause(param0: boolean): void;
+    public setCancelAllTasks(param0: boolean): void;
+    public setCurrentTask(param0: Task): void;
+    public getState(): State;
+    public getFileName(): string;
+    public endProgressMonitor(param0: Exception): void;
+    public endProgressMonitor(): void;
+    public getException(): Exception;
+    public updateWorkCompleted(param0: number): void;
+    public getTotalWork(): number;
+    public setState(param0: State): void;
+    public getResult(): Result;
+    public setFileName(param0: string): void;
+    public fullReset(): void;
+    public getCurrentTask(): Task;
+    public setResult(param0: Result): void;
+    public setException(param0: Exception): void;
+    public isCancelAllTasks(): boolean;
+    public getPercentDone(): number;
+    public setPercentDone(param0: number): void;
+    public getWorkCompleted(): number;
+}

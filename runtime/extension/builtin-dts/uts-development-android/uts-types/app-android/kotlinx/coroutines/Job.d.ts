@@ -1,0 +1,34 @@
+import Throwable from '../../java/lang/Throwable';
+import Continuation from '../../kotlin/coroutines/Continuation';
+import CancellationException from '../../java/util/concurrent/CancellationException';
+import Sequence from '../../kotlin/sequences/Sequence';
+import Function1 from '../../kotlin/jvm/functions/Function1';
+import Key from '../../kotlinx/coroutines/Job/Key';
+import DisposableHandle from '../../kotlinx/coroutines/DisposableHandle';
+import DefaultImpls from '../../kotlinx/coroutines/Job/DefaultImpls';
+import ChildJob from '../../kotlinx/coroutines/ChildJob';
+import Element from '../../kotlin/coroutines/CoroutineContext/Element';
+import ChildHandle from '../../kotlinx/coroutines/ChildHandle';
+import Object from '../../java/lang/Object';
+import Class from '../../java/lang/Class';
+import SelectClause0 from '../../kotlinx/coroutines/selects/SelectClause0';
+export default interface Job extends Element {
+    static Key: Key;
+    static DefaultImpls: typeof DefaultImpls;
+    static Key: typeof Key;
+    plus(param0: Job): Job;
+    getOnJoin(): SelectClause0;
+    getCancellationException(): CancellationException;
+    isCompleted(): boolean;
+    isCancelled(): boolean;
+    start(): boolean;
+    attachChild(param0: ChildJob): ChildHandle;
+    cancel(param0: Throwable): boolean;
+    join(param0: Continuation<any>): Object | undefined;
+    isActive(): boolean;
+    cancel(param0: CancellationException | undefined): void;
+    invokeOnCompletion(param0: Function1<any>): DisposableHandle;
+    cancel(): void;
+    getChildren(): Sequence<any>;
+    invokeOnCompletion(param0: boolean, param1: boolean, param2: Function1<any>): DisposableHandle;
+}

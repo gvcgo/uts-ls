@@ -1,0 +1,30 @@
+import Parcelable from '../../android/os/Parcelable';
+import Object from '../../java/lang/Object';
+import Creator from '../../android/os/Parcelable/Creator';
+import Builder from '../../android/telephony/SignalThresholdInfo/Builder';
+import Class from '../../java/lang/Class';
+import Parcel from '../../android/os/Parcel';
+export default class SignalThresholdInfo implements Parcelable {
+    public static class: Class<SignalThresholdInfo>;
+    public static SIGNAL_MEASUREMENT_TYPE_SSSINR: number;
+    public static CREATOR: Creator<any>;
+    public static SIGNAL_MEASUREMENT_TYPE_RSRQ: number;
+    public static SIGNAL_MEASUREMENT_TYPE_RSRP: number;
+    public static SIGNAL_MEASUREMENT_TYPE_RSCP: number;
+    public static SIGNAL_MEASUREMENT_TYPE_UNKNOWN: number;
+    public static SIGNAL_MEASUREMENT_TYPE_SSRSRP: number;
+    public static SIGNAL_MEASUREMENT_TYPE_RSSNR: number;
+    public static SIGNAL_MEASUREMENT_TYPE_SSRSRQ: number;
+    public static SIGNAL_MEASUREMENT_TYPE_RSSI: number;
+    static Builder: typeof Builder;
+    public toString(): string;
+    public equals(param0: Object): boolean;
+    public getSignalMeasurementType(): number;
+    public describeContents(): number;
+    public getThresholds(): number[];
+    public writeToParcel(param0: Parcel, param1: number): void;
+    public getRadioAccessNetworkType(): number;
+    public hashCode(): number;
+    public static getMinimumNumberOfThresholdsAllowed(): number;
+    public static getMaximumNumberOfThresholdsAllowed(): number;
+}

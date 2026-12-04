@@ -1,0 +1,35 @@
+import Rect from '../../../android/graphics/Rect';
+import Context from '../../../android/content/Context';
+import GateKeeperDrawable from '../../../androidx/appcompat/widget/DropDownListView/GateKeeperDrawable';
+import Field from '../../../java/lang/reflect/Field';
+import Drawable from '../../../android/graphics/drawable/Drawable';
+import ViewPropertyAnimatorCompat from '../../../androidx/core/view/ViewPropertyAnimatorCompat';
+import MotionEvent from '../../../android/view/MotionEvent';
+import View from '../../../android/view/View';
+import ResolveHoverRunnable from '../../../androidx/appcompat/widget/DropDownListView/ResolveHoverRunnable';
+import Canvas from '../../../android/graphics/Canvas';
+import Class from '../../../java/lang/Class';
+import ListView from '../../../android/widget/ListView';
+import ListViewAutoScrollHelper from '../../../androidx/core/widget/ListViewAutoScrollHelper';
+export default class DropDownListView extends ListView {
+    public static class: Class<DropDownListView>;
+    public mResolveHoverRunnable: ResolveHoverRunnable;
+    public static INVALID_POSITION: number;
+    public static NO_POSITION: number;
+    public constructor(param0: Context, param1: boolean);
+    protected dispatchDraw(param0: Canvas): void;
+    public hasFocus(): boolean;
+    public onHoverEvent(param0: MotionEvent): boolean;
+    public onForwardedEvent(param0: MotionEvent, param1: number): boolean;
+    public isInTouchMode(): boolean;
+    public hasWindowFocus(): boolean;
+    public setSelector(param0: number): void;
+    public onTouchEvent(param0: MotionEvent): boolean;
+    protected onDetachedFromWindow(): void;
+    public setSelector(param0: Drawable): void;
+    public isFocused(): boolean;
+    protected drawableStateChanged(): void;
+    public measureHeightOfChildrenCompat(param0: number, param1: number, param2: number, param3: number, param4: number): number;
+    public lookForSelectablePosition(param0: number, param1: boolean): number;
+    public setListSelectionHidden(param0: boolean): void;
+}

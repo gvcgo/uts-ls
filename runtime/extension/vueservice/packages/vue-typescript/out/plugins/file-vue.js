@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0});const core_1=require("../../../../../core");function default_1(){return{compileFileToVue(e,t){if(core_1.fileTypesTool.isUniAppOrUniAppXVueFile(e))return{vue:t,mappings:[{fileOffset:0,vueOffset:0,length:t.length}]}}}}exports.default=default_1;

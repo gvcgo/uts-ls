@@ -1,0 +1,33 @@
+/**
+ * The unit-of-measure for an audio unit parameter.
+ */
+export enum AudioUnitParameterUnit{
+    generic,
+    indexed,
+    boolean,
+    percent,
+    seconds,
+    sampleFrames,
+    phase,
+    rate,
+    hertz,
+    cents,
+    relativeSemiTones,
+    midiNoteNumber,
+    midiController,
+    decibels,
+    linearGain,
+    degrees,
+    equalPowerCrossfade,
+    mixerFaderCurve1,
+    pan,
+    meters,
+    absoluteCents,
+    octaves,
+    BPM,
+    beats,
+    milliseconds,
+    ratio,
+    customUnit,
+    midi2Controller,
+}

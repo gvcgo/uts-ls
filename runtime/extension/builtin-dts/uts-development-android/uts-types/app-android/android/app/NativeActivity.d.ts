@@ -1,0 +1,35 @@
+import Bundle from '../../android/os/Bundle';
+import Callback2 from '../../android/view/SurfaceHolder/Callback2';
+import InputQueue from '../../android/view/InputQueue';
+import OnGlobalLayoutListener from '../../android/view/ViewTreeObserver/OnGlobalLayoutListener';
+import Configuration from '../../android/content/res/Configuration';
+import PersistableBundle from '../../android/os/PersistableBundle';
+import Class from '../../java/lang/Class';
+import SurfaceHolder from '../../android/view/SurfaceHolder';
+import Activity from '../../android/app/Activity';
+import Callback from '../../android/view/InputQueue/Callback';
+export default class NativeActivity extends Activity implements Callback2, Callback, OnGlobalLayoutListener {
+    public static class: Class<NativeActivity>;
+    public static META_DATA_LIB_NAME: string;
+    public static META_DATA_FUNC_NAME: string;
+    public constructor();
+    protected onCreate(param0: Bundle): void;
+    protected onResume(): void;
+    public onLowMemory(): void;
+    public onInputQueueCreated(param0: InputQueue): void;
+    public onConfigurationChanged(param0: Configuration): void;
+    protected onStart(): void;
+    public onGlobalLayout(): void;
+    public onInputQueueDestroyed(param0: InputQueue): void;
+    public surfaceRedrawNeeded(param0: SurfaceHolder): void;
+    public surfaceCreated(param0: SurfaceHolder): void;
+    public surfaceChanged(param0: SurfaceHolder, param1: number, param2: number, param3: number): void;
+    public onSaveInstanceState(param0: Bundle, param1: PersistableBundle): void;
+    protected onDestroy(): void;
+    public onCreate(param0: Bundle, param1: PersistableBundle): void;
+    public surfaceDestroyed(param0: SurfaceHolder): void;
+    protected onStop(): void;
+    protected onPause(): void;
+    public onWindowFocusChanged(param0: boolean): void;
+    protected onSaveInstanceState(param0: Bundle): void;
+}

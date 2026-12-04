@@ -1,0 +1,38 @@
+import Parcelable from '../../android/os/Parcelable';
+import Creator from '../../android/os/Parcelable/Creator';
+import Class from '../../java/lang/Class';
+import Parcel from '../../android/os/Parcel';
+export default class GnssClock implements Parcelable {
+    public static class: Class<GnssClock>;
+    public static CREATOR: Creator<any>;
+    public constructor();
+    public toString(): string;
+    public hasReferenceCodeTypeForIsb(): boolean;
+    public hasTimeUncertaintyNanos(): boolean;
+    public hasBiasNanos(): boolean;
+    public hasReferenceCarrierFrequencyHzForIsb(): boolean;
+    public getElapsedRealtimeNanos(): number;
+    public hasElapsedRealtimeUncertaintyNanos(): boolean;
+    public hasBiasUncertaintyNanos(): boolean;
+    public hasReferenceConstellationTypeForIsb(): boolean;
+    public getReferenceCarrierFrequencyHzForIsb(): number;
+    public getReferenceConstellationTypeForIsb(): number;
+    public getReferenceCodeTypeForIsb(): string;
+    public getBiasNanos(): number;
+    public getBiasUncertaintyNanos(): number;
+    public getDriftUncertaintyNanosPerSecond(): number;
+    public getHardwareClockDiscontinuityCount(): number;
+    public hasLeapSecond(): boolean;
+    public hasElapsedRealtimeNanos(): boolean;
+    public hasFullBiasNanos(): boolean;
+    public getDriftNanosPerSecond(): number;
+    public hasDriftUncertaintyNanosPerSecond(): boolean;
+    public describeContents(): number;
+    public getTimeUncertaintyNanos(): number;
+    public getElapsedRealtimeUncertaintyNanos(): number;
+    public getLeapSecond(): number;
+    public writeToParcel(param0: Parcel, param1: number): void;
+    public hasDriftNanosPerSecond(): boolean;
+    public getTimeNanos(): number;
+    public getFullBiasNanos(): number;
+}

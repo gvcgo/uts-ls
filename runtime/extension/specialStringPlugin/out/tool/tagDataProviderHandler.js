@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.tagDataProviderHandler=void 0;const serviceTypes_1=require("../serviceTypes"),tagDataProviderHandler=new serviceTypes_1.TagDataProviderHandler;exports.tagDataProviderHandler=tagDataProviderHandler;

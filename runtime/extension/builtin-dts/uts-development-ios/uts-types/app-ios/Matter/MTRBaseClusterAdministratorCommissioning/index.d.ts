@@ -1,0 +1,254 @@
+import * as ObjectiveC from 'ObjectiveC';
+import * as Foundation from 'Foundation';
+import * as Dispatch from 'Dispatch';
+import * as Swift from 'Swift';
+import * as Matter from 'Matter';
+
+export class MTRBaseClusterAdministratorCommissioning extends Matter.MTRCluster{
+    /**
+     * @paramLabel device
+     * @paramLabel endpoint
+     * @paramLabel queue
+     */
+    constructor(device: Matter.MTRBaseDevice, endpoint: Swift.UInt16, queue: Dispatch.DispatchQueue);
+    /**
+     * @paramLabel with
+     * @paramLabel completionHandler
+     */
+    openWindow(_with: Matter.MTRAdministratorCommissioningClusterOpenCommissioningWindowParams, completionHandler: (param0: (Error))=> void): void;
+    /**
+     * @paramLabel with
+     */
+    openWindow(_with: Matter.MTRAdministratorCommissioningClusterOpenCommissioningWindowParams): void;
+    /**
+     * @paramLabel with
+     * @paramLabel completionHandler
+     */
+    openBasicCommissioningWindow(_with: Matter.MTRAdministratorCommissioningClusterOpenBasicCommissioningWindowParams, completionHandler: (param0: (Error))=> void): void;
+    /**
+     * @paramLabel with
+     */
+    openBasicCommissioningWindow(_with: Matter.MTRAdministratorCommissioningClusterOpenBasicCommissioningWindowParams): void;
+    /**
+     * @paramLabel with
+     * @paramLabel completionHandler
+     */
+    revokeCommissioning(_with: Matter.MTRAdministratorCommissioningClusterRevokeCommissioningParams, completionHandler: (param0: (Error))=> void): void;
+    /**
+     * @paramLabel with
+     */
+    revokeCommissioning(_with: Matter.MTRAdministratorCommissioningClusterRevokeCommissioningParams): void;
+    /**
+     * @paramLabel completionHandler
+     */
+    revokeCommissioning(completionHandler: (param0: (Error))=> void): void;
+    revokeCommissioning(): void;
+    /**
+     * @paramLabel completionHandler
+     */
+    readAttributeWindowStatus(completionHandler: (param0: [Foundation.NSNumber, Error])=> void): void;
+    readAttributeWindowStatus(): Foundation.NSNumber;
+    /**
+     * @paramLabel withMinInterval
+     * @paramLabel maxInterval
+     * @paramLabel params
+     * @paramLabel subscriptionEstablished
+     * @paramLabel reportHandler
+     */
+    subscribeAttributeWindowStatus(withMinInterval: Foundation.NSNumber, maxInterval: Foundation.NSNumber, params: Matter.MTRSubscribeParams, subscriptionEstablished: (param0: void)=> void, reportHandler: (param0: [Foundation.NSNumber, Error])=> void): void;
+    /**
+     * @paramLabel withAttributeCache
+     * @paramLabel endpoint
+     * @paramLabel queue
+     * @paramLabel completionHandler
+     */
+    static readAttributeWindowStatus(withAttributeCache: Matter.MTRAttributeCacheContainer, endpoint: Foundation.NSNumber, queue: Dispatch.DispatchQueue, completionHandler: (param0: [Foundation.NSNumber, Error])=> void): void;
+    /**
+     * @paramLabel withAttributeCache
+     * @paramLabel endpoint
+     * @paramLabel queue
+     */
+    static readAttributeWindowStatus(withAttributeCache: Matter.MTRAttributeCacheContainer, endpoint: Foundation.NSNumber, queue: Dispatch.DispatchQueue): Foundation.NSNumber;
+    /**
+     * @paramLabel completionHandler
+     */
+    readAttributeAdminFabricIndex(completionHandler: (param0: [Foundation.NSNumber, Error])=> void): void;
+    readAttributeAdminFabricIndex(): Foundation.NSNumber;
+    /**
+     * @paramLabel withMinInterval
+     * @paramLabel maxInterval
+     * @paramLabel params
+     * @paramLabel subscriptionEstablished
+     * @paramLabel reportHandler
+     */
+    subscribeAttributeAdminFabricIndex(withMinInterval: Foundation.NSNumber, maxInterval: Foundation.NSNumber, params: Matter.MTRSubscribeParams, subscriptionEstablished: (param0: void)=> void, reportHandler: (param0: [Foundation.NSNumber, Error])=> void): void;
+    /**
+     * @paramLabel withAttributeCache
+     * @paramLabel endpoint
+     * @paramLabel queue
+     * @paramLabel completionHandler
+     */
+    static readAttributeAdminFabricIndex(withAttributeCache: Matter.MTRAttributeCacheContainer, endpoint: Foundation.NSNumber, queue: Dispatch.DispatchQueue, completionHandler: (param0: [Foundation.NSNumber, Error])=> void): void;
+    /**
+     * @paramLabel withAttributeCache
+     * @paramLabel endpoint
+     * @paramLabel queue
+     */
+    static readAttributeAdminFabricIndex(withAttributeCache: Matter.MTRAttributeCacheContainer, endpoint: Foundation.NSNumber, queue: Dispatch.DispatchQueue): Foundation.NSNumber;
+    /**
+     * @paramLabel completionHandler
+     */
+    readAttributeAdminVendorId(completionHandler: (param0: [Foundation.NSNumber, Error])=> void): void;
+    readAttributeAdminVendorId(): Foundation.NSNumber;
+    /**
+     * @paramLabel withMinInterval
+     * @paramLabel maxInterval
+     * @paramLabel params
+     * @paramLabel subscriptionEstablished
+     * @paramLabel reportHandler
+     */
+    subscribeAttributeAdminVendorId(withMinInterval: Foundation.NSNumber, maxInterval: Foundation.NSNumber, params: Matter.MTRSubscribeParams, subscriptionEstablished: (param0: void)=> void, reportHandler: (param0: [Foundation.NSNumber, Error])=> void): void;
+    /**
+     * @paramLabel withAttributeCache
+     * @paramLabel endpoint
+     * @paramLabel queue
+     * @paramLabel completionHandler
+     */
+    static readAttributeAdminVendorId(withAttributeCache: Matter.MTRAttributeCacheContainer, endpoint: Foundation.NSNumber, queue: Dispatch.DispatchQueue, completionHandler: (param0: [Foundation.NSNumber, Error])=> void): void;
+    /**
+     * @paramLabel withAttributeCache
+     * @paramLabel endpoint
+     * @paramLabel queue
+     */
+    static readAttributeAdminVendorId(withAttributeCache: Matter.MTRAttributeCacheContainer, endpoint: Foundation.NSNumber, queue: Dispatch.DispatchQueue): Foundation.NSNumber;
+    /**
+     * @paramLabel completionHandler
+     */
+    readAttributeGeneratedCommandList(completionHandler: (param0: [any[], Error])=> void): void;
+    readAttributeGeneratedCommandList(): any[];
+    /**
+     * @paramLabel withMinInterval
+     * @paramLabel maxInterval
+     * @paramLabel params
+     * @paramLabel subscriptionEstablished
+     * @paramLabel reportHandler
+     */
+    subscribeAttributeGeneratedCommandList(withMinInterval: Foundation.NSNumber, maxInterval: Foundation.NSNumber, params: Matter.MTRSubscribeParams, subscriptionEstablished: (param0: void)=> void, reportHandler: (param0: [any[], Error])=> void): void;
+    /**
+     * @paramLabel withAttributeCache
+     * @paramLabel endpoint
+     * @paramLabel queue
+     * @paramLabel completionHandler
+     */
+    static readAttributeGeneratedCommandList(withAttributeCache: Matter.MTRAttributeCacheContainer, endpoint: Foundation.NSNumber, queue: Dispatch.DispatchQueue, completionHandler: (param0: [any[], Error])=> void): void;
+    /**
+     * @paramLabel withAttributeCache
+     * @paramLabel endpoint
+     * @paramLabel queue
+     */
+    static readAttributeGeneratedCommandList(withAttributeCache: Matter.MTRAttributeCacheContainer, endpoint: Foundation.NSNumber, queue: Dispatch.DispatchQueue): any[];
+    /**
+     * @paramLabel completionHandler
+     */
+    readAttributeAcceptedCommandList(completionHandler: (param0: [any[], Error])=> void): void;
+    readAttributeAcceptedCommandList(): any[];
+    /**
+     * @paramLabel withMinInterval
+     * @paramLabel maxInterval
+     * @paramLabel params
+     * @paramLabel subscriptionEstablished
+     * @paramLabel reportHandler
+     */
+    subscribeAttributeAcceptedCommandList(withMinInterval: Foundation.NSNumber, maxInterval: Foundation.NSNumber, params: Matter.MTRSubscribeParams, subscriptionEstablished: (param0: void)=> void, reportHandler: (param0: [any[], Error])=> void): void;
+    /**
+     * @paramLabel withAttributeCache
+     * @paramLabel endpoint
+     * @paramLabel queue
+     * @paramLabel completionHandler
+     */
+    static readAttributeAcceptedCommandList(withAttributeCache: Matter.MTRAttributeCacheContainer, endpoint: Foundation.NSNumber, queue: Dispatch.DispatchQueue, completionHandler: (param0: [any[], Error])=> void): void;
+    /**
+     * @paramLabel withAttributeCache
+     * @paramLabel endpoint
+     * @paramLabel queue
+     */
+    static readAttributeAcceptedCommandList(withAttributeCache: Matter.MTRAttributeCacheContainer, endpoint: Foundation.NSNumber, queue: Dispatch.DispatchQueue): any[];
+    /**
+     * @paramLabel completionHandler
+     */
+    readAttributeAttributeList(completionHandler: (param0: [any[], Error])=> void): void;
+    readAttributeAttributeList(): any[];
+    /**
+     * @paramLabel withMinInterval
+     * @paramLabel maxInterval
+     * @paramLabel params
+     * @paramLabel subscriptionEstablished
+     * @paramLabel reportHandler
+     */
+    subscribeAttributeAttributeList(withMinInterval: Foundation.NSNumber, maxInterval: Foundation.NSNumber, params: Matter.MTRSubscribeParams, subscriptionEstablished: (param0: void)=> void, reportHandler: (param0: [any[], Error])=> void): void;
+    /**
+     * @paramLabel withAttributeCache
+     * @paramLabel endpoint
+     * @paramLabel queue
+     * @paramLabel completionHandler
+     */
+    static readAttributeAttributeList(withAttributeCache: Matter.MTRAttributeCacheContainer, endpoint: Foundation.NSNumber, queue: Dispatch.DispatchQueue, completionHandler: (param0: [any[], Error])=> void): void;
+    /**
+     * @paramLabel withAttributeCache
+     * @paramLabel endpoint
+     * @paramLabel queue
+     */
+    static readAttributeAttributeList(withAttributeCache: Matter.MTRAttributeCacheContainer, endpoint: Foundation.NSNumber, queue: Dispatch.DispatchQueue): any[];
+    /**
+     * @paramLabel completionHandler
+     */
+    readAttributeFeatureMap(completionHandler: (param0: [Foundation.NSNumber, Error])=> void): void;
+    readAttributeFeatureMap(): Foundation.NSNumber;
+    /**
+     * @paramLabel withMinInterval
+     * @paramLabel maxInterval
+     * @paramLabel params
+     * @paramLabel subscriptionEstablished
+     * @paramLabel reportHandler
+     */
+    subscribeAttributeFeatureMap(withMinInterval: Foundation.NSNumber, maxInterval: Foundation.NSNumber, params: Matter.MTRSubscribeParams, subscriptionEstablished: (param0: void)=> void, reportHandler: (param0: [Foundation.NSNumber, Error])=> void): void;
+    /**
+     * @paramLabel withAttributeCache
+     * @paramLabel endpoint
+     * @paramLabel queue
+     * @paramLabel completionHandler
+     */
+    static readAttributeFeatureMap(withAttributeCache: Matter.MTRAttributeCacheContainer, endpoint: Foundation.NSNumber, queue: Dispatch.DispatchQueue, completionHandler: (param0: [Foundation.NSNumber, Error])=> void): void;
+    /**
+     * @paramLabel withAttributeCache
+     * @paramLabel endpoint
+     * @paramLabel queue
+     */
+    static readAttributeFeatureMap(withAttributeCache: Matter.MTRAttributeCacheContainer, endpoint: Foundation.NSNumber, queue: Dispatch.DispatchQueue): Foundation.NSNumber;
+    /**
+     * @paramLabel completionHandler
+     */
+    readAttributeClusterRevision(completionHandler: (param0: [Foundation.NSNumber, Error])=> void): void;
+    readAttributeClusterRevision(): Foundation.NSNumber;
+    /**
+     * @paramLabel withMinInterval
+     * @paramLabel maxInterval
+     * @paramLabel params
+     * @paramLabel subscriptionEstablished
+     * @paramLabel reportHandler
+     */
+    subscribeAttributeClusterRevision(withMinInterval: Foundation.NSNumber, maxInterval: Foundation.NSNumber, params: Matter.MTRSubscribeParams, subscriptionEstablished: (param0: void)=> void, reportHandler: (param0: [Foundation.NSNumber, Error])=> void): void;
+    /**
+     * @paramLabel withAttributeCache
+     * @paramLabel endpoint
+     * @paramLabel queue
+     * @paramLabel completionHandler
+     */
+    static readAttributeClusterRevision(withAttributeCache: Matter.MTRAttributeCacheContainer, endpoint: Foundation.NSNumber, queue: Dispatch.DispatchQueue, completionHandler: (param0: [Foundation.NSNumber, Error])=> void): void;
+    /**
+     * @paramLabel withAttributeCache
+     * @paramLabel endpoint
+     * @paramLabel queue
+     */
+    static readAttributeClusterRevision(withAttributeCache: Matter.MTRAttributeCacheContainer, endpoint: Foundation.NSNumber, queue: Dispatch.DispatchQueue): Foundation.NSNumber;
+}

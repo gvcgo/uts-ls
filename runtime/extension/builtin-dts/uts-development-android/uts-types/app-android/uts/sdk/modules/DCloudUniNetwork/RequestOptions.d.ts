@@ -1,0 +1,37 @@
+import DefaultConstructorMarker from '../../../../kotlin/jvm/internal/DefaultConstructorMarker';
+import Boolean from '../../../../java/lang/Boolean';
+import Object from '../../../../java/lang/Object';
+import Function1 from '../../../../kotlin/jvm/functions/Function1';
+import Class from '../../../../java/lang/Class';
+import Number from '../../../../java/lang/Number';
+export default class RequestOptions extends io.dcloud.uts.UTSObject {
+    public static class: Class<RequestOptions>;
+    public constructor(param0: string, param1: Object | undefined, param2: io.dcloud.uts.UTSJSONObject | undefined, param3: string, param4: Number | undefined, param5: string, param6: string, param7: Boolean | undefined, param8: Boolean | undefined, param9: Boolean | undefined, param10: Function1<any> | undefined, param11: Function1<any> | undefined, param12: Function1<any> | undefined);
+    public constructor(param0: string, param1: Object, param2: io.dcloud.uts.UTSJSONObject, param3: string, param4: Number, param5: string, param6: string, param7: Boolean, param8: Boolean, param9: Boolean, param10: Function1<any>, param11: Function1<any>, param12: Function1<any>, param13: number, param14: DefaultConstructorMarker);
+    public setDataType(param0: string): void;
+    public setHeader(param0: io.dcloud.uts.UTSJSONObject | undefined): void;
+    public setData(param0: Object | undefined): void;
+    public getTimeout(): Number | undefined;
+    public getDataType(): string;
+    public setUrl(param0: string): void;
+    public getMethod(): string;
+    public setWithCredentials(param0: Boolean | undefined): void;
+    public getWithCredentials(): Boolean | undefined;
+    public getSslVerify(): Boolean | undefined;
+    public setTimeout(param0: Number | undefined): void;
+    public getFail(): Function1<any> | undefined;
+    public getSuccess(): Function1<any> | undefined;
+    public getFirstIpv4(): Boolean | undefined;
+    public setSuccess(param0: Function1<any> | undefined): void;
+    public setFirstIpv4(param0: Boolean | undefined): void;
+    public getData(): Object | undefined;
+    public setResponseType(param0: string): void;
+    public getUrl(): string;
+    public setComplete(param0: Function1<any> | undefined): void;
+    public setMethod(param0: string): void;
+    public getResponseType(): string;
+    public setSslVerify(param0: Boolean | undefined): void;
+    public getHeader(): io.dcloud.uts.UTSJSONObject | undefined;
+    public setFail(param0: Function1<any> | undefined): void;
+    public getComplete(): Function1<any> | undefined;
+}

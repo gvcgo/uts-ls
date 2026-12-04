@@ -1,0 +1,32 @@
+import OutputStream from '../../../../java/io/OutputStream';
+import PropertyChangeListener from '../../../../java/beans/PropertyChangeListener';
+import JarInputStream from '../../../../java/util/jar/JarInputStream';
+import JarFile from '../../../../java/util/jar/JarFile';
+import Class from '../../../../java/lang/Class';
+import SortedMap from '../../../../java/util/SortedMap';
+export default interface Packer {
+    static DEFLATE_HINT: string;
+    static STRIP: string;
+    static EFFORT: string;
+    static METHOD_ATTRIBUTE_PFX: string;
+    static FIELD_ATTRIBUTE_PFX: string;
+    static SEGMENT_LIMIT: string;
+    static FALSE: string;
+    static CODE_ATTRIBUTE_PFX: string;
+    static ERROR: string;
+    static PASS: string;
+    static PASS_FILE_PFX: string;
+    static MODIFICATION_TIME: string;
+    static UNKNOWN_ATTRIBUTE: string;
+    static CLASS_ATTRIBUTE_PFX: string;
+    static TRUE: string;
+    static KEEP: string;
+    static KEEP_FILE_ORDER: string;
+    static LATEST: string;
+    static PROGRESS: string;
+    pack(param0: JarFile, param1: OutputStream): void;
+    properties(): SortedMap<any, any>;
+    addPropertyChangeListener(param0: PropertyChangeListener): void;
+    removePropertyChangeListener(param0: PropertyChangeListener): void;
+    pack(param0: JarInputStream, param1: OutputStream): void;
+}

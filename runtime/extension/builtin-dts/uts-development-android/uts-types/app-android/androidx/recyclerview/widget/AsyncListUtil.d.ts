@@ -1,0 +1,37 @@
+import MainThreadCallback from '../../../androidx/recyclerview/widget/ThreadUtil/MainThreadCallback';
+import SparseIntArray from '../../../android/util/SparseIntArray';
+import ViewCallback from '../../../androidx/recyclerview/widget/AsyncListUtil/ViewCallback';
+import BackgroundCallback from '../../../androidx/recyclerview/widget/ThreadUtil/BackgroundCallback';
+import TileList from '../../../androidx/recyclerview/widget/TileList';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+import DataCallback from '../../../androidx/recyclerview/widget/AsyncListUtil/DataCallback';
+export default class AsyncListUtil<T> {
+    public static class: Class<AsyncListUtil<any>>;
+    public mTmpRangeExtended: number[];
+    public mBackgroundProxy: BackgroundCallback<any>;
+    public mDisplayedGeneration: number;
+    public mViewCallback: ViewCallback;
+    public mTileSize: number;
+    public mItemCount: number;
+    public mMissingPositions: SparseIntArray;
+    public mAllowScrollHints: boolean;
+    public mDataCallback: DataCallback<any>;
+    public mTileList: TileList<any>;
+    public mTmpRange: number[];
+    public mTClass: Class<any>;
+    public mPrevRange: number[];
+    public mMainThreadProxy: MainThreadCallback<any>;
+    public mRequestedGeneration: number;
+    public static DEBUG: boolean;
+    public static TAG: string;
+    static DataCallback: typeof DataCallback;
+    static ViewCallback: typeof ViewCallback;
+    public constructor(param0: Class<any>, param1: number, param2: DataCallback<any>, param3: ViewCallback);
+    public getItem(param0: number): Object;
+    public log(param0: string, param1: Object[]): void;
+    public updateRange(): void;
+    public getItemCount(): number;
+    public onRangeChanged(): void;
+    public refresh(): void;
+}

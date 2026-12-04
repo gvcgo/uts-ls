@@ -1,0 +1,34 @@
+import Cloneable from '../../../../java/lang/Cloneable';
+import BitArray from '../../../../com/dcloud/zxing2/common/BitArray';
+import Object from '../../../../java/lang/Object';
+import Class from '../../../../java/lang/Class';
+export default class BitMatrix implements Cloneable {
+    public static class: Class<BitMatrix>;
+    public constructor(param0: number);
+    public constructor(param0: number, param1: number);
+    public toString(): string;
+    public rotate90(): BitMatrix;
+    public setRegion(param0: number, param1: number, param2: number, param3: number): void;
+    public rotate180(): void;
+    public setRow(param0: number, param1: BitArray): void;
+    public clone(): Object;
+    public clear(): void;
+    public getTopLeftOnBit(): number[];
+    public hashCode(): number;
+    public flip(param0: number, param1: number): void;
+    public getWidth(): number;
+    public equals(param0: Object): boolean;
+    public clone(): BitMatrix;
+    public xor(param0: BitMatrix): void;
+    public getEnclosingRectangle(): number[];
+    public unset(param0: number, param1: number): void;
+    public set(param0: number, param1: number): void;
+    public getBottomRightOnBit(): number[];
+    public toString(param0: string, param1: string, param2: string): string;
+    public getRow(param0: number, param1: BitArray): BitArray;
+    public get(param0: number, param1: number): boolean;
+    public getRowSize(): number;
+    public getHeight(): number;
+    public toString(param0: string, param1: string): string;
+    public static parse(param0: string, param1: string, param2: string): BitMatrix;
+}

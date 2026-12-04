@@ -1,0 +1,38 @@
+import Class from '../../java/lang/Class';
+import Object from '../../java/lang/Object';
+import Comparable from '../../java/lang/Comparable';
+import Number from '../../java/lang/Number';
+export default class Short extends Number implements Comparable {
+    public static class: Class<Short>;
+    public static TYPE: Class<any>;
+    public static MAX_VALUE: number;
+    public static SIZE: number;
+    public static MIN_VALUE: number;
+    public static BYTES: number;
+    public constructor(param0: string);
+    public constructor(param0: number);
+    public toString(): string;
+    public doubleValue(): number;
+    public shortValue(): number;
+    public floatValue(): number;
+    public hashCode(): number;
+    public equals(param0: Object): boolean;
+    public compareTo(param0: Short): number;
+    public byteValue(): number;
+    public longValue(): number;
+    public compareTo(param0: Object): number;
+    public intValue(): number;
+    public static valueOf(param0: string, param1: number): Short;
+    public static compare(param0: number, param1: number): number;
+    public static compareUnsigned(param0: number, param1: number): number;
+    public static parseShort(param0: string, param1: number): number;
+    public static valueOf(param0: number): Short;
+    public static toUnsignedInt(param0: number): number;
+    public static toUnsignedLong(param0: number): number;
+    public static decode(param0: string): Short;
+    public static hashCode(param0: number): number;
+    public static parseShort(param0: string): number;
+    public static valueOf(param0: string): Short;
+    public static toString(param0: number): string;
+    public static reverseBytes(param0: number): number;
+}

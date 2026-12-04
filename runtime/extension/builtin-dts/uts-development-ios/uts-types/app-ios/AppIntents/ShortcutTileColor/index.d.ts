@@ -1,0 +1,17 @@
+export enum ShortcutTileColor{
+    red,
+    orange,
+    tangerine,
+    yellow,
+    lime,
+    teal,
+    lightBlue,
+    blue,
+    navy,
+    grape,
+    purple,
+    pink,
+    grayBlue,
+    grayGreen,
+    grayBrown,
+}

@@ -1,0 +1,37 @@
+import Context from '../../android/content/Context';
+import Rect from '../../android/graphics/Rect';
+import SurfacePackage from '../../android/view/SurfaceControlViewHost/SurfacePackage';
+import Region from '../../android/graphics/Region';
+import IBinder from '../../android/os/IBinder';
+import AttributeSet from '../../android/util/AttributeSet';
+import SurfaceControl from '../../android/view/SurfaceControl';
+import View from '../../android/view/View';
+import Canvas from '../../android/graphics/Canvas';
+import Class from '../../java/lang/Class';
+import SurfaceHolder from '../../android/view/SurfaceHolder';
+export default class SurfaceView extends View {
+    public static class: Class<SurfaceView>;
+    public constructor(param0: Context, param1: AttributeSet);
+    public constructor(param0: Context);
+    public constructor(param0: Context, param1: AttributeSet, param2: number);
+    public constructor(param0: Context, param1: AttributeSet, param2: number, param3: number);
+    public gatherTransparentRegion(param0: Region): boolean;
+    protected dispatchDraw(param0: Canvas): void;
+    public getSurfaceControl(): SurfaceControl;
+    protected onDetachedFromWindow(): void;
+    public getHostToken(): IBinder;
+    public draw(param0: Canvas): void;
+    public setAlpha(param0: number): void;
+    public setVisibility(param0: number): void;
+    public setClipBounds(param0: Rect): void;
+    public setZOrderMediaOverlay(param0: boolean): void;
+    public setSecure(param0: boolean): void;
+    public getImportantForAccessibility(): number;
+    public setZOrderOnTop(param0: boolean): void;
+    protected onFocusChanged(param0: boolean, param1: number, param2: Rect): void;
+    protected onMeasure(param0: number, param1: number): void;
+    public setChildSurfacePackage(param0: SurfacePackage): void;
+    protected onWindowVisibilityChanged(param0: number): void;
+    protected onAttachedToWindow(): void;
+    public getHolder(): SurfaceHolder;
+}

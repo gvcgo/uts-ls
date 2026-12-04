@@ -1,0 +1,30 @@
+import Parcelable from '../../android/os/Parcelable';
+import Creator from '../../android/os/Parcelable/Creator';
+import Class from '../../java/lang/Class';
+import { State } from '../../android/net/NetworkInfo/State';
+import Parcel from '../../android/os/Parcel';
+import { DetailedState } from '../../android/net/NetworkInfo/DetailedState';
+export default class NetworkInfo implements Parcelable {
+    public static class: Class<NetworkInfo>;
+    public static CREATOR: Creator<any>;
+    static DetailedState: typeof DetailedState;
+    static State: typeof State;
+    public constructor(param0: number, param1: number, param2: string, param3: string);
+    public toString(): string;
+    public getTypeName(): string;
+    public getState(): State;
+    public isConnectedOrConnecting(): boolean;
+    public getExtraInfo(): string;
+    public getReason(): string;
+    public isFailover(): boolean;
+    public setDetailedState(param0: DetailedState, param1: string, param2: string): void;
+    public getSubtype(): number;
+    public isRoaming(): boolean;
+    public describeContents(): number;
+    public isConnected(): boolean;
+    public writeToParcel(param0: Parcel, param1: number): void;
+    public isAvailable(): boolean;
+    public getType(): number;
+    public getSubtypeName(): string;
+    public getDetailedState(): DetailedState;
+}

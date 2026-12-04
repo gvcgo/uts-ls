@@ -1,0 +1,37 @@
+import Class from '../../../java/lang/Class';
+export default class VERSION_CODES {
+    public static class: Class<VERSION_CODES>;
+    public static KITKAT_WATCH: number;
+    public static M: number;
+    public static O: number;
+    public static N: number;
+    public static Q: number;
+    public static P: number;
+    public static S: number;
+    public static R: number;
+    public static ECLAIR_0_1: number;
+    public static N_MR1: number;
+    public static BASE: number;
+    public static DONUT: number;
+    public static GINGERBREAD: number;
+    public static LOLLIPOP_MR1: number;
+    public static ECLAIR: number;
+    public static HONEYCOMB_MR2: number;
+    public static JELLY_BEAN_MR2: number;
+    public static JELLY_BEAN_MR1: number;
+    public static CUR_DEVELOPMENT: number;
+    public static HONEYCOMB_MR1: number;
+    public static BASE_1_1: number;
+    public static ICE_CREAM_SANDWICH_MR1: number;
+    public static JELLY_BEAN: number;
+    public static FROYO: number;
+    public static KITKAT: number;
+    public static GINGERBREAD_MR1: number;
+    public static O_MR1: number;
+    public static CUPCAKE: number;
+    public static ECLAIR_MR1: number;
+    public static HONEYCOMB: number;
+    public static LOLLIPOP: number;
+    public static ICE_CREAM_SANDWICH: number;
+    public constructor();
+}

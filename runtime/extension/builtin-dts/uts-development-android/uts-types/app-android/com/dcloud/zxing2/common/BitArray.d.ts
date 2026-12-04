@@ -1,0 +1,32 @@
+import Cloneable from '../../../../java/lang/Cloneable';
+import Object from '../../../../java/lang/Object';
+import Class from '../../../../java/lang/Class';
+export default class BitArray implements Cloneable {
+    public static class: Class<BitArray>;
+    public constructor(param0: number);
+    public constructor();
+    public constructor(param0: number[], param1: number);
+    public toString(): string;
+    public set(param0: number): void;
+    public appendBitArray(param0: BitArray): void;
+    public getNextUnset(param0: number): number;
+    public isRange(param0: number, param1: number, param2: boolean): boolean;
+    public xor(param0: BitArray): void;
+    public getSize(): number;
+    public reverse(): void;
+    public clone(): BitArray;
+    public flip(param0: number): void;
+    public getBitArray(): number[];
+    public clone(): Object;
+    public clear(): void;
+    public setRange(param0: number, param1: number): void;
+    public hashCode(): number;
+    public equals(param0: Object): boolean;
+    public get(param0: number): boolean;
+    public toBytes(param0: number, param1: number[], param2: number, param3: number): void;
+    public appendBit(param0: boolean): void;
+    public getNextSet(param0: number): number;
+    public getSizeInBytes(): number;
+    public appendBits(param0: number, param1: number): void;
+    public setBulk(param0: number, param1: number): void;
+}

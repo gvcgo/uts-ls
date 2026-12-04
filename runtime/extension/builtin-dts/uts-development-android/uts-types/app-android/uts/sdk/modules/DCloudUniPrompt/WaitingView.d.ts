@@ -1,0 +1,31 @@
+import LinearLayout from '../../../../android/widget/LinearLayout';
+import ProgressBar from '../../../../android/widget/ProgressBar';
+import ImageView from '../../../../android/widget/ImageView';
+import PopupWindow from '../../../../android/widget/PopupWindow';
+import ViewGroup from '../../../../android/view/ViewGroup';
+import TextView from '../../../../android/widget/TextView';
+import Bitmap from '../../../../android/graphics/Bitmap';
+import Handler from '../../../../android/os/Handler';
+import View from '../../../../android/view/View';
+import JSONObject from '../../../../com/alibaba/fastjson/JSONObject';
+import Class from '../../../../java/lang/Class';
+import Number from '../../../../java/lang/Number';
+import Activity from '../../../../android/app/Activity';
+import InputStream from '../../../../java/io/InputStream';
+export default class WaitingView {
+    public static class: Class<WaitingView>;
+    public constructor(param0: Activity | undefined, param1: io.dcloud.uts.UTSJSONObject);
+    public makeBitmap(): void;
+    public getBestScale(param0: number): number;
+    public close(): void;
+    public getDensity(): Number;
+    public getScreenHeight(): number;
+    public showWaiting(): void;
+    public getScreenWidth(): number;
+    public initView(): void;
+    public setDensity(param0: Number): void;
+    public inputStreamToArray(param0: InputStream): number[];
+    public setScreenWidth(param0: number): void;
+    public setScreenHeight(param0: number): void;
+    public handlerArguments(): void;
+}

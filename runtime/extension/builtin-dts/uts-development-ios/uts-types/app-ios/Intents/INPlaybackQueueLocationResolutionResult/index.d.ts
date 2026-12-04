@@ -1,0 +1,13 @@
+import * as ObjectiveC from 'ObjectiveC';
+import * as Intents from 'Intents';
+
+export class INPlaybackQueueLocationResolutionResult extends Intents.INIntentResolutionResult{
+    /**
+     * @paramLabel with
+     */
+    static success(_with: Intents.INPlaybackQueueLocation): INPlaybackQueueLocationResolutionResult;
+    /**
+     * @paramLabel with
+     */
+    static confirmationRequired(_with: Intents.INPlaybackQueueLocation): INPlaybackQueueLocationResolutionResult;
+}

@@ -1,0 +1,32 @@
+import Enum from '../../java/lang/Enum';
+import Companion from '../../kotlin/text/CharDirectionality/Companion';
+import Class from '../../java/lang/Class';
+import Lazy from '../../kotlin/Lazy';
+export default class CharDirectionality extends Enum {
+    public static class: Class<CharDirectionality>;
+    public static NONSPACING_MARK: CharDirectionality;
+    public static LEFT_TO_RIGHT_EMBEDDING: CharDirectionality;
+    public static SEGMENT_SEPARATOR: CharDirectionality;
+    public static PARAGRAPH_SEPARATOR: CharDirectionality;
+    public static RIGHT_TO_LEFT_OVERRIDE: CharDirectionality;
+    public static LEFT_TO_RIGHT_OVERRIDE: CharDirectionality;
+    public static RIGHT_TO_LEFT_EMBEDDING: CharDirectionality;
+    public static Companion: Companion;
+    public static ARABIC_NUMBER: CharDirectionality;
+    public static OTHER_NEUTRALS: CharDirectionality;
+    public static POP_DIRECTIONAL_FORMAT: CharDirectionality;
+    public static BOUNDARY_NEUTRAL: CharDirectionality;
+    public static RIGHT_TO_LEFT: CharDirectionality;
+    public static EUROPEAN_NUMBER_TERMINATOR: CharDirectionality;
+    public static EUROPEAN_NUMBER: CharDirectionality;
+    public static RIGHT_TO_LEFT_ARABIC: CharDirectionality;
+    public static UNDEFINED: CharDirectionality;
+    public static LEFT_TO_RIGHT: CharDirectionality;
+    public static COMMON_NUMBER_SEPARATOR: CharDirectionality;
+    public static EUROPEAN_NUMBER_SEPARATOR: CharDirectionality;
+    public static WHITESPACE: CharDirectionality;
+    static Companion: typeof Companion;
+    public getValue(): number;
+    public static valueOf(param0: string): CharDirectionality;
+    public static values(): CharDirectionality[];
+}

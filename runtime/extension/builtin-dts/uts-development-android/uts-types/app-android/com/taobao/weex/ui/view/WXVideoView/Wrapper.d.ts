@@ -1,0 +1,35 @@
+import Context from '../../../../../../android/content/Context';
+import OnCompletionListener from '../../../../../../android/media/MediaPlayer/OnCompletionListener';
+import ProgressBar from '../../../../../../android/widget/ProgressBar';
+import Uri from '../../../../../../android/net/Uri';
+import FrameLayout from '../../../../../../android/widget/FrameLayout';
+import MediaController from '../../../../../../android/widget/MediaController';
+import VideoPlayListener from '../../../../../../com/taobao/weex/ui/view/WXVideoView/VideoPlayListener';
+import AttributeSet from '../../../../../../android/util/AttributeSet';
+import OnGlobalLayoutListener from '../../../../../../android/view/ViewTreeObserver/OnGlobalLayoutListener';
+import OnPreparedListener from '../../../../../../android/media/MediaPlayer/OnPreparedListener';
+import Class from '../../../../../../java/lang/Class';
+import WXVideoView from '../../../../../../com/taobao/weex/ui/view/WXVideoView';
+import OnErrorListener from '../../../../../../android/media/MediaPlayer/OnErrorListener';
+export default class Wrapper extends FrameLayout implements OnGlobalLayoutListener {
+    public static class: Class<Wrapper>;
+    public constructor(param0: Context, param1: AttributeSet);
+    public constructor(param0: Context);
+    public constructor(param0: Context, param1: AttributeSet, param2: number);
+    public pause(): void;
+    public start(): void;
+    public setControls(param0: boolean): void;
+    public getVideoView(): WXVideoView;
+    public createVideoViewIfVisible(): boolean;
+    public createIfNotExist(): WXVideoView;
+    public getMediaController(): MediaController;
+    public stopPlayback(): void;
+    public setVideoURI(param0: Uri): void;
+    public getProgressBar(): ProgressBar;
+    public onGlobalLayout(): void;
+    public resume(): void;
+    public setOnCompletionListener(param0: OnCompletionListener): void;
+    public setOnPreparedListener(param0: OnPreparedListener): void;
+    public setOnVideoPauseListener(param0: VideoPlayListener): void;
+    public setOnErrorListener(param0: OnErrorListener): void;
+}

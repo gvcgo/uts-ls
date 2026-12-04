@@ -1,0 +1,2 @@
+export interface SIMDScalar<SIMDScalar = Self.SIMD16Storage.Scalar, Self.SIMD16Storage, Self.SIMD2Storage, Self.SIMD32Storage, Self.SIMD4Storage, Self.SIMD64Storage, Self.SIMD8Storage, Self.SIMDMaskScalar>{
+}

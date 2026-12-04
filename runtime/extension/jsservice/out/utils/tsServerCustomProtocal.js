@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.requestTsServer=void 0;const cancellation_1=require("./cancellation");async function requestTsServer(e,r,t){let s=await e.executeAsync(r,t,cancellation_1.nulToken);return s.body?s.body:void 0}exports.requestTsServer=requestTsServer;

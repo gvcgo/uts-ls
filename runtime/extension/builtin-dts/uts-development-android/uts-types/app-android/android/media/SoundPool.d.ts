@@ -1,0 +1,30 @@
+import AssetFileDescriptor from '../../android/content/res/AssetFileDescriptor';
+import Context from '../../android/content/Context';
+import OnLoadCompleteListener from '../../android/media/SoundPool/OnLoadCompleteListener';
+import FileDescriptor from '../../java/io/FileDescriptor';
+import Class from '../../java/lang/Class';
+import Builder from '../../android/media/SoundPool/Builder';
+export default class SoundPool {
+    public static class: Class<SoundPool>;
+    static Builder: typeof Builder;
+    static OnLoadCompleteListener: typeof OnLoadCompleteListener;
+    public constructor(param0: number, param1: number, param2: number);
+    public setRate(param0: number, param1: number): void;
+    public load(param0: FileDescriptor, param1: number, param2: number, param3: number): number;
+    public unload(param0: number): boolean;
+    public setLoop(param0: number, param1: number): void;
+    public resume(param0: number): void;
+    public pause(param0: number): void;
+    public release(): void;
+    public load(param0: string, param1: number): number;
+    public load(param0: Context, param1: number, param2: number): number;
+    public autoPause(): void;
+    protected finalize(): void;
+    public setVolume(param0: number, param1: number, param2: number): void;
+    public play(param0: number, param1: number, param2: number, param3: number, param4: number, param5: number): number;
+    public autoResume(): void;
+    public setPriority(param0: number, param1: number): void;
+    public load(param0: AssetFileDescriptor, param1: number): number;
+    public setOnLoadCompleteListener(param0: OnLoadCompleteListener): void;
+    public stop(param0: number): void;
+}

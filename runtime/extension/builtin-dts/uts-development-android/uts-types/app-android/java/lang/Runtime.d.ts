@@ -1,0 +1,33 @@
+import OutputStream from '../../java/io/OutputStream';
+import Process from '../../java/lang/Process';
+import File from '../../java/io/File';
+import Thread from '../../java/lang/Thread';
+import Class from '../../java/lang/Class';
+import InputStream from '../../java/io/InputStream';
+export default class Runtime {
+    public static class: Class<Runtime>;
+    public removeShutdownHook(param0: Thread): boolean;
+    public exec(param0: string[], param1: string[], param2: File): Process;
+    public halt(param0: number): void;
+    public exec(param0: string, param1: string[], param2: File): Process;
+    public exit(param0: number): void;
+    public exec(param0: string): Process;
+    public runFinalization(): void;
+    public exec(param0: string[], param1: string[]): Process;
+    public addShutdownHook(param0: Thread): void;
+    public gc(): void;
+    public totalMemory(): number;
+    public getLocalizedOutputStream(param0: OutputStream): OutputStream;
+    public traceMethodCalls(param0: boolean): void;
+    public exec(param0: string[]): Process;
+    public freeMemory(): number;
+    public getLocalizedInputStream(param0: InputStream): InputStream;
+    public exec(param0: string, param1: string[]): Process;
+    public traceInstructions(param0: boolean): void;
+    public load(param0: string): void;
+    public availableProcessors(): number;
+    public loadLibrary(param0: string): void;
+    public maxMemory(): number;
+    public static getRuntime(): Runtime;
+    public static runFinalizersOnExit(param0: boolean): void;
+}

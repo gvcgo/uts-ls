@@ -1,0 +1,30 @@
+import Parcelable from '../../../android/os/Parcelable';
+import Builder from '../../../android/service/autofill/SaveInfo/Builder';
+import Creator from '../../../android/os/Parcelable/Creator';
+import Class from '../../../java/lang/Class';
+import Parcel from '../../../android/os/Parcel';
+export default class SaveInfo implements Parcelable {
+    public static class: Class<SaveInfo>;
+    public static SAVE_DATA_TYPE_PAYMENT_CARD: number;
+    public static SAVE_DATA_TYPE_DEBIT_CARD: number;
+    public static SAVE_DATA_TYPE_USERNAME: number;
+    public static NEGATIVE_BUTTON_STYLE_REJECT: number;
+    public static POSITIVE_BUTTON_STYLE_SAVE: number;
+    public static CREATOR: Creator<any>;
+    public static FLAG_SAVE_ON_ALL_VIEWS_INVISIBLE: number;
+    public static SAVE_DATA_TYPE_CREDIT_CARD: number;
+    public static SAVE_DATA_TYPE_PASSWORD: number;
+    public static FLAG_DONT_SAVE_ON_FINISH: number;
+    public static POSITIVE_BUTTON_STYLE_CONTINUE: number;
+    public static NEGATIVE_BUTTON_STYLE_CANCEL: number;
+    public static NEGATIVE_BUTTON_STYLE_NEVER: number;
+    public static SAVE_DATA_TYPE_EMAIL_ADDRESS: number;
+    public static FLAG_DELAY_SAVE: number;
+    public static SAVE_DATA_TYPE_GENERIC_CARD: number;
+    public static SAVE_DATA_TYPE_ADDRESS: number;
+    public static SAVE_DATA_TYPE_GENERIC: number;
+    static Builder: typeof Builder;
+    public toString(): string;
+    public describeContents(): number;
+    public writeToParcel(param0: Parcel, param1: number): void;
+}

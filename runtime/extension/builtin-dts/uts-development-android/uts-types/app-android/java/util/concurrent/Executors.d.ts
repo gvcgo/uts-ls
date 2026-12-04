@@ -1,0 +1,34 @@
+import ScheduledExecutorService from '../../../java/util/concurrent/ScheduledExecutorService';
+import Callable from '../../../java/util/concurrent/Callable';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+import ThreadFactory from '../../../java/util/concurrent/ThreadFactory';
+import PrivilegedAction from '../../../java/security/PrivilegedAction';
+import PrivilegedExceptionAction from '../../../java/security/PrivilegedExceptionAction';
+import Runnable from '../../../java/lang/Runnable';
+import ExecutorService from '../../../java/util/concurrent/ExecutorService';
+export default class Executors {
+    public static class: Class<Executors>;
+    public static newSingleThreadScheduledExecutor(param0: ThreadFactory): ScheduledExecutorService;
+    public static newFixedThreadPool(param0: number): ExecutorService;
+    public static newSingleThreadExecutor(param0: ThreadFactory): ExecutorService;
+    public static callable(param0: Runnable): Callable<any>;
+    public static newWorkStealingPool(): ExecutorService;
+    public static newFixedThreadPool(param0: number, param1: ThreadFactory): ExecutorService;
+    public static defaultThreadFactory(): ThreadFactory;
+    public static privilegedCallableUsingCurrentClassLoader<T>(param0: Callable<any>): Callable<any>;
+    public static unconfigurableExecutorService(param0: ExecutorService): ExecutorService;
+    public static newCachedThreadPool(): ExecutorService;
+    public static newSingleThreadScheduledExecutor(): ScheduledExecutorService;
+    public static callable(param0: PrivilegedAction<any>): Callable<any>;
+    public static callable(param0: PrivilegedExceptionAction<any>): Callable<any>;
+    public static newCachedThreadPool(param0: ThreadFactory): ExecutorService;
+    public static privilegedThreadFactory(): ThreadFactory;
+    public static newWorkStealingPool(param0: number): ExecutorService;
+    public static privilegedCallable<T>(param0: Callable<any>): Callable<any>;
+    public static newSingleThreadExecutor(): ExecutorService;
+    public static callable<T>(param0: Runnable, param1: Object): Callable<any>;
+    public static unconfigurableScheduledExecutorService(param0: ScheduledExecutorService): ScheduledExecutorService;
+    public static newScheduledThreadPool(param0: number): ScheduledExecutorService;
+    public static newScheduledThreadPool(param0: number, param1: ThreadFactory): ScheduledExecutorService;
+}

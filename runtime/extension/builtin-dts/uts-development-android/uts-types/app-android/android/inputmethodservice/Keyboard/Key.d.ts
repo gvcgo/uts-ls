@@ -1,0 +1,34 @@
+import CharSequence from '../../../java/lang/CharSequence';
+import Row from '../../../android/inputmethodservice/Keyboard/Row';
+import XmlResourceParser from '../../../android/content/res/XmlResourceParser';
+import Class from '../../../java/lang/Class';
+import Drawable from '../../../android/graphics/drawable/Drawable';
+import Resources from '../../../android/content/res/Resources';
+export default class Key {
+    public static class: Class<Key>;
+    public codes: number[];
+    public gap: number;
+    public popupResId: number;
+    public edgeFlags: number;
+    public label: CharSequence;
+    public on: boolean;
+    public pressed: boolean;
+    public icon: Drawable;
+    public popupCharacters: CharSequence;
+    public text: CharSequence;
+    public iconPreview: Drawable;
+    public width: number;
+    public y: number;
+    public x: number;
+    public sticky: boolean;
+    public height: number;
+    public repeatable: boolean;
+    public modifier: boolean;
+    public constructor(param0: Row);
+    public constructor(param0: Resources, param1: Row, param2: number, param3: number, param4: XmlResourceParser);
+    public getCurrentDrawableState(): number[];
+    public isInside(param0: number, param1: number): boolean;
+    public squaredDistanceFrom(param0: number, param1: number): number;
+    public onPressed(): void;
+    public onReleased(param0: boolean): void;
+}

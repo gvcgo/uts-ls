@@ -1,0 +1,31 @@
+import FragmentManager from '../../../androidx/fragment/app/FragmentManager';
+import Parcelable from '../../../android/os/Parcelable';
+import CharSequence from '../../../java/lang/CharSequence';
+import BackStackRecord from '../../../androidx/fragment/app/BackStackRecord';
+import Creator from '../../../android/os/Parcelable/Creator';
+import Parcel from '../../../android/os/Parcel';
+import ArrayList from '../../../java/util/ArrayList';
+import Class from '../../../java/lang/Class';
+export default class BackStackState implements Parcelable {
+    public static class: Class<BackStackState>;
+    public mOldMaxLifecycleStates: number[];
+    public mOps: number[];
+    public mFragmentWhos: ArrayList<any>;
+    public mName: string;
+    public mBreadCrumbTitleText: CharSequence;
+    public mReorderingAllowed: boolean;
+    public mIndex: number;
+    public mCurrentMaxLifecycleStates: number[];
+    public mBreadCrumbShortTitleText: CharSequence;
+    public mTransition: number;
+    public mBreadCrumbTitleRes: number;
+    public mBreadCrumbShortTitleRes: number;
+    public mSharedElementSourceNames: ArrayList<any>;
+    public mSharedElementTargetNames: ArrayList<any>;
+    public static CREATOR: Creator<any>;
+    public constructor(param0: Parcel);
+    public constructor(param0: BackStackRecord);
+    public describeContents(): number;
+    public writeToParcel(param0: Parcel, param1: number): void;
+    public instantiate(param0: FragmentManager): BackStackRecord;
+}

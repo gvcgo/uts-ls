@@ -1,0 +1,38 @@
+import ContentProviderResult from '../../android/content/ContentProviderResult';
+import Bundle from '../../android/os/Bundle';
+import Parcelable from '../../android/os/Parcelable';
+import Uri from '../../android/net/Uri';
+import Creator from '../../android/os/Parcelable/Creator';
+import ContentProvider from '../../android/content/ContentProvider';
+import Parcel from '../../android/os/Parcel';
+import Class from '../../java/lang/Class';
+import ContentValues from '../../android/content/ContentValues';
+import Builder from '../../android/content/ContentProviderOperation/Builder';
+export default class ContentProviderOperation implements Parcelable {
+    public static class: Class<ContentProviderOperation>;
+    public static CREATOR: Creator<any>;
+    static Builder: typeof Builder;
+    public constructor();
+    public isInsert(): boolean;
+    public toString(): string;
+    public isAssertQuery(): boolean;
+    public apply(param0: ContentProvider, param1: ContentProviderResult[], param2: number): ContentProviderResult;
+    public resolveExtrasBackReferences(param0: ContentProviderResult[], param1: number): Bundle;
+    public isUpdate(): boolean;
+    public isCall(): boolean;
+    public isWriteOperation(): boolean;
+    public isExceptionAllowed(): boolean;
+    public resolveSelectionArgsBackReferences(param0: ContentProviderResult[], param1: number): string[];
+    public isYieldAllowed(): boolean;
+    public getUri(): Uri;
+    public resolveValueBackReferences(param0: ContentProviderResult[], param1: number): ContentValues;
+    public isDelete(): boolean;
+    public describeContents(): number;
+    public writeToParcel(param0: Parcel, param1: number): void;
+    public isReadOperation(): boolean;
+    public static newCall(param0: Uri, param1: string, param2: string): Builder;
+    public static newUpdate(param0: Uri): Builder;
+    public static newInsert(param0: Uri): Builder;
+    public static newDelete(param0: Uri): Builder;
+    public static newAssertQuery(param0: Uri): Builder;
+}

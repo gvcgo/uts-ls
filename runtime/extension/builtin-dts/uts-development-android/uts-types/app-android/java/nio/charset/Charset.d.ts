@@ -1,0 +1,35 @@
+import CharBuffer from '../../../java/nio/CharBuffer';
+import Set from '../../../java/util/Set';
+import CharsetDecoder from '../../../java/nio/charset/CharsetDecoder';
+import ByteBuffer from '../../../java/nio/ByteBuffer';
+import CharsetEncoder from '../../../java/nio/charset/CharsetEncoder';
+import Locale from '../../../java/util/Locale';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+import Comparable from '../../../java/lang/Comparable';
+import SortedMap from '../../../java/util/SortedMap';
+export default class Charset implements Comparable {
+    public static class: Class<Charset>;
+    protected constructor(param0: string, param1: string[]);
+    public toString(): string;
+    public equals(param0: Object): boolean;
+    public name(): string;
+    public newDecoder(): CharsetDecoder;
+    public decode(param0: ByteBuffer): CharBuffer;
+    public isRegistered(): boolean;
+    public encode(param0: CharBuffer): ByteBuffer;
+    public contains(param0: Charset): boolean;
+    public displayName(): string;
+    public encode(param0: string): ByteBuffer;
+    public canEncode(): boolean;
+    public compareTo(param0: Object): number;
+    public aliases(): Set<any>;
+    public displayName(param0: Locale): string;
+    public newEncoder(): CharsetEncoder;
+    public compareTo(param0: Charset): number;
+    public hashCode(): number;
+    public static isSupported(param0: string): boolean;
+    public static defaultCharset(): Charset;
+    public static availableCharsets(): SortedMap<any, any>;
+    public static forName(param0: string): Charset;
+}

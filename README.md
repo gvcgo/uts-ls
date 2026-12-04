@@ -9,10 +9,13 @@ Neovim 可用的 uni-app x `.uts` / `.uvue` 语言服务器。基于
 ```bash
 cd uts-ls
 
-# 首次使用或 runtime/ 不存在时，先解包原始 vsix
-scripts/extract.sh /path/to/dcloud-ide.hbuilderx-language-services-latest.vsix
+bun install          # 或 npm install
+```
 
-bun install        # 或 npm install
+`runtime/` 已随仓库提供，克隆后即可使用。如需更新 DCloud 语言服务：
+
+```bash
+scripts/extract.sh   # 自动下载并解包最新版
 ```
 
 在 Neovim 0.11+ 的 `init.lua` 中加入：
@@ -35,7 +38,7 @@ vim.lsp.enable("uts-ls")
 - Node.js 或 Bun（启动器优先用 `bun`，找不到时回退到 `node`）。
 - Neovim 0.11+（低于 0.11 见“旧版 Neovim”）。
 - `uts-ls/node_modules`（通过 npm 或 bun 安装）。
-- 如需重新解包：`unzip` 和原始 `.vsix`。
+- `runtime/` 已内置；更新时才需要 `unzip` 和 `curl`/`wget`。
 
 ## 安装
 
@@ -162,10 +165,11 @@ vim.api.nvim_create_autocmd("FileType", {
    - 查看 Neovim 日志：`:messages`、`:checkhealth lsp`。
 
 2. **`runtime` 不存在**
-   - 重新解包：
+   - 重新下载并解包：
      ```bash
-     uts-ls/scripts/extract.sh /path/to/dcloud-ide.hbuilderx-language-services-latest.vsix
+     uts-ls/scripts/extract.sh
      ```
+   - 离线时可传入本地 vsix 路径。
 
 3. **bun 相关**
    - 查看当前会使用哪个运行时：`command -v bun`、`command -v node`。
@@ -245,7 +249,11 @@ Neovim -> uts-ls/server.js -> typescript-language-server -> tsserver
 ## 重新解包
 
 ```bash
-uts-ls/scripts/extract.sh /path/to/dcloud-ide.hbuilderx-language-services-latest.vsix
+uts-ls/scripts/extract.sh                  # 自动下载最新版
+uts-ls/scripts/extract.sh /path/to.vsix    # 或使用本地 vsix
+uts-ls/scripts/extract.sh https://...vsix  # 或指定下载 URL
 ```
 
-脚本会解出 `runtime/extension`，并修复 Linux 下 `HTMLIndexProcessor.js` 的大小写问题。
+不传参数时优先使用仓库同级的 `dcloud-ide.hbuilderx-language-services-latest.vsix`，
+不存在则从 Open VSX 下载。脚本会解出 `runtime/extension`，并修复 Linux 下
+`HTMLIndexProcessor.js` 的大小写问题。

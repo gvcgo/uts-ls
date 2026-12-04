@@ -1,0 +1,34 @@
+import Throwable from '../../../java/lang/Throwable';
+import ResourceBundle from '../../../java/util/ResourceBundle';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+import Level from '../../../java/util/logging/Level';
+import Serializable from '../../../java/io/Serializable';
+export default class LogRecord implements Serializable {
+    public static class: Class<LogRecord>;
+    public constructor(param0: Level, param1: string);
+    public setLoggerName(param0: string): void;
+    public getThreadID(): number;
+    public setResourceBundleName(param0: string): void;
+    public setSourceMethodName(param0: string): void;
+    public setMillis(param0: number): void;
+    public setLevel(param0: Level): void;
+    public setSourceClassName(param0: string): void;
+    public getResourceBundleName(): string;
+    public getSequenceNumber(): number;
+    public getSourceMethodName(): string;
+    public setResourceBundle(param0: ResourceBundle): void;
+    public getMillis(): number;
+    public setMessage(param0: string): void;
+    public setThrown(param0: Throwable): void;
+    public setSequenceNumber(param0: number): void;
+    public getParameters(): Object[];
+    public setThreadID(param0: number): void;
+    public getMessage(): string;
+    public setParameters(param0: Object[]): void;
+    public getLoggerName(): string;
+    public getResourceBundle(): ResourceBundle;
+    public getThrown(): Throwable;
+    public getSourceClassName(): string;
+    public getLevel(): Level;
+}

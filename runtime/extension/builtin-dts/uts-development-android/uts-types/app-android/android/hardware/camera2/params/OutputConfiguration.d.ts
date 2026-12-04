@@ -1,0 +1,33 @@
+import Parcelable from '../../../../android/os/Parcelable';
+import Surface from '../../../../android/view/Surface';
+import Collection from '../../../../java/util/Collection';
+import Creator from '../../../../android/os/Parcelable/Creator';
+import Parcel from '../../../../android/os/Parcel';
+import List from '../../../../java/util/List';
+import MultiResolutionImageReader from '../../../../android/hardware/camera2/MultiResolutionImageReader';
+import Object from '../../../../java/lang/Object';
+import Class from '../../../../java/lang/Class';
+import Size from '../../../../android/util/Size';
+export default class OutputConfiguration implements Parcelable {
+    public static class: Class<OutputConfiguration>;
+    public static CREATOR: Creator<any>;
+    public static SURFACE_GROUP_ID_NONE: number;
+    public constructor(param0: number, param1: Surface);
+    public constructor<T>(param0: Size, param1: Class<any>);
+    public constructor(param0: Surface);
+    public removeSurface(param0: Surface): void;
+    public equals(param0: Object): boolean;
+    public getMaxSharedSurfaceCount(): number;
+    public enableSurfaceSharing(): void;
+    public describeContents(): number;
+    public addSurface(param0: Surface): void;
+    public removeSensorPixelModeUsed(param0: number): void;
+    public getSurfaceGroupId(): number;
+    public getSurface(): Surface;
+    public writeToParcel(param0: Parcel, param1: number): void;
+    public getSurfaces(): List<any>;
+    public setPhysicalCameraId(param0: string): void;
+    public addSensorPixelModeUsed(param0: number): void;
+    public hashCode(): number;
+    public static createInstancesForMultiResolutionOutput(param0: MultiResolutionImageReader): Collection<any>;
+}

@@ -1,0 +1,18 @@
+export enum CFNumberType{
+    sInt8Type,
+    sInt16Type,
+    sInt32Type,
+    sInt64Type,
+    float32Type,
+    float64Type,
+    charType,
+    shortType,
+    intType,
+    longType,
+    longLongType,
+    floatType,
+    doubleType,
+    cfIndexType,
+    nsIntegerType,
+    cgFloatType,
+}

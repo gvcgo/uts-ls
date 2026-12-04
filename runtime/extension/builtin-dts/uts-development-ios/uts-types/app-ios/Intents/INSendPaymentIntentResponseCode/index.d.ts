@@ -1,0 +1,16 @@
+export enum INSendPaymentIntentResponseCode{
+    unspecified,
+    ready,
+    inProgress,
+    success,
+    failure,
+    failureRequiringAppLaunch,
+    failureCredentialsUnverified,
+    failurePaymentsAmountBelowMinimum,
+    failurePaymentsAmountAboveMaximum,
+    failurePaymentsCurrencyUnsupported,
+    failureInsufficientFunds,
+    failureNoBankAccount,
+    failureNotEligible,
+    failureTermsAndConditionsAcceptanceRequired,
+}

@@ -1,0 +1,30 @@
+import Context from '../../android/content/Context';
+import KeyEvent from '../../android/view/KeyEvent';
+import CharSequence from '../../java/lang/CharSequence';
+import FrameLayout from '../../android/widget/FrameLayout';
+import AttributeSet from '../../android/util/AttributeSet';
+import MotionEvent from '../../android/view/MotionEvent';
+import View from '../../android/view/View';
+import Class from '../../java/lang/Class';
+import MediaPlayerControl from '../../android/widget/MediaController/MediaPlayerControl';
+import OnClickListener from '../../android/view/View/OnClickListener';
+export default class MediaController extends FrameLayout {
+    public static class: Class<MediaController>;
+    static MediaPlayerControl: typeof MediaPlayerControl;
+    public constructor(param0: Context, param1: boolean);
+    public constructor(param0: Context, param1: AttributeSet);
+    public constructor(param0: Context);
+    public setMediaPlayer(param0: MediaPlayerControl): void;
+    public dispatchKeyEvent(param0: KeyEvent): boolean;
+    public setPrevNextListeners(param0: OnClickListener, param1: OnClickListener): void;
+    public onFinishInflate(): void;
+    public isShowing(): boolean;
+    public setEnabled(param0: boolean): void;
+    public show(param0: number): void;
+    public setAnchorView(param0: View): void;
+    public hide(): void;
+    public onTrackballEvent(param0: MotionEvent): boolean;
+    public show(): void;
+    public getAccessibilityClassName(): CharSequence;
+    public onTouchEvent(param0: MotionEvent): boolean;
+}

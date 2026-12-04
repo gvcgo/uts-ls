@@ -1,0 +1,31 @@
+import Bundle from '../../../android/os/Bundle';
+import Parcelable from '../../../android/os/Parcelable';
+import Creator from '../../../android/os/Parcelable/Creator';
+import Builder from '../../../android/media/metrics/NetworkEvent/Builder';
+import Parcel from '../../../android/os/Parcel';
+import Event from '../../../android/media/metrics/Event';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+export default class NetworkEvent extends Event implements Parcelable {
+    public static class: Class<NetworkEvent>;
+    public static NETWORK_TYPE_OFFLINE: number;
+    public static NETWORK_TYPE_UNKNOWN: number;
+    public static CREATOR: Creator<any>;
+    public static NETWORK_TYPE_WIFI: number;
+    public static NETWORK_TYPE_4G: number;
+    public static NETWORK_TYPE_2G: number;
+    public static NETWORK_TYPE_3G: number;
+    public static NETWORK_TYPE_5G_SA: number;
+    public static NETWORK_TYPE_OTHER: number;
+    public static NETWORK_TYPE_ETHERNET: number;
+    public static NETWORK_TYPE_5G_NSA: number;
+    static Builder: typeof Builder;
+    public getNetworkType(): number;
+    public toString(): string;
+    public equals(param0: Object): boolean;
+    public getTimeSinceCreatedMillis(): number;
+    public getMetricsBundle(): Bundle;
+    public describeContents(): number;
+    public writeToParcel(param0: Parcel, param1: number): void;
+    public hashCode(): number;
+}

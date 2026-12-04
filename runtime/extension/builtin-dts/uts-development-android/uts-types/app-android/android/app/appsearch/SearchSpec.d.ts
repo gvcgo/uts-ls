@@ -1,0 +1,37 @@
+import List from '../../../java/util/List';
+import Builder from '../../../android/app/appsearch/SearchSpec/Builder';
+import Map from '../../../java/util/Map';
+import Class from '../../../java/lang/Class';
+export default class SearchSpec {
+    public static class: Class<SearchSpec>;
+    public static RANKING_STRATEGY_RELEVANCE_SCORE: number;
+    public static RANKING_STRATEGY_CREATION_TIMESTAMP: number;
+    public static PROJECTION_SCHEMA_TYPE_WILDCARD: string;
+    public static ORDER_ASCENDING: number;
+    public static RANKING_STRATEGY_DOCUMENT_SCORE: number;
+    public static RANKING_STRATEGY_NONE: number;
+    public static RANKING_STRATEGY_SYSTEM_USAGE_LAST_USED_TIMESTAMP: number;
+    public static TERM_MATCH_PREFIX: number;
+    public static ORDER_DESCENDING: number;
+    public static RANKING_STRATEGY_SYSTEM_USAGE_COUNT: number;
+    public static TERM_MATCH_EXACT_ONLY: number;
+    public static GROUPING_TYPE_PER_NAMESPACE: number;
+    public static RANKING_STRATEGY_USAGE_COUNT: number;
+    public static RANKING_STRATEGY_USAGE_LAST_USED_TIMESTAMP: number;
+    public static GROUPING_TYPE_PER_PACKAGE: number;
+    static Builder: typeof Builder;
+    public constructor();
+    public getFilterSchemas(): List<any>;
+    public getFilterPackageNames(): List<any>;
+    public getResultGroupingTypeFlags(): number;
+    public getSnippetCountPerProperty(): number;
+    public getSnippetCount(): number;
+    public getMaxSnippetSize(): number;
+    public getRankingStrategy(): number;
+    public getProjections(): Map<any, any>;
+    public getResultGroupingLimit(): number;
+    public getFilterNamespaces(): List<any>;
+    public getOrder(): number;
+    public getTermMatch(): number;
+    public getResultCountPerPage(): number;
+}

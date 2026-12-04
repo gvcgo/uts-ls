@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0});const URIHandler_1=require("./URIHandler");class MediaUriHandler extends URIHandler_1.default{async doCompleteAsync(e,r,d,s,t){return super.doCompleteAsync(e,r,d,s,t,!0)}}exports.default=MediaUriHandler;

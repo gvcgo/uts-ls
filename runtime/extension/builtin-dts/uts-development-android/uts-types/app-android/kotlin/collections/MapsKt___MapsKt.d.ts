@@ -1,0 +1,38 @@
+import Float from '../../java/lang/Float';
+import Double from '../../java/lang/Double';
+import Sequence from '../../kotlin/sequences/Sequence';
+import Collection from '../../java/util/Collection';
+import Function1 from '../../kotlin/jvm/functions/Function1';
+import MapsKt___MapsJvmKt from '../../kotlin/collections/MapsKt___MapsJvmKt';
+import Function2 from '../../kotlin/jvm/functions/Function2';
+import Iterable from '../../java/lang/Iterable';
+import List from '../../java/util/List';
+import Map from '../../java/util/Map';
+import Entry from '../../java/util/Map/Entry';
+import Object from '../../java/lang/Object';
+import Comparable from '../../java/lang/Comparable';
+import Class from '../../java/lang/Class';
+import Comparator from '../../java/util/Comparator';
+export default class MapsKt___MapsKt extends MapsKt___MapsJvmKt {
+    public static class: Class<MapsKt___MapsKt>;
+    public constructor();
+    public static onEachIndexed<K, V, M>(param0: Map<any, any>, param1: Function2<any>): Map<any, any>;
+    public static flatMapSequenceTo<K, V, R, C>(param0: Map<any, any>, param1: Collection<any>, param2: Function1<any>): Collection<any>;
+    public static all<K, V>(param0: Map<any, any>, param1: Function1<any>): boolean;
+    public static none<K, V>(param0: Map<any, any>, param1: Function1<any>): boolean;
+    public static none<K, V>(param0: Map<any, any>): boolean;
+    public static mapTo<K, V, R, C>(param0: Map<any, any>, param1: Collection<any>, param2: Function1<any>): Collection<any>;
+    public static asSequence<K, V>(param0: Map<any, any>): Sequence<any>;
+    public static flatMapSequence<K, V, R>(param0: Map<any, any>, param1: Function1<any>): List<any>;
+    public static toList<K, V>(param0: Map<any, any>): List<any>;
+    public static any<K, V>(param0: Map<any, any>): boolean;
+    public static map<K, V, R>(param0: Map<any, any>, param1: Function1<any>): List<any>;
+    public static flatMap<K, V, R>(param0: Map<any, any>, param1: Function1<any>): List<any>;
+    public static any<K, V>(param0: Map<any, any>, param1: Function1<any>): boolean;
+    public static count<K, V>(param0: Map<any, any>, param1: Function1<any>): number;
+    public static onEach<K, V, M>(param0: Map<any, any>, param1: Function1<any>): Map<any, any>;
+    public static forEach<K, V>(param0: Map<any, any>, param1: Function1<any>): void;
+    public static mapNotNull<K, V, R>(param0: Map<any, any>, param1: Function1<any>): List<any>;
+    public static mapNotNullTo<K, V, R, C>(param0: Map<any, any>, param1: Collection<any>, param2: Function1<any>): Collection<any>;
+    public static flatMapTo<K, V, R, C>(param0: Map<any, any>, param1: Collection<any>, param2: Function1<any>): Collection<any>;
+}

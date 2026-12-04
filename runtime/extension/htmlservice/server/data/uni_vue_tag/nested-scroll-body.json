@@ -1,0 +1,94 @@
+{
+  "name": "nested-scroll-body",
+  "attributes": [],
+  "type": "UniNestedScrollHeaderElement",
+  "description": {
+    "value": " scroll-view 嵌套模式场景中属于嵌套内层 scroll-view 的父节点，仅支持作为 <scroll-view type='nested'> 嵌套模式的直接子节点。不支持复数子节点，渲染时会取其第一个子节点来渲染",
+    "kind": "markdown"
+  },
+  "uniPlatform": {
+    "app": {
+      "android": {
+        "osVer": "5.0",
+        "uniVer": "x",
+        "unixVer": "4.11"
+      },
+      "ios": {
+        "osVer": "12.0",
+        "uniVer": "x",
+        "unixVer": "4.11"
+      },
+      "harmony": {
+        "osVer": "x",
+        "uniVer": "x",
+        "unixVer": "4.61"
+      }
+    },
+    "mp": {
+      "weixin": {
+        "skyline": true,
+        "hostVer": "3.2.0+",
+        "uniVer": "√",
+        "unixVer": "x"
+      },
+      "alipay": {
+        "hostVer": "√",
+        "uniVer": "√",
+        "unixVer": "x"
+      },
+      "baidu": {
+        "hostVer": "√",
+        "uniVer": "√",
+        "unixVer": "x"
+      },
+      "toutiao": {
+        "hostVer": "√",
+        "uniVer": "√",
+        "unixVer": "x"
+      },
+      "lark": {
+        "hostVer": "√",
+        "uniVer": "√",
+        "unixVer": "x"
+      },
+      "qq": {
+        "hostVer": "√",
+        "uniVer": "√",
+        "unixVer": "x"
+      },
+      "kuaishou": {
+        "hostVer": "√",
+        "uniVer": "√",
+        "unixVer": "x"
+      },
+      "jd": {
+        "hostVer": "√",
+        "uniVer": "√",
+        "unixVer": "x"
+      }
+    },
+    "web": {
+      "uniVer": "x",
+      "unixVer": "x"
+    }
+  },
+  "parentTags": [
+    "scroll-view"
+  ],
+  "childrenTags": [
+    "*"
+  ],
+  "hasGeneralAttrs": false,
+  "hasGeneralEvents": false,
+  "references": [
+    {
+      "type": "uni-app-x",
+      "name": "参见uni-app x相关文档",
+      "url": "https://doc.dcloud.net.cn/uni-app-x/component/nested-scroll.html#nested-scroll-body"
+    },
+    {
+      "name": "微信小程序文档",
+      "url": "https://developers.weixin.qq.com/miniprogram/dev/component/nested-scroll-body.html"
+    }
+  ]
+}

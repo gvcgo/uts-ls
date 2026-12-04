@@ -1,0 +1,31 @@
+import Context from '../../android/content/Context';
+import Uri from '../../android/net/Uri';
+import Intent from '../../android/content/Intent';
+import TypedArray from '../../android/content/res/TypedArray';
+import AttributeSet from '../../android/util/AttributeSet';
+import Preference from '../../android/preference/Preference';
+import Object from '../../java/lang/Object';
+import Class from '../../java/lang/Class';
+import PreferenceManager from '../../android/preference/PreferenceManager';
+import OnActivityResultListener from '../../android/preference/PreferenceManager/OnActivityResultListener';
+export default class RingtonePreference extends Preference implements OnActivityResultListener {
+    public static class: Class<RingtonePreference>;
+    public constructor(param0: Context, param1: AttributeSet);
+    public constructor(param0: Context);
+    public constructor(param0: Context, param1: AttributeSet, param2: number);
+    public constructor(param0: Context, param1: AttributeSet, param2: number, param3: number);
+    public getShowDefault(): boolean;
+    protected onSaveRingtone(param0: Uri): void;
+    protected onClick(): void;
+    protected onGetDefaultValue(param0: TypedArray, param1: number): Object;
+    protected onSetInitialValue(param0: boolean, param1: Object): void;
+    public getRingtoneType(): number;
+    public setRingtoneType(param0: number): void;
+    protected onPrepareRingtonePickerIntent(param0: Intent): void;
+    public setShowSilent(param0: boolean): void;
+    public getShowSilent(): boolean;
+    public setShowDefault(param0: boolean): void;
+    protected onAttachedToHierarchy(param0: PreferenceManager): void;
+    public onActivityResult(param0: number, param1: number, param2: Intent): boolean;
+    protected onRestoreRingtone(): Uri;
+}

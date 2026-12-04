@@ -1,0 +1,2 @@
+export interface INCarCommandsDomainHandling<INCarCommandsDomainHandling> extends INGetCarPowerLevelStatusIntentHandling, NSObjectProtocol, INGetCarLockStatusIntentHandling, INSetCarLockStatusIntentHandling, INActivateCarSignalIntentHandling{
+}

@@ -1,0 +1,31 @@
+import Spannable from '../../../android/text/Spannable';
+import Function from '../../../java/util/function/Function';
+import MatchFilter from '../../../android/text/util/Linkify/MatchFilter';
+import TextView from '../../../android/widget/TextView';
+import Class from '../../../java/lang/Class';
+import Pattern from '../../../java/util/regex/Pattern';
+import TransformFilter from '../../../android/text/util/Linkify/TransformFilter';
+export default class Linkify {
+    public static class: Class<Linkify>;
+    public static sPhoneNumberMatchFilter: MatchFilter;
+    public static PHONE_NUMBERS: number;
+    public static EMAIL_ADDRESSES: number;
+    public static ALL: number;
+    public static MAP_ADDRESSES: number;
+    public static sPhoneNumberTransformFilter: TransformFilter;
+    public static WEB_URLS: number;
+    public static sUrlMatchFilter: MatchFilter;
+    static TransformFilter: typeof TransformFilter;
+    static MatchFilter: typeof MatchFilter;
+    public constructor();
+    public static addLinks(param0: Spannable, param1: Pattern, param2: string, param3: string[], param4: MatchFilter, param5: TransformFilter): boolean;
+    public static addLinks(param0: TextView, param1: Pattern, param2: string): void;
+    public static addLinks(param0: TextView, param1: Pattern, param2: string, param3: MatchFilter, param4: TransformFilter): void;
+    public static addLinks(param0: Spannable, param1: number): boolean;
+    public static addLinks(param0: Spannable, param1: number, param2: Function<any, any>): boolean;
+    public static addLinks(param0: Spannable, param1: Pattern, param2: string): boolean;
+    public static addLinks(param0: Spannable, param1: Pattern, param2: string, param3: MatchFilter, param4: TransformFilter): boolean;
+    public static addLinks(param0: TextView, param1: Pattern, param2: string, param3: string[], param4: MatchFilter, param5: TransformFilter): void;
+    public static addLinks(param0: TextView, param1: number): boolean;
+    public static addLinks(param0: Spannable, param1: Pattern, param2: string, param3: string[], param4: MatchFilter, param5: TransformFilter, param6: Function<any, any>): boolean;
+}

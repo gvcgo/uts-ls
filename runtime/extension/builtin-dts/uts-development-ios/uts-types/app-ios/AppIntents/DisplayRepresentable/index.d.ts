@@ -1,0 +1,2 @@
+export interface DisplayRepresentable<DisplayRepresentable> extends TypeDisplayRepresentable, InstanceDisplayRepresentable, CustomLocalizedStringResourceConvertible{
+}

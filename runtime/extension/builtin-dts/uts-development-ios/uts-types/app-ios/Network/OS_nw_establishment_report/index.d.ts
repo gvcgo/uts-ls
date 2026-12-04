@@ -1,0 +1,2 @@
+export interface OS_nw_establishment_report<OS_nw_establishment_report> extends NSObjectProtocol{
+}

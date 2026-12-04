@@ -1,0 +1,2 @@
+export interface INWorkoutsDomainHandling<INWorkoutsDomainHandling> extends INResumeWorkoutIntentHandling, NSObjectProtocol, INCancelWorkoutIntentHandling, INEndWorkoutIntentHandling, INPauseWorkoutIntentHandling, INStartWorkoutIntentHandling{
+}

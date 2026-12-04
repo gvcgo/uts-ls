@@ -1,0 +1,12 @@
+export enum CryptoPrimitive {
+    STREAM_CIPHER,
+    KEY_WRAP,
+    PUBLIC_KEY_ENCRYPTION,
+    KEY_AGREEMENT,
+    BLOCK_CIPHER,
+    SECURE_RANDOM,
+    KEY_ENCAPSULATION,
+    MESSAGE_DIGEST,
+    SIGNATURE,
+    MAC,
+}

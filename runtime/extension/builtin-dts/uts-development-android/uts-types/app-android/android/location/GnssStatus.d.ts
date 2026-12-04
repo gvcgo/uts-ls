@@ -1,0 +1,38 @@
+import Builder from '../../android/location/GnssStatus/Builder';
+import Parcelable from '../../android/os/Parcelable';
+import Object from '../../java/lang/Object';
+import Creator from '../../android/os/Parcelable/Creator';
+import Class from '../../java/lang/Class';
+import Callback from '../../android/location/GnssStatus/Callback';
+import Parcel from '../../android/os/Parcel';
+export default class GnssStatus implements Parcelable {
+    public static class: Class<GnssStatus>;
+    public static CONSTELLATION_IRNSS: number;
+    public static CONSTELLATION_GLONASS: number;
+    public static CONSTELLATION_QZSS: number;
+    public static CONSTELLATION_UNKNOWN: number;
+    public static CONSTELLATION_SBAS: number;
+    public static CREATOR: Creator<any>;
+    public static CONSTELLATION_GALILEO: number;
+    public static CONSTELLATION_BEIDOU: number;
+    public static CONSTELLATION_GPS: number;
+    static Builder: typeof Builder;
+    static Callback: typeof Callback;
+    public getSatelliteCount(): number;
+    public getSvid(param0: number): number;
+    public hasEphemerisData(param0: number): boolean;
+    public hasCarrierFrequencyHz(param0: number): boolean;
+    public getConstellationType(param0: number): number;
+    public hasBasebandCn0DbHz(param0: number): boolean;
+    public usedInFix(param0: number): boolean;
+    public getElevationDegrees(param0: number): number;
+    public hashCode(): number;
+    public getCn0DbHz(param0: number): number;
+    public equals(param0: Object): boolean;
+    public getBasebandCn0DbHz(param0: number): number;
+    public getAzimuthDegrees(param0: number): number;
+    public describeContents(): number;
+    public getCarrierFrequencyHz(param0: number): number;
+    public writeToParcel(param0: Parcel, param1: number): void;
+    public hasAlmanacData(param0: number): boolean;
+}

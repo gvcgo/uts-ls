@@ -1,0 +1,30 @@
+import Socket from '../../java/net/Socket';
+import ResourceUnavailableException from '../../android/net/IpSecManager/ResourceUnavailableException';
+import InetAddress from '../../java/net/InetAddress';
+import DatagramSocket from '../../java/net/DatagramSocket';
+import SpiUnavailableException from '../../android/net/IpSecManager/SpiUnavailableException';
+import FileDescriptor from '../../java/io/FileDescriptor';
+import Class from '../../java/lang/Class';
+import IpSecTransform from '../../android/net/IpSecTransform';
+import SecurityParameterIndex from '../../android/net/IpSecManager/SecurityParameterIndex';
+import UdpEncapsulationSocket from '../../android/net/IpSecManager/UdpEncapsulationSocket';
+export default class IpSecManager {
+    public static class: Class<IpSecManager>;
+    public static DIRECTION_OUT: number;
+    public static DIRECTION_IN: number;
+    static SpiUnavailableException: typeof SpiUnavailableException;
+    static UdpEncapsulationSocket: typeof UdpEncapsulationSocket;
+    static ResourceUnavailableException: typeof ResourceUnavailableException;
+    static SecurityParameterIndex: typeof SecurityParameterIndex;
+    public constructor();
+    public allocateSecurityParameterIndex(param0: InetAddress): SecurityParameterIndex;
+    public removeTransportModeTransforms(param0: Socket): void;
+    public removeTransportModeTransforms(param0: DatagramSocket): void;
+    public openUdpEncapsulationSocket(): UdpEncapsulationSocket;
+    public applyTransportModeTransform(param0: Socket, param1: number, param2: IpSecTransform): void;
+    public applyTransportModeTransform(param0: DatagramSocket, param1: number, param2: IpSecTransform): void;
+    public allocateSecurityParameterIndex(param0: InetAddress, param1: number): SecurityParameterIndex;
+    public openUdpEncapsulationSocket(param0: number): UdpEncapsulationSocket;
+    public applyTransportModeTransform(param0: FileDescriptor, param1: number, param2: IpSecTransform): void;
+    public removeTransportModeTransforms(param0: FileDescriptor): void;
+}

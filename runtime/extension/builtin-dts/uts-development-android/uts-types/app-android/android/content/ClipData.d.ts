@@ -1,0 +1,31 @@
+import Parcelable from '../../android/os/Parcelable';
+import CharSequence from '../../java/lang/CharSequence';
+import Uri from '../../android/net/Uri';
+import Creator from '../../android/os/Parcelable/Creator';
+import Intent from '../../android/content/Intent';
+import Parcel from '../../android/os/Parcel';
+import ContentResolver from '../../android/content/ContentResolver';
+import ClipDescription from '../../android/content/ClipDescription';
+import Class from '../../java/lang/Class';
+import Item from '../../android/content/ClipData/Item';
+export default class ClipData implements Parcelable {
+    public static class: Class<ClipData>;
+    public static CREATOR: Creator<any>;
+    static Item: typeof Item;
+    public constructor(param0: ClipData);
+    public constructor(param0: ClipDescription, param1: Item);
+    public constructor(param0: CharSequence, param1: string[], param2: Item);
+    public addItem(param0: Item): void;
+    public toString(): string;
+    public getItemCount(): number;
+    public describeContents(): number;
+    public addItem(param0: ContentResolver, param1: Item): void;
+    public getDescription(): ClipDescription;
+    public writeToParcel(param0: Parcel, param1: number): void;
+    public getItemAt(param0: number): Item;
+    public static newRawUri(param0: CharSequence, param1: Uri): ClipData;
+    public static newHtmlText(param0: CharSequence, param1: CharSequence, param2: string): ClipData;
+    public static newIntent(param0: CharSequence, param1: Intent): ClipData;
+    public static newPlainText(param0: CharSequence, param1: CharSequence): ClipData;
+    public static newUri(param0: ContentResolver, param1: CharSequence, param2: Uri): ClipData;
+}

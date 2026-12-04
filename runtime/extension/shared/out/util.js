@@ -1,0 +1,1 @@
+"use strict";function matchAll(e,t){const r=[];if(-1==t.flags.indexOf("g"))return r;let s;for(;s=t.exec(e);)r.push(s);return r}function isWin(){return"win32"===process.platform}Object.defineProperty(exports,"__esModule",{value:!0}),exports.matchAll=exports.isWin=void 0,exports.matchAll=matchAll,exports.isWin=isWin;

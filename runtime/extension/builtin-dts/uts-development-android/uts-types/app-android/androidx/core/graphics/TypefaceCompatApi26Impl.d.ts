@@ -1,0 +1,35 @@
+import Typeface from '../../../android/graphics/Typeface';
+import Context from '../../../android/content/Context';
+import FontVariationAxis from '../../../android/graphics/fonts/FontVariationAxis';
+import CancellationSignal from '../../../android/os/CancellationSignal';
+import FontInfo from '../../../androidx/core/provider/FontsContractCompat/FontInfo';
+import Constructor from '../../../java/lang/reflect/Constructor';
+import ByteBuffer from '../../../java/nio/ByteBuffer';
+import TypefaceCompatApi21Impl from '../../../androidx/core/graphics/TypefaceCompatApi21Impl';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+import Method from '../../../java/lang/reflect/Method';
+import FontFamilyFilesResourceEntry from '../../../androidx/core/content/res/FontResourcesParserCompat/FontFamilyFilesResourceEntry';
+import Resources from '../../../android/content/res/Resources';
+export default class TypefaceCompatApi26Impl extends TypefaceCompatApi21Impl {
+    public static class: Class<TypefaceCompatApi26Impl>;
+    protected mAddFontFromAssetManager: Method;
+    protected mFreeze: Method;
+    protected mAbortCreation: Method;
+    protected mAddFontFromBuffer: Method;
+    protected mFontFamilyCtor: Constructor<any>;
+    protected mCreateFromFamiliesWithDefault: Method;
+    protected mFontFamily: Class<any>;
+    public constructor();
+    protected obtainFreezeMethod(param0: Class<any>): Method;
+    public createFromFontFamilyFilesResourceEntry(param0: Context, param1: FontFamilyFilesResourceEntry, param2: Resources, param3: number): Typeface;
+    public createFromResourcesFontFile(param0: Context, param1: Resources, param2: number, param3: string, param4: number): Typeface;
+    protected obtainCreateFromFamiliesWithDefaultMethod(param0: Class<any>): Method;
+    protected obtainAddFontFromAssetManagerMethod(param0: Class<any>): Method;
+    protected createFromFamiliesWithDefault(param0: Object): Typeface;
+    protected obtainAddFontFromBufferMethod(param0: Class<any>): Method;
+    protected obtainFontFamily(): Class<any>;
+    public createFromFontInfo(param0: Context, param1: CancellationSignal, param2: FontInfo[], param3: number): Typeface;
+    protected obtainFontFamilyCtor(param0: Class<any>): Constructor<any>;
+    protected obtainAbortCreationMethod(param0: Class<any>): Method;
+}

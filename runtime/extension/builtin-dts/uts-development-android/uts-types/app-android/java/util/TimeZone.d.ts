@@ -1,0 +1,36 @@
+import Cloneable from '../../java/lang/Cloneable';
+import Date from '../../java/util/Date';
+import ZoneId from '../../java/time/ZoneId';
+import Serializable from '../../java/io/Serializable';
+import Locale from '../../java/util/Locale';
+import Object from '../../java/lang/Object';
+import Class from '../../java/lang/Class';
+export default class TimeZone implements Serializable, Cloneable {
+    public static class: Class<TimeZone>;
+    public static LONG: number;
+    public static SHORT: number;
+    public constructor();
+    public getDisplayName(param0: boolean, param1: number): string;
+    public setRawOffset(param0: number): void;
+    public setID(param0: string): void;
+    public toZoneId(): ZoneId;
+    public clone(): Object;
+    public getDisplayName(param0: Locale): string;
+    public getOffset(param0: number, param1: number, param2: number, param3: number, param4: number, param5: number): number;
+    public inDaylightTime(param0: Date): boolean;
+    public hasSameRules(param0: TimeZone): boolean;
+    public getOffset(param0: number): number;
+    public useDaylightTime(): boolean;
+    public getDisplayName(): string;
+    public observesDaylightTime(): boolean;
+    public getID(): string;
+    public getRawOffset(): number;
+    public getDisplayName(param0: boolean, param1: number, param2: Locale): string;
+    public getDSTSavings(): number;
+    public static getDefault(): TimeZone;
+    public static getTimeZone(param0: string): TimeZone;
+    public static setDefault(param0: TimeZone): void;
+    public static getTimeZone(param0: ZoneId): TimeZone;
+    public static getAvailableIDs(): string[];
+    public static getAvailableIDs(param0: number): string[];
+}

@@ -1,0 +1,30 @@
+import CharSequence from '../../../java/lang/CharSequence';
+import Collection from '../../../java/util/Collection';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+export default class Preconditions {
+    public static class: Class<Preconditions>;
+    public static checkStringNotEmpty<T>(param0: CharSequence, param1: Object): CharSequence;
+    public static checkArgumentFinite(param0: number, param1: string): number;
+    public static checkCollectionNotEmpty<T>(param0: Collection<any>, param1: string): Collection<any>;
+    public static checkArgument(param0: boolean): void;
+    public static checkArgumentNonnegative(param0: number, param1: string): number;
+    public static checkFlagsArgument(param0: number, param1: number): number;
+    public static checkArgumentPositive(param0: number, param1: string): number;
+    public static checkArgumentInRange(param0: number, param1: number, param2: number, param3: string): number;
+    public static checkStringNotEmpty<T>(param0: CharSequence): CharSequence;
+    public static checkNotNull<T>(param0: Object): Object;
+    public static checkArgumentInRange(param0: number, param1: number, param2: number, param3: string): number;
+    public static checkState(param0: boolean): void;
+    public static checkArgumentNonnegative(param0: number): number;
+    public static checkArgumentNonnegative(param0: number): number;
+    public static checkArrayElementsInRange(param0: number[], param1: number, param2: number, param3: string): number[];
+    public static checkArgumentInRange(param0: number, param1: number, param2: number, param3: string): number;
+    public static checkStringNotEmpty<T>(param0: CharSequence, param1: string, param2: Object[]): CharSequence;
+    public static checkArrayElementsNotNull<T>(param0: Object[], param1: string): Object[];
+    public static checkArgument(param0: boolean, param1: Object): void;
+    public static checkNotNull<T>(param0: Object, param1: Object): Object;
+    public static checkState(param0: boolean, param1: string): void;
+    public static checkArgumentNonnegative(param0: number, param1: string): number;
+    public static checkCollectionElementsNotNull<C, T>(param0: Collection<any>, param1: string): Collection<any>;
+}

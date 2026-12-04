@@ -1,0 +1,33 @@
+import QuickCheckResult from '../../../android/icu/text/Normalizer/QuickCheckResult';
+import CharSequence from '../../../java/lang/CharSequence';
+import Appendable from '../../../java/lang/Appendable';
+import StringBuilder from '../../../java/lang/StringBuilder';
+import Class from '../../../java/lang/Class';
+import { Mode } from '../../../android/icu/text/Normalizer2/Mode';
+import InputStream from '../../../java/io/InputStream';
+export default class Normalizer2 {
+    public static class: Class<Normalizer2>;
+    static Mode: typeof Mode;
+    public constructor();
+    public quickCheck(param0: CharSequence): QuickCheckResult;
+    public getDecomposition(param0: number): string;
+    public hasBoundaryAfter(param0: number): boolean;
+    public isInert(param0: number): boolean;
+    public spanQuickCheckYes(param0: CharSequence): number;
+    public normalizeSecondAndAppend(param0: StringBuilder, param1: CharSequence): StringBuilder;
+    public hasBoundaryBefore(param0: number): boolean;
+    public append(param0: StringBuilder, param1: CharSequence): StringBuilder;
+    public normalize(param0: CharSequence, param1: Appendable): Appendable;
+    public composePair(param0: number, param1: number): number;
+    public normalize(param0: CharSequence): string;
+    public normalize(param0: CharSequence, param1: StringBuilder): StringBuilder;
+    public getCombiningClass(param0: number): number;
+    public isNormalized(param0: CharSequence): boolean;
+    public getRawDecomposition(param0: number): string;
+    public static getNFDInstance(): Normalizer2;
+    public static getNFKCInstance(): Normalizer2;
+    public static getNFKDInstance(): Normalizer2;
+    public static getNFKCCasefoldInstance(): Normalizer2;
+    public static getInstance(param0: InputStream, param1: string, param2: Mode): Normalizer2;
+    public static getNFCInstance(): Normalizer2;
+}

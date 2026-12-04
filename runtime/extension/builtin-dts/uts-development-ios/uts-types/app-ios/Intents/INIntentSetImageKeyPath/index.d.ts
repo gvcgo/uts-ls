@@ -1,0 +1,2 @@
+export interface INIntentSetImageKeyPath<INIntentSetImageKeyPath>{
+}

@@ -1,0 +1,31 @@
+import Context from '../../../android/content/Context';
+import Bundle from '../../../android/os/Bundle';
+import Iterator from '../../../java/util/Iterator';
+import ComponentName from '../../../android/content/ComponentName';
+import SupportParentable from '../../../androidx/core/app/TaskStackBuilder/SupportParentable';
+import Intent from '../../../android/content/Intent';
+import PendingIntent from '../../../android/app/PendingIntent';
+import Iterable from '../../../java/lang/Iterable';
+import ArrayList from '../../../java/util/ArrayList';
+import Class from '../../../java/lang/Class';
+import Activity from '../../../android/app/Activity';
+export default class TaskStackBuilder implements Iterable {
+    public static class: Class<TaskStackBuilder>;
+    static SupportParentable: typeof SupportParentable;
+    public getIntent(param0: number): Intent;
+    public iterator(): Iterator<any>;
+    public getPendingIntent(param0: number, param1: number): PendingIntent;
+    public getIntentCount(): number;
+    public addNextIntent(param0: Intent): TaskStackBuilder;
+    public addParentStack(param0: Class<any>): TaskStackBuilder;
+    public startActivities(param0: Bundle): void;
+    public getIntents(): Intent[];
+    public addNextIntentWithParentStack(param0: Intent): TaskStackBuilder;
+    public addParentStack(param0: Activity): TaskStackBuilder;
+    public getPendingIntent(param0: number, param1: number, param2: Bundle): PendingIntent;
+    public addParentStack(param0: ComponentName): TaskStackBuilder;
+    public startActivities(): void;
+    public editIntentAt(param0: number): Intent;
+    public static create(param0: Context): TaskStackBuilder;
+    public static from(param0: Context): TaskStackBuilder;
+}

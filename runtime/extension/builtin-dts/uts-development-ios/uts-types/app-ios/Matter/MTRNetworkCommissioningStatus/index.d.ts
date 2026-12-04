@@ -1,0 +1,15 @@
+export enum MTRNetworkCommissioningStatus{
+    success,
+    outOfRange,
+    boundsExceeded,
+    networkIDNotFound,
+    duplicateNetworkID,
+    networkNotFound,
+    regulatoryError,
+    authFailure,
+    unsupportedSecurity,
+    otherConnectionFailure,
+    ipv6Failed,
+    ipBindFailed,
+    unknownError,
+}

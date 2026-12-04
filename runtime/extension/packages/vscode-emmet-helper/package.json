@@ -1,0 +1,16 @@
+{
+    "name": "@vscode/emmet-helper",
+    "version": "2.8.4",
+    "description": "Helper to use emmet modules in Visual Studio Code",
+    "main": "./out/emmetHelper.js",
+    "types": "./out/emmetHelper.d.ts",
+    "author": "Microsoft Corporation",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/Microsoft/vscode-emmet-helper"
+    },
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/Microsoft/vscode-emmet-helper"
+    }
+}

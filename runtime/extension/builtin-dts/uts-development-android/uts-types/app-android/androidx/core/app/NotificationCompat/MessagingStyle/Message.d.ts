@@ -1,0 +1,33 @@
+import Bundle from '../../../../../android/os/Bundle';
+import Parcelable from '../../../../../android/os/Parcelable';
+import CharSequence from '../../../../../java/lang/CharSequence';
+import Uri from '../../../../../android/net/Uri';
+import Message from '../../../../../android/app/Notification/MessagingStyle/Message';
+import Person from '../../../../../androidx/core/app/Person';
+import List from '../../../../../java/util/List';
+import Class from '../../../../../java/lang/Class';
+export default class Message {
+    public static class: Class<Message>;
+    public static KEY_PERSON: string;
+    public static KEY_TEXT: string;
+    public static KEY_DATA_URI: string;
+    public static KEY_TIMESTAMP: string;
+    public static KEY_NOTIFICATION_PERSON: string;
+    public static KEY_SENDER: string;
+    public static KEY_EXTRAS_BUNDLE: string;
+    public static KEY_DATA_MIME_TYPE: string;
+    public constructor(param0: CharSequence, param1: number, param2: Person);
+    public constructor(param0: CharSequence, param1: number, param2: CharSequence);
+    public getPerson(): Person;
+    public getExtras(): Bundle;
+    public getTimestamp(): number;
+    public getSender(): CharSequence;
+    public getText(): CharSequence;
+    public toAndroidMessage(): Message;
+    public getDataUri(): Uri;
+    public setData(param0: string, param1: Uri): Message;
+    public getDataMimeType(): string;
+    public static getBundleArrayForMessages(param0: List<any>): Bundle[];
+    public static getMessageFromBundle(param0: Bundle): Message;
+    public static getMessagesFromBundleArray(param0: Parcelable[]): List<any>;
+}

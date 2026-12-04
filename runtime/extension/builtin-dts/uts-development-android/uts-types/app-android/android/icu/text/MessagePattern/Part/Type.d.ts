@@ -1,0 +1,16 @@
+export enum Type {
+    MSG_START,
+    MSG_LIMIT,
+    ARG_SELECTOR,
+    ARG_DOUBLE,
+    ARG_NAME,
+    ARG_START,
+    SKIP_SYNTAX,
+    REPLACE_NUMBER,
+    ARG_INT,
+    ARG_NUMBER,
+    INSERT_CHAR,
+    ARG_TYPE,
+    ARG_STYLE,
+    ARG_LIMIT,
+}

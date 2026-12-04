@@ -1,0 +1,31 @@
+import Collection from '../../../java/util/Collection';
+import BatchedCallback from '../../../androidx/recyclerview/widget/SortedList/BatchedCallback';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+import Callback from '../../../androidx/recyclerview/widget/SortedList/Callback';
+export default class SortedList<T> {
+    public static class: Class<SortedList<any>>;
+    public mData: Object[];
+    public static INVALID_POSITION: number;
+    static Callback: typeof Callback;
+    static BatchedCallback: typeof BatchedCallback;
+    public constructor(param0: Class<any>, param1: Callback, param2: number);
+    public constructor(param0: Class<any>, param1: Callback);
+    public updateItemAt(param0: number, param1: Object): void;
+    public replaceAll(param0: Object[], param1: boolean): void;
+    public replaceAll(param0: Object[]): void;
+    public remove(param0: Object): boolean;
+    public removeItemAt(param0: number): Object;
+    public recalculatePositionOfItemAt(param0: number): void;
+    public indexOf(param0: Object): number;
+    public addAll(param0: Object[], param1: boolean): void;
+    public add(param0: Object): number;
+    public replaceAll(param0: Collection<any>): void;
+    public addAll(param0: Collection<any>): void;
+    public beginBatchedUpdates(): void;
+    public endBatchedUpdates(): void;
+    public clear(): void;
+    public get(param0: number): Object;
+    public size(): number;
+    public addAll(param0: Object[]): void;
+}

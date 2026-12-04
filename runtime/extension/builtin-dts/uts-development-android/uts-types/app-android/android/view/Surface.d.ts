@@ -1,0 +1,37 @@
+import SurfaceTexture from '../../android/graphics/SurfaceTexture';
+import Rect from '../../android/graphics/Rect';
+import Parcelable from '../../android/os/Parcelable';
+import Creator from '../../android/os/Parcelable/Creator';
+import Parcel from '../../android/os/Parcel';
+import OutOfResourcesException from '../../android/view/Surface/OutOfResourcesException';
+import SurfaceControl from '../../android/view/SurfaceControl';
+import Canvas from '../../android/graphics/Canvas';
+import Class from '../../java/lang/Class';
+export default class Surface implements Parcelable {
+    public static class: Class<Surface>;
+    public static FRAME_RATE_COMPATIBILITY_FIXED_SOURCE: number;
+    public static ROTATION_270: number;
+    public static FRAME_RATE_COMPATIBILITY_DEFAULT: number;
+    public static ROTATION_90: number;
+    public static ROTATION_180: number;
+    public static CHANGE_FRAME_RATE_ONLY_IF_SEAMLESS: number;
+    public static CREATOR: Creator<any>;
+    public static ROTATION_0: number;
+    public static CHANGE_FRAME_RATE_ALWAYS: number;
+    static OutOfResourcesException: typeof OutOfResourcesException;
+    public constructor(param0: SurfaceControl);
+    public constructor(param0: SurfaceTexture);
+    public toString(): string;
+    public unlockCanvasAndPost(param0: Canvas): void;
+    public setFrameRate(param0: number, param1: number): void;
+    public release(): void;
+    public lockHardwareCanvas(): Canvas;
+    public lockCanvas(param0: Rect): Canvas;
+    public unlockCanvas(param0: Canvas): void;
+    protected finalize(): void;
+    public setFrameRate(param0: number, param1: number, param2: number): void;
+    public isValid(): boolean;
+    public describeContents(): number;
+    public readFromParcel(param0: Parcel): void;
+    public writeToParcel(param0: Parcel, param1: number): void;
+}

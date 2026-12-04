@@ -1,0 +1,30 @@
+import CharSequence from '../../../java/lang/CharSequence';
+import Executor from '../../../java/util/concurrent/Executor';
+import Params from '../../../androidx/core/text/PrecomputedTextCompat/Params';
+import Spannable from '../../../android/text/Spannable';
+import Future from '../../../java/util/concurrent/Future';
+import PrecomputedText from '../../../android/text/PrecomputedText';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+export default class PrecomputedTextCompat implements Spannable {
+    public static class: Class<PrecomputedTextCompat>;
+    static Params: typeof Params;
+    public toString(): string;
+    public getParagraphCount(): number;
+    public getSpans<T>(param0: number, param1: number, param2: Class<any>): Object[];
+    public charAt(param0: number): string;
+    public getSpanStart(param0: Object): number;
+    public removeSpan(param0: Object): void;
+    public nextSpanTransition(param0: number, param1: number, param2: Class<any>): number;
+    public getSpanFlags(param0: Object): number;
+    public length(): number;
+    public setSpan(param0: Object, param1: number, param2: number, param3: number): void;
+    public getParagraphStart(param0: number): number;
+    public getSpanEnd(param0: Object): number;
+    public subSequence(param0: number, param1: number): CharSequence;
+    public getParagraphEnd(param0: number): number;
+    public getPrecomputedText(): PrecomputedText;
+    public getParams(): Params;
+    public static create(param0: CharSequence, param1: Params): PrecomputedTextCompat;
+    public static getTextFuture(param0: CharSequence, param1: Params, param2: Executor): Future<any>;
+}

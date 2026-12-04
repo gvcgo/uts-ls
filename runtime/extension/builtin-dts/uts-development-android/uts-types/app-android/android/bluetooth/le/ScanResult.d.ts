@@ -1,0 +1,36 @@
+import BluetoothDevice from '../../../android/bluetooth/BluetoothDevice';
+import Parcelable from '../../../android/os/Parcelable';
+import ScanRecord from '../../../android/bluetooth/le/ScanRecord';
+import Creator from '../../../android/os/Parcelable/Creator';
+import Parcel from '../../../android/os/Parcel';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+export default class ScanResult implements Parcelable {
+    public static class: Class<ScanResult>;
+    public static SID_NOT_PRESENT: number;
+    public static PHY_UNUSED: number;
+    public static DATA_COMPLETE: number;
+    public static TX_POWER_NOT_PRESENT: number;
+    public static CREATOR: Creator<any>;
+    public static PERIODIC_INTERVAL_NOT_PRESENT: number;
+    public static DATA_TRUNCATED: number;
+    public constructor(param0: BluetoothDevice, param1: number, param2: number, param3: number, param4: number, param5: number, param6: number, param7: number, param8: ScanRecord, param9: number);
+    public constructor(param0: BluetoothDevice, param1: ScanRecord, param2: number, param3: number);
+    public toString(): string;
+    public getDataStatus(): number;
+    public getRssi(): number;
+    public getAdvertisingSid(): number;
+    public isConnectable(): boolean;
+    public getTimestampNanos(): number;
+    public isLegacy(): boolean;
+    public getScanRecord(): ScanRecord;
+    public hashCode(): number;
+    public equals(param0: Object): boolean;
+    public getTxPower(): number;
+    public getPrimaryPhy(): number;
+    public getSecondaryPhy(): number;
+    public describeContents(): number;
+    public getDevice(): BluetoothDevice;
+    public writeToParcel(param0: Parcel, param1: number): void;
+    public getPeriodicAdvertisingInterval(): number;
+}

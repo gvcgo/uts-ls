@@ -1,0 +1,35 @@
+import Parcelable from '../../android/os/Parcelable';
+import CharSequence from '../../java/lang/CharSequence';
+import Creator from '../../android/os/Parcelable/Creator';
+import Parcel from '../../android/os/Parcel';
+import PersistableBundle from '../../android/os/PersistableBundle';
+import Class from '../../java/lang/Class';
+export default class ClipDescription implements Parcelable {
+    public static class: Class<ClipDescription>;
+    public static MIMETYPE_TEXT_URILIST: string;
+    public static MIMETYPE_UNKNOWN: string;
+    public static CLASSIFICATION_COMPLETE: number;
+    public static CREATOR: Creator<any>;
+    public static MIMETYPE_TEXT_PLAIN: string;
+    public static MIMETYPE_TEXT_INTENT: string;
+    public static MIMETYPE_TEXT_HTML: string;
+    public static CLASSIFICATION_NOT_COMPLETE: number;
+    public static CLASSIFICATION_NOT_PERFORMED: number;
+    public constructor(param0: ClipDescription);
+    public constructor(param0: CharSequence, param1: string[]);
+    public getConfidenceScore(param0: string): number;
+    public toString(): string;
+    public getExtras(): PersistableBundle;
+    public getTimestamp(): number;
+    public getMimeType(param0: number): string;
+    public setExtras(param0: PersistableBundle): void;
+    public filterMimeTypes(param0: string): string[];
+    public getLabel(): CharSequence;
+    public hasMimeType(param0: string): boolean;
+    public isStyledText(): boolean;
+    public describeContents(): number;
+    public getMimeTypeCount(): number;
+    public writeToParcel(param0: Parcel, param1: number): void;
+    public getClassificationStatus(): number;
+    public static compareMimeTypes(param0: string, param1: string): boolean;
+}

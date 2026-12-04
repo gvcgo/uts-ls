@@ -1,0 +1,34 @@
+import { TimeUnit } from '../../../../java/util/concurrent/TimeUnit';
+import Lock from '../../../../java/util/concurrent/locks/Lock';
+import Class from '../../../../java/lang/Class';
+import ReadWriteLock from '../../../../java/util/concurrent/locks/ReadWriteLock';
+import Serializable from '../../../../java/io/Serializable';
+export default class StampedLock implements Serializable {
+    public static class: Class<StampedLock>;
+    public constructor();
+    public tryUnlockRead(): boolean;
+    public toString(): string;
+    public tryOptimisticRead(): number;
+    public readLock(): number;
+    public isReadLocked(): boolean;
+    public tryReadLock(param0: number, param1: TimeUnit): number;
+    public readLockInterruptibly(): number;
+    public writeLockInterruptibly(): number;
+    public asWriteLock(): Lock;
+    public unlockRead(param0: number): void;
+    public tryConvertToOptimisticRead(param0: number): number;
+    public unlock(param0: number): void;
+    public tryConvertToReadLock(param0: number): number;
+    public validate(param0: number): boolean;
+    public isWriteLocked(): boolean;
+    public tryConvertToWriteLock(param0: number): number;
+    public unlockWrite(param0: number): void;
+    public asReadLock(): Lock;
+    public tryWriteLock(): number;
+    public writeLock(): number;
+    public asReadWriteLock(): ReadWriteLock;
+    public tryUnlockWrite(): boolean;
+    public tryWriteLock(param0: number, param1: TimeUnit): number;
+    public tryReadLock(): number;
+    public getReadLockCount(): number;
+}

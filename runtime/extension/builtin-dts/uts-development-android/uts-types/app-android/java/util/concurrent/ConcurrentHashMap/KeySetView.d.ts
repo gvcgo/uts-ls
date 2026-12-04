@@ -1,0 +1,33 @@
+import Iterator from '../../../../java/util/Iterator';
+import Collection from '../../../../java/util/Collection';
+import ConcurrentHashMap from '../../../../java/util/concurrent/ConcurrentHashMap';
+import Set from '../../../../java/util/Set';
+import Serializable from '../../../../java/io/Serializable';
+import Consumer from '../../../../java/util/function/Consumer';
+import Object from '../../../../java/lang/Object';
+import Class from '../../../../java/lang/Class';
+import Spliterator from '../../../../java/util/Spliterator';
+export default class KeySetView<K, V> implements Collection, Serializable, Set {
+    public static class: Class<KeySetView<any, any>>;
+    public constructor();
+    public contains(param0: Object): boolean;
+    public toString(): string;
+    public getMap(): ConcurrentHashMap<any, any>;
+    public iterator(): Iterator<any>;
+    public equals(param0: Object): boolean;
+    public remove(param0: Object): boolean;
+    public removeAll(param0: Collection<any>): boolean;
+    public toArray<T>(param0: Object[]): Object[];
+    public isEmpty(): boolean;
+    public getMappedValue(): Object;
+    public containsAll(param0: Collection<any>): boolean;
+    public spliterator(): Spliterator<any>;
+    public add(param0: Object): boolean;
+    public addAll(param0: Collection<any>): boolean;
+    public size(): number;
+    public clear(): void;
+    public retainAll(param0: Collection<any>): boolean;
+    public forEach(param0: Consumer<any>): void;
+    public toArray(): Object[];
+    public hashCode(): number;
+}

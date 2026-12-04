@@ -1,0 +1,31 @@
+import Cloneable from '../../java/lang/Cloneable';
+import CollationKey from '../../java/text/CollationKey';
+import Locale from '../../java/util/Locale';
+import Object from '../../java/lang/Object';
+import Class from '../../java/lang/Class';
+import Comparator from '../../java/util/Comparator';
+export default class Collator implements Comparator, Cloneable {
+    public static class: Class<Collator>;
+    public static IDENTICAL: number;
+    public static TERTIARY: number;
+    public static SECONDARY: number;
+    public static CANONICAL_DECOMPOSITION: number;
+    public static FULL_DECOMPOSITION: number;
+    public static NO_DECOMPOSITION: number;
+    public static PRIMARY: number;
+    protected constructor();
+    public setStrength(param0: number): void;
+    public equals(param0: Object): boolean;
+    public compare(param0: Object, param1: Object): number;
+    public getStrength(): number;
+    public getCollationKey(param0: string): CollationKey;
+    public getDecomposition(): number;
+    public clone(): Object;
+    public setDecomposition(param0: number): void;
+    public equals(param0: string, param1: string): boolean;
+    public compare(param0: string, param1: string): number;
+    public hashCode(): number;
+    public static getAvailableLocales(): Locale[];
+    public static getInstance(): Collator;
+    public static getInstance(param0: Locale): Collator;
+}

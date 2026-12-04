@@ -1,0 +1,30 @@
+import Bundle from '../../../android/os/Bundle';
+import Parcelable from '../../../android/os/Parcelable';
+import CharSequence from '../../../java/lang/CharSequence';
+import RemoteAction from '../../../android/app/RemoteAction';
+import Creator from '../../../android/os/Parcelable/Creator';
+import Parcel from '../../../android/os/Parcel';
+import Builder from '../../../android/view/textclassifier/ConversationAction/Builder';
+import Class from '../../../java/lang/Class';
+export default class ConversationAction implements Parcelable {
+    public static class: Class<ConversationAction>;
+    public static TYPE_SEND_EMAIL: string;
+    public static TYPE_VIEW_CALENDAR: string;
+    public static TYPE_CREATE_REMINDER: string;
+    public static CREATOR: Creator<any>;
+    public static TYPE_SHARE_LOCATION: string;
+    public static TYPE_TEXT_REPLY: string;
+    public static TYPE_CALL_PHONE: string;
+    public static TYPE_SEND_SMS: string;
+    public static TYPE_TRACK_FLIGHT: string;
+    public static TYPE_VIEW_MAP: string;
+    public static TYPE_OPEN_URL: string;
+    static Builder: typeof Builder;
+    public getConfidenceScore(): number;
+    public getType(): string;
+    public getExtras(): Bundle;
+    public describeContents(): number;
+    public getAction(): RemoteAction;
+    public writeToParcel(param0: Parcel, param1: number): void;
+    public getTextReply(): CharSequence;
+}

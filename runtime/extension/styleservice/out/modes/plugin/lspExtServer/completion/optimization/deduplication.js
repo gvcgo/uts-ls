@@ -1,0 +1,1 @@
+"use strict";function getDeduplicationData(e){const t=[];for(var i=e.items.length-1;i>=0;--i)t.includes(e.items[i].label)?e.items.splice(i,1):t.push(e.items[i].label);return e}Object.defineProperty(exports,"__esModule",{value:!0}),exports.getDeduplicationData=void 0,exports.getDeduplicationData=getDeduplicationData;

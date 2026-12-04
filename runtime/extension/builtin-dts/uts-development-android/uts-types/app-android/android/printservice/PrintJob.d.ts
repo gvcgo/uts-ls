@@ -1,0 +1,34 @@
+import CharSequence from '../../java/lang/CharSequence';
+import Object from '../../java/lang/Object';
+import PrintJobId from '../../android/print/PrintJobId';
+import Class from '../../java/lang/Class';
+import PrintDocument from '../../android/printservice/PrintDocument';
+import PrintJobInfo from '../../android/print/PrintJobInfo';
+export default class PrintJob {
+    public static class: Class<PrintJob>;
+    public constructor();
+    public isCompleted(): boolean;
+    public isCancelled(): boolean;
+    public getInfo(): PrintJobInfo;
+    public start(): boolean;
+    public isStarted(): boolean;
+    public block(param0: string): boolean;
+    public setTag(param0: string): boolean;
+    public getTag(): string;
+    public complete(): boolean;
+    public cancel(): boolean;
+    public getAdvancedStringOption(param0: string): string;
+    public fail(param0: string): boolean;
+    public setStatus(param0: number): void;
+    public hashCode(): number;
+    public setStatus(param0: CharSequence): void;
+    public equals(param0: Object): boolean;
+    public isBlocked(): boolean;
+    public setProgress(param0: number): void;
+    public getDocument(): PrintDocument;
+    public getId(): PrintJobId;
+    public isQueued(): boolean;
+    public isFailed(): boolean;
+    public getAdvancedIntOption(param0: string): number;
+    public hasAdvancedOption(param0: string): boolean;
+}

@@ -1,0 +1,36 @@
+import Context from '../../../android/content/Context';
+import Listener from '../../../android/net/sip/SipSession/Listener';
+import SipRegistrationListener from '../../../android/net/sip/SipRegistrationListener';
+import Intent from '../../../android/content/Intent';
+import PendingIntent from '../../../android/app/PendingIntent';
+import SipAudioCall from '../../../android/net/sip/SipAudioCall';
+import Listener from '../../../android/net/sip/SipAudioCall/Listener';
+import SipSession from '../../../android/net/sip/SipSession';
+import Class from '../../../java/lang/Class';
+import SipProfile from '../../../android/net/sip/SipProfile';
+export default class SipManager {
+    public static class: Class<SipManager>;
+    public static EXTRA_CALL_ID: string;
+    public static EXTRA_OFFER_SD: string;
+    public static INCOMING_CALL_RESULT_CODE: number;
+    public unregister(param0: SipProfile, param1: SipRegistrationListener): void;
+    public getSessionFor(param0: Intent): SipSession;
+    public open(param0: SipProfile): void;
+    public setRegistrationListener(param0: string, param1: SipRegistrationListener): void;
+    public makeAudioCall(param0: SipProfile, param1: SipProfile, param2: Listener, param3: number): SipAudioCall;
+    public isOpened(param0: string): boolean;
+    public register(param0: SipProfile, param1: number, param2: SipRegistrationListener): void;
+    public isRegistered(param0: string): boolean;
+    public takeAudioCall(param0: Intent, param1: Listener): SipAudioCall;
+    public createSipSession(param0: SipProfile, param1: Listener): SipSession;
+    public makeAudioCall(param0: string, param1: string, param2: Listener, param3: number): SipAudioCall;
+    public open(param0: SipProfile, param1: PendingIntent, param2: SipRegistrationListener): void;
+    public close(param0: string): void;
+    public static isSipWifiOnly(param0: Context): boolean;
+    public static isIncomingCallIntent(param0: Intent): boolean;
+    public static newInstance(param0: Context): SipManager;
+    public static isApiSupported(param0: Context): boolean;
+    public static getCallId(param0: Intent): string;
+    public static getOfferSessionDescription(param0: Intent): string;
+    public static isVoipSupported(param0: Context): boolean;
+}

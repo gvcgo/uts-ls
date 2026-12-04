@@ -1,0 +1,34 @@
+import DefaultConstructorMarker from '../../../../kotlin/jvm/internal/DefaultConstructorMarker';
+import Boolean from '../../../../java/lang/Boolean';
+import Function1 from '../../../../kotlin/jvm/functions/Function1';
+import Class from '../../../../java/lang/Class';
+export default class ShowModalOptions extends io.dcloud.uts.UTSObject {
+    public static class: Class<ShowModalOptions>;
+    public constructor(param0: string, param1: string, param2: Boolean | undefined, param3: string, param4: string, param5: string, param6: string, param7: Boolean | undefined, param8: string, param9: Function1<any> | undefined, param10: Function1<any> | undefined, param11: Function1<any> | undefined);
+    public constructor(param0: string, param1: string, param2: Boolean, param3: string, param4: string, param5: string, param6: string, param7: Boolean, param8: string, param9: Function1<any>, param10: Function1<any>, param11: Function1<any>, param12: number, param13: DefaultConstructorMarker);
+    public constructor();
+    public setCancelColor(param0: string): void;
+    public setConfirmColor(param0: string): void;
+    public getContent(): string;
+    public setPlaceholderText(param0: string): void;
+    public setContent(param0: string): void;
+    public setEditable(param0: Boolean | undefined): void;
+    public getCancelColor(): string;
+    public getShowCancel(): Boolean | undefined;
+    public getFail(): Function1<any> | undefined;
+    public getSuccess(): Function1<any> | undefined;
+    public getTitle(): string;
+    public setCancelText(param0: string): void;
+    public setSuccess(param0: Function1<any> | undefined): void;
+    public getPlaceholderText(): string;
+    public getCancelText(): string;
+    public setComplete(param0: Function1<any> | undefined): void;
+    public setTitle(param0: string): void;
+    public getConfirmText(): string;
+    public setConfirmText(param0: string): void;
+    public setShowCancel(param0: Boolean | undefined): void;
+    public getConfirmColor(): string;
+    public setFail(param0: Function1<any> | undefined): void;
+    public getComplete(): Function1<any> | undefined;
+    public getEditable(): Boolean | undefined;
+}

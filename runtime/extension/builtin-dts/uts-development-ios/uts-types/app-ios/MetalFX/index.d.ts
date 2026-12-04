@@ -1,0 +1,5 @@
+export * from "./MTLFXTemporalScalerDescriptor"
+export * from "./MTLFXTemporalScaler"
+export * from "./MTLFXSpatialScalerDescriptor"
+export * from "./MTLFXSpatialScalerColorProcessingMode"
+export * from "./MTLFXSpatialScaler"

@@ -1,0 +1,7 @@
+export enum CORNER {
+    ALL,
+    BORDER_BOTTOM_LEFT,
+    BORDER_BOTTOM_RIGHT,
+    BORDER_TOP_RIGHT,
+    BORDER_TOP_LEFT,
+}

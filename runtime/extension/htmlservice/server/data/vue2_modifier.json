@@ -1,0 +1,145 @@
+{
+    "eventModifiers": {
+        "name": "事件修饰符",
+        "documentation": "在处理事件时调用 `event.preventDefault()` 或 `event.stopPropagation()` 是很常见的。尽管我们可以直接在方法内调用，但如果方法能更专注于数据逻辑而不用去处理 DOM 事件的细节会更好。",
+        "items": [
+            {
+                "label": "stop",
+                "documentation": "The event propagation will be stopped."
+            },
+            {
+                "label": "prevent",
+                "documentation": "The event will no longer perform default action."
+            },
+            {
+                "label": "capture",
+                "documentation": "Use capture mode when adding the event listener."
+            },
+            {
+                "label": "self",
+                "documentation": "Only trigger handler if `event.target` is the element itself."
+            },
+            {
+                "label": "once",
+                "documentation": "The event will be triggered at most once."
+            },
+            {
+                "label": "passive",
+                "documentation": "Indicates that the event listener will never call `preventDefault`. Same as `addEventListener`'s `passive` option."
+            },
+            {
+                "label": "native",
+                "documentation": "There may be times when you want to listen directly to a native event on the root element of a component. In these cases,you can use the `.native` modifier."
+            }
+        ]
+    },
+    "keyModifiers": {
+        "name": "按键修饰符",
+        "items": [
+            {
+                "label": "enter",
+                "documentation": "Captures the <Enter> key with keycode 13."
+            },
+            {
+                "label": "tab",
+                "documentation": "Captures the <Tab> key with keycode 9."
+            },
+            {
+                "label": "delete",
+                "documentation": "captures both <Delete> and <Backspace> keys."
+            },
+            {
+                "label": "esc",
+                "documentation": "Captures the <Escape> key with keycode 27."
+            },
+            {
+                "label": "space",
+                "documentation": "Captures the <Space> key with keycode 32."
+            },
+            {
+                "label": "up",
+                "documentation": "Captures the <ArrowUp> key with keycode 38."
+            },
+            {
+                "label": "down",
+                "documentation": "Captures the <ArrowDown> key with keycode 40."
+            },
+            {
+                "label": "left",
+                "documentation": "Captures the <ArrowLeft> key with keycode 37."
+            },
+            {
+                "label": "right",
+                "documentation": "Captures the <ArrowRight> key with keycode 39."
+            }
+        ]
+    },
+    "mouseModifiers": {
+        "name": "鼠标按键修饰符",
+        "items": [
+            {
+                "label": "left",
+                "documentation": "Triggers mouse event when 'left' mouse button is clicked."
+            },
+            {
+                "label": "right",
+                "documentation": "Triggers mouse event when 'right' mouse button is clicked."
+            },
+            {
+                "label": "middle",
+                "documentation": "Triggers mouse event when 'middle' mouse button is clicked."
+            }
+        ]
+    },
+    "systemModifiers": {
+        "name": "系统按键修饰符",
+        "items": [
+            {
+                "label": "ctrl",
+                "documentation": "Triggers mouse or keyboard event when <Control> is pressed."
+            },
+            {
+                "label": "alt",
+                "documentation": "Triggers mouse or keyboard event when <Alt> is pressed."
+            },
+            {
+                "label": "shift",
+                "documentation": "Triggers mouse or keyboard event when <Shift> is pressed."
+            },
+            {
+                "label": "meta",
+                "documentation": "Triggers mouse or keyboard event when <Meta> is pressed."
+            },
+            {
+                "label": "exact",
+                "documentation": "The `.exact` modifier allows control of the exact combination of system modifiers needed to trigger an event."
+            }
+        ]
+    },
+    "propsModifiers": {
+        "name": "props 修饰符",
+        "items": [
+            {
+                "label": "sync",
+                "documentation": ""
+            }
+        ]
+    },
+    "vModelModifiers": {
+        "name": "v-model 修饰符",
+        "items": [
+            {
+                "label": "lazy",
+                "documentation": "By default,`v-model` syncs the input with the data after each input event. You can add the `lazy` modifier to instead sync after change events"
+            },
+            {
+                "label": "number",
+                "documentation": "If you want user input to be automatically typecast as a number,you can add the `number` modifier to your `v-model` managed inputs."
+            },
+            {
+                "label": "trim",
+                "documentation": "If you want whitespace from user input to be trimmed automatically,you can add the `trim` modifier to your `v-model`-managed inputs."
+            }
+        ]
+    }
+}

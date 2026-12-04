@@ -1,0 +1,35 @@
+import IntStream from '../../../java/util/stream/IntStream';
+import LongStream from '../../../java/util/stream/LongStream';
+import Class from '../../../java/lang/Class';
+import Random from '../../../java/util/Random';
+import DoubleStream from '../../../java/util/stream/DoubleStream';
+export default class ThreadLocalRandom extends Random {
+    public static class: Class<ThreadLocalRandom>;
+    public nextBoolean(): boolean;
+    public ints(param0: number): IntStream;
+    public nextLong(param0: number, param1: number): number;
+    public nextLong(): number;
+    public longs(param0: number): LongStream;
+    protected next(param0: number): number;
+    public setSeed(param0: number): void;
+    public nextDouble(param0: number, param1: number): number;
+    public longs(): LongStream;
+    public doubles(): DoubleStream;
+    public nextInt(param0: number, param1: number): number;
+    public nextFloat(): number;
+    public longs(param0: number, param1: number): LongStream;
+    public doubles(param0: number): DoubleStream;
+    public nextGaussian(): number;
+    public nextDouble(param0: number): number;
+    public ints(param0: number, param1: number): IntStream;
+    public doubles(param0: number, param1: number, param2: number): DoubleStream;
+    public ints(param0: number, param1: number, param2: number): IntStream;
+    public nextLong(param0: number): number;
+    public longs(param0: number, param1: number, param2: number): LongStream;
+    public nextInt(param0: number): number;
+    public nextDouble(): number;
+    public doubles(param0: number, param1: number): DoubleStream;
+    public nextInt(): number;
+    public ints(): IntStream;
+    public static current(): ThreadLocalRandom;
+}

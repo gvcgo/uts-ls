@@ -1,0 +1,37 @@
+import KeySet from '../../../../com/google/gson/internal/LinkedHashTreeMap/KeySet';
+import ObjectInputStream from '../../../../java/io/ObjectInputStream';
+import Set from '../../../../java/util/Set';
+import Serializable from '../../../../java/io/Serializable';
+import Node from '../../../../com/google/gson/internal/LinkedHashTreeMap/Node';
+import AbstractMap from '../../../../java/util/AbstractMap';
+import EntrySet from '../../../../com/google/gson/internal/LinkedHashTreeMap/EntrySet';
+import Entry from '../../../../java/util/Map/Entry';
+import Object from '../../../../java/lang/Object';
+import Class from '../../../../java/lang/Class';
+import Comparator from '../../../../java/util/Comparator';
+export default class LinkedHashTreeMap<K, V> extends AbstractMap implements Serializable {
+    public static class: Class<LinkedHashTreeMap<any, any>>;
+    public header: Node<any, any>;
+    public size: number;
+    public table: Node<any, any>[];
+    public threshold: number;
+    public modCount: number;
+    public comparator: Comparator<any>;
+    public static $assertionsDisabled: boolean;
+    public constructor();
+    public constructor(param0: Comparator<any>);
+    public removeInternal(param0: Node<any, any>, param1: boolean): void;
+    public find(param0: Object, param1: boolean): Node<any, any>;
+    public keySet(): Set<any>;
+    public containsKey(param0: Object): boolean;
+    public remove(param0: Object): Object;
+    public findByObject(param0: Object): Node<any, any>;
+    public clear(): void;
+    public removeInternalByKey(param0: Object): Node<any, any>;
+    public get(param0: Object): Object;
+    public findByEntry(param0: Entry<any, any>): Node<any, any>;
+    public put(param0: Object, param1: Object): Object;
+    public size(): number;
+    public entrySet(): Set<any>;
+    public static doubleCapacity<K, V>(param0: Node<any, any>[]): Node<any, any>[];
+}

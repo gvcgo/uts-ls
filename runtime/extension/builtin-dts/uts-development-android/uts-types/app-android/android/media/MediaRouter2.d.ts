@@ -1,0 +1,32 @@
+import Context from '../../android/content/Context';
+import MediaRoute2Info from '../../android/media/MediaRoute2Info';
+import RoutingController from '../../android/media/MediaRouter2/RoutingController';
+import Executor from '../../java/util/concurrent/Executor';
+import OnGetControllerHintsListener from '../../android/media/MediaRouter2/OnGetControllerHintsListener';
+import RouteCallback from '../../android/media/MediaRouter2/RouteCallback';
+import List from '../../java/util/List';
+import ControllerCallback from '../../android/media/MediaRouter2/ControllerCallback';
+import TransferCallback from '../../android/media/MediaRouter2/TransferCallback';
+import RouteDiscoveryPreference from '../../android/media/RouteDiscoveryPreference';
+import Class from '../../java/lang/Class';
+export default class MediaRouter2 {
+    public static class: Class<MediaRouter2>;
+    static OnGetControllerHintsListener: typeof OnGetControllerHintsListener;
+    static RouteCallback: typeof RouteCallback;
+    static TransferCallback: typeof TransferCallback;
+    static ControllerCallback: typeof ControllerCallback;
+    public registerRouteCallback(param0: Executor, param1: RouteCallback, param2: RouteDiscoveryPreference): void;
+    public getRoutes(): List<any>;
+    public registerTransferCallback(param0: Executor, param1: TransferCallback): void;
+    public registerControllerCallback(param0: Executor, param1: ControllerCallback): void;
+    public getSystemController(): RoutingController;
+    public setOnGetControllerHintsListener(param0: OnGetControllerHintsListener): void;
+    public stop(): void;
+    public unregisterRouteCallback(param0: RouteCallback): void;
+    public transferTo(param0: MediaRoute2Info): void;
+    public getControllers(): List<any>;
+    public getController(param0: string): RoutingController;
+    public unregisterTransferCallback(param0: TransferCallback): void;
+    public unregisterControllerCallback(param0: ControllerCallback): void;
+    public static getInstance(param0: Context): MediaRouter2;
+}

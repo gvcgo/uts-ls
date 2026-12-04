@@ -1,0 +1,32 @@
+import Logger from '../../../../../java/util/logging/Logger';
+import BufferedSink from '../../../../../dc/squareup/okio/BufferedSink';
+import Buffer from '../../../../../dc/squareup/okio/Buffer';
+import { ErrorCode } from '../../../../../dc/squareup/okhttp3/internal/http2/ErrorCode';
+import List from '../../../../../java/util/List';
+import Closeable from '../../../../../java/io/Closeable';
+import Class from '../../../../../java/lang/Class';
+import Settings from '../../../../../dc/squareup/okhttp3/internal/http2/Settings';
+import Writer from '../../../../../dc/squareup/okhttp3/internal/http2/Hpack/Writer';
+export default class Http2Writer implements Closeable {
+    public static class: Class<Http2Writer>;
+    public hpackWriter: Writer;
+    public constructor(param0: BufferedSink, param1: boolean);
+    public headers(param0: number, param1: List<any>): void;
+    public connectionPreface(): void;
+    public close(): void;
+    public data(param0: boolean, param1: number, param2: Buffer, param3: number): void;
+    public goAway(param0: number, param1: ErrorCode, param2: number[]): void;
+    public applyAndAckSettings(param0: Settings): void;
+    public maxDataLength(): number;
+    public synStream(param0: boolean, param1: number, param2: number, param3: List<any>): void;
+    public settings(param0: Settings): void;
+    public headers(param0: boolean, param1: number, param2: List<any>): void;
+    public synReply(param0: boolean, param1: number, param2: List<any>): void;
+    public rstStream(param0: number, param1: ErrorCode): void;
+    public flush(): void;
+    public ping(param0: boolean, param1: number, param2: number): void;
+    public pushPromise(param0: number, param1: number, param2: List<any>): void;
+    public dataFrame(param0: number, param1: number, param2: Buffer, param3: number): void;
+    public frameHeader(param0: number, param1: number, param2: number, param3: number): void;
+    public windowUpdate(param0: number, param1: number): void;
+}

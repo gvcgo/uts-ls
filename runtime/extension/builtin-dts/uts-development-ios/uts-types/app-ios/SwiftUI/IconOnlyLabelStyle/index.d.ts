@@ -1,0 +1,16 @@
+import * as SwiftUI from 'SwiftUI';
+
+/**
+ * A label style that only displays the icon of the label.
+ */
+export class IconOnlyLabelStyle{
+    /**
+     * Creates an icon-only label style.
+     */
+    constructor();
+    /**
+     * Creates a view that represents the body of a label.
+     * @paramLabel configuration
+     */
+    makeBody(configuration: SwiftUI.LabelStyleConfiguration): some;
+}

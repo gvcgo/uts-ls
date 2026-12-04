@@ -1,0 +1,2 @@
+export interface INNotebookDomainHandling<INNotebookDomainHandling> extends INSearchForNotebookItemsIntentHandling, NSObjectProtocol, INSetTaskAttributeIntentHandling, INCreateTaskListIntentHandling, INAddTasksIntentHandling, INAppendToNoteIntentHandling, INCreateNoteIntentHandling{
+}

@@ -1,0 +1,31 @@
+import Collection from '../../../../java/util/Collection';
+import Serializable from '../../../../java/io/Serializable';
+import { TimeUnit } from '../../../../java/util/concurrent/TimeUnit';
+import Condition from '../../../../java/util/concurrent/locks/Condition';
+import Lock from '../../../../java/util/concurrent/locks/Lock';
+import Thread from '../../../../java/lang/Thread';
+import Class from '../../../../java/lang/Class';
+export default class ReentrantLock implements Lock, Serializable {
+    public static class: Class<ReentrantLock>;
+    public constructor();
+    public constructor(param0: boolean);
+    protected getOwner(): Thread;
+    public toString(): string;
+    public lockInterruptibly(): void;
+    public lock(): void;
+    public hasQueuedThreads(): boolean;
+    public tryLock(param0: number, param1: TimeUnit): boolean;
+    public getHoldCount(): number;
+    public newCondition(): Condition;
+    public hasQueuedThread(param0: Thread): boolean;
+    public isHeldByCurrentThread(): boolean;
+    public isFair(): boolean;
+    public getWaitQueueLength(param0: Condition): number;
+    public tryLock(): boolean;
+    public isLocked(): boolean;
+    public hasWaiters(param0: Condition): boolean;
+    protected getQueuedThreads(): Collection<any>;
+    protected getWaitingThreads(param0: Condition): Collection<any>;
+    public getQueueLength(): number;
+    public unlock(): void;
+}

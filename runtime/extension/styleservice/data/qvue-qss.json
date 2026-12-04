@@ -1,0 +1,1698 @@
+{
+    "version": 1,
+    "properties": [
+        {
+            "name": "accent-color",
+            "description": "The property sets the Accent, which is used to emphasize interactive UI elements. If this property is not set, it defaults to the highlight color.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#accent-color"
+                }
+            ]
+        },
+        {
+            "name": "alternate-background-color",
+            "description": "The alternate background color used in QAbstractItemView subclasses.\nIf this property is not set, the default value is whatever is set for the palette's AlternateBase role.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#alternate-background-color"
+                }
+            ]
+        },
+        {
+            "name": "background",
+            "description": "Shorthand notation for setting the background. Equivalent to specifying background-color, background-image, background-repeat, and/or background-position.\nThis property is supported by QAbstractItemView subclasses, QAbstractSpinBox subclasses, QCheckBox, QComboBox, QDialog, QFrame, QGroupBox, QLabel, QLineEdit, QMenu, QMenuBar, QPushButton, QRadioButton, QSplitter, QTextEdit, QToolTip, and plain QWidgets.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#background"
+                }
+            ]
+        },
+        {
+            "name": "background-color",
+            "description": "The background color used for the widget.\nExamples:",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#background-color"
+                }
+            ]
+        },
+        {
+            "name": "background-image",
+            "description": "The background image used for the widget. Semi-transparent parts of the image let the background-color shine through.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#background-image"
+                }
+            ]
+        },
+        {
+            "name": "background-repeat",
+            "description": "Whether and how the background image is repeated to fill the background-origin rectangle.\nIf this property is not specified, the background image is repeated in both directions (repeat).",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#background-repeat"
+                }
+            ]
+        },
+        {
+            "name": "background-position",
+            "description": "The alignment of the background image within the background-origin rectangle.\nIf this property is not specified, the alignment is top left.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#background-position"
+                }
+            ]
+        },
+        {
+            "name": "background-attachment",
+            "description": "Determines whether the background-image in a QAbstractScrollArea is scrolled or fixed with respect to the viewport. By default, the background-image scrolls with the viewport.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#background-attachment"
+                }
+            ]
+        },
+        {
+            "name": "background-clip",
+            "description": "The widget's rectangle, in which the background is drawn.\nThis property specifies the rectangle to which the background-color and background-image are clipped.\nThis property is supported by QAbstractItemView subclasses, QAbstractSpinBox subclasses, QCheckBox, QComboBox, QDialog, QFrame, QGroupBox, QLabel, QPushButton, QRadioButton, QSplitter, QTextEdit, QToolTip, and plain QWidgets.\nIf this property is not specified, the default is border.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#background-clip"
+                }
+            ]
+        },
+        {
+            "name": "background-origin",
+            "description": "The widget's background rectangle, to use in conjunction with background-position and background-image.\nThis property is supported by QAbstractItemView subclasses, QAbstractSpinBox subclasses, QCheckBox, QComboBox, QDialog, QFrame, QGroupBox, QLabel, QPushButton, QRadioButton, QSplitter, QTextEdit, QToolTip, and plain QWidgets.\nIf this property is not specified, the default is padding.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#background-origin"
+                }
+            ]
+        },
+        {
+            "name": "border",
+            "description": "Shorthand notation for setting the widget's border. Equivalent to specifying border-color, border-style, and/or border-width.\nThis property is supported by QAbstractItemView subclasses, QAbstractSpinBox subclasses, QCheckBox, QComboBox, QFrame, QGroupBox, QLabel, QLineEdit, QMenu, QMenuBar, QPushButton, QRadioButton, QSplitter, QTextEdit, QToolTip, and plain QWidgets.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#border"
+                }
+            ]
+        },
+        {
+            "name": "border-top",
+            "description": "Shorthand notation for setting the widget's top border. Equivalent to specifying border-top-color, border-top-style, and/or border-top-width.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#border-top"
+                }
+            ]
+        },
+        {
+            "name": "border-right",
+            "description": "Shorthand notation for setting the widget's right border. Equivalent to specifying border-right-color, border-right-style, and/or border-right-width.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#border-right"
+                }
+            ]
+        },
+        {
+            "name": "border-bottom",
+            "description": "Shorthand notation for setting the widget's bottom border. Equivalent to specifying border-bottom-color, border-bottom-style, and/or border-bottom-width.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#border-bottom"
+                }
+            ]
+        },
+        {
+            "name": "border-left",
+            "description": "Shorthand notation for setting the widget's left border. Equivalent to specifying border-left-color, border-left-style, and/or border-left-width.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#border-left"
+                }
+            ]
+        },
+        {
+            "name": "border-color",
+            "description": "The color of all the border's edges. Equivalent to specifying border-top-color, border-right-color, border-bottom-color, and border-left-color.\nThis property is supported by QAbstractItemView subclasses, QAbstractSpinBox subclasses, QCheckBox, QComboBox, QFrame, QGroupBox, QLabel, QLineEdit, QMenu, QMenuBar, QPushButton, QRadioButton, QSplitter, QTextEdit, QToolTip, and plain QWidgets.\nIf this property is not specified, it defaults to color (i.e., the widget's foreground color).",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#border-color"
+                }
+            ]
+        },
+        {
+            "name": "border-top-color",
+            "description": "The color of the border's top edge.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#border-top-color"
+                }
+            ]
+        },
+        {
+            "name": "border-right-color",
+            "description": "The color of the border's right edge.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#border-right-color"
+                }
+            ]
+        },
+        {
+            "name": "border-bottom-color",
+            "description": "The color of the border's bottom edge.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#border-bottom-color"
+                }
+            ]
+        },
+        {
+            "name": "border-left-color",
+            "description": "The color of the border's left edge.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#border-left-color"
+                }
+            ]
+        },
+        {
+            "name": "border-image",
+            "description": "The image used to fill the border. The image is cut into nine parts and stretched appropriately if necessary. See Border Image for details.\nThis property is supported by QAbstractItemView subclasses, QAbstractSpinBox subclasses, QCheckBox, QComboBox, QFrame, QGroupBox, QLabel, QLineEdit, QMenu, QMenuBar, QPushButton, QRadioButton, QSplitter, QTextEdit and QToolTip.\nSee also border-color, border-style, border-width, and The Box Model.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#border-image"
+                }
+            ]
+        },
+        {
+            "name": "border-radius",
+            "description": "The radius of the border's corners. Equivalent to specifying border-top-left-radius, border-top-right-radius, border-bottom-right-radius, and border-bottom-left-radius.\nThe border-radius clips the element's background.\nThis property is supported by QAbstractItemView subclasses, QAbstractSpinBox subclasses, QCheckBox, QComboBox, QFrame, QGroupBox, QLabel, QLineEdit, QMenu, QMenuBar, QPushButton, QRadioButton, QSplitter, QTextEdit, and QToolTip.\nIf this property is not specified, it defaults to 0.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#border-radius"
+                }
+            ]
+        },
+        {
+            "name": "border-top-left-radius",
+            "description": "The radius of the border's top-left corner.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#border-top-left-radius"
+                }
+            ]
+        },
+        {
+            "name": "border-top-right-radius",
+            "description": "The radius of the border's top-right corner.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#border-top-right-radius"
+                }
+            ]
+        },
+        {
+            "name": "border-bottom-right-radius",
+            "description": "The radius of the border's bottom-right corner. Setting this property to a positive value results in a rounded corner.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#border-bottom-right-radius"
+                }
+            ]
+        },
+        {
+            "name": "border-bottom-left-radius",
+            "description": "The radius of the border's bottom-left corner. Setting this property to a positive value results in a rounded corner.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#border-bottom-left-radius"
+                }
+            ]
+        },
+        {
+            "name": "border-style",
+            "description": "The style of all the border's edges.\nThis property is supported by QAbstractItemView subclasses, QAbstractSpinBox subclasses, QCheckBox, QComboBox, QFrame, QGroupBox, QLabel, QLineEdit, QMenu, QMenuBar, QPushButton, QRadioButton, QSplitter, QTextEdit, and QToolTip.\nIf this property is not specified, it defaults to none.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#border-style"
+                }
+            ]
+        },
+        {
+            "name": "border-top-style",
+            "description": "The style of the border's top edge.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#border-top-style"
+                }
+            ]
+        },
+        {
+            "name": "border-right-style",
+            "description": "The style of the border's right edge.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#border-right-style"
+                }
+            ]
+        },
+        {
+            "name": "border-bottom-style",
+            "description": "The style of the border's bottom edge.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#border-bottom-style"
+                }
+            ]
+        },
+        {
+            "name": "border-left-style",
+            "description": "The style of the border's left edge.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#border-left-style"
+                }
+            ]
+        },
+        {
+            "name": "border-width",
+            "description": "The width of the border. Equivalent to setting border-top-width, border-right-width, border-bottom-width, and border-left-width.\nThis property is supported by QAbstractItemView subclasses, QAbstractSpinBox subclasses, QCheckBox, QComboBox, QFrame, QGroupBox, QLabel, QLineEdit, QMenu, QMenuBar, QPushButton, QRadioButton, QSplitter, QTextEdit, and QToolTip.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#border-width"
+                }
+            ]
+        },
+        {
+            "name": "border-top-width",
+            "description": "The width of the border's top edge.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#border-top-width"
+                }
+            ]
+        },
+        {
+            "name": "border-right-width",
+            "description": "The width of the border's right edge.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#border-right-width"
+                }
+            ]
+        },
+        {
+            "name": "border-bottom-width",
+            "description": "The width of the border's bottom edge.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#border-bottom-width"
+                }
+            ]
+        },
+        {
+            "name": "border-left-width",
+            "description": "The width of the border's left edge.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#border-left-width"
+                }
+            ]
+        },
+        {
+            "name": "bottom",
+            "description": "If position is relative (the default), moves a subcontrol by a certain offset up; specifying bottom: y is then equivalent to specifying top: -y.\nIf position is absolute, the bottom property specifies the subcontrol's bottom edge in relation to the parent's bottom edge (see also subcontrol-origin).",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#bottom"
+                }
+            ]
+        },
+        {
+            "name": "button-layout",
+            "description": "The layout of buttons in a QDialogButtonBox or a QMessageBox. The possible values are 0 (WinLayout), 1 (MacLayout), 2 (KdeLayout), 3 (GnomeLayout) and 5 (AndroidLayout).\nIf this property is not specified, it defaults to the value specified by the current style for the SH_DialogButtonLayout style hint.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#button-layout"
+                }
+            ]
+        },
+        {
+            "name": "color",
+            "description": "The color used to render text.\nThis property is supported by all widgets that respect the QWidget::palette.\nIf this property is not set, the default is whatever is set for in the widget's palette for the QWidget::foregroundRole (typically black).",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#color"
+                }
+            ]
+        },
+        {
+            "name": "dialogbuttonbox-buttons-have-icons",
+            "description": "Whether the buttons in a QDialogButtonBox show icons\nIf this property is set to 1, the buttons of a QDialogButtonBox show icons; if it is set to 0, the icons are not shown.\nSee the List of Icons section for information on how to set icons.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#dialogbuttonbox-buttons-have-icons"
+                }
+            ]
+        },
+        {
+            "name": "font",
+            "description": "Shorthand notation for setting the text's font. Equivalent to specifying font-family, font-size, font-style, and/or font-weight.\nThis property is supported by all widgets that respect the QWidget::font.\nIf this property is not set, the default is the QWidget::font.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#font"
+                }
+            ]
+        },
+        {
+            "name": "font-family",
+            "description": "The font family.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#font-family"
+                }
+            ]
+        },
+        {
+            "name": "font-size",
+            "description": "The font size. In this version of Qt, only pt and px metrics are supported.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#font-size"
+                }
+            ]
+        },
+        {
+            "name": "font-style",
+            "description": "The font style.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#font-style"
+                }
+            ]
+        },
+        {
+            "name": "font-weight",
+            "description": "The weight of the font.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#font-weight"
+                }
+            ]
+        },
+        {
+            "name": "gridline-color",
+            "description": "Properties are specific to Qt.\nThe color of the grid line in a QTableView.\nIf this property is not specified, it defaults to the value specified by the current style for the SH_Table_GridLineColor style hint.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#gridline-color"
+                }
+            ]
+        },
+        {
+            "name": "height",
+            "description": "The height of a subcontrol (or in some case, a widget).\nIf this property is not specified, it defaults to a value that depends on the subcontrol/widget and on the current style.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#height"
+                }
+            ]
+        },
+        {
+            "name": "icon",
+            "description": "The icon that is used, for widgets that have an icon.\nThe only widget currently supporting this property is QPushButton.\nAvailable since 5.15.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#icon"
+                }
+            ]
+        },
+        {
+            "name": "icon-size",
+            "description": "The width and height of the icon in a widget.\nThe icon size of the following widgets can be set using this property.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#icon-size"
+                }
+            ]
+        },
+        {
+            "name": "image",
+            "description": "Properties are specific to Qt.\nThe image that is drawn in the contents rectangle of a subcontrol.\nThe image property accepts a list of Urls or an svg. The actual image that is drawn is determined using the same algorithm as QIcon (i.e) the image is never scaled up but always scaled down if necessary. If a svg is specified, the image is scaled to the size of the contents rectangle.\nSetting the image property on sub controls implicitly sets the width and height of the sub-control (unless the image in a SVG).\nIn Qt 4.3 and later, the alignment of the image within the rectangle can be specified using image-position.\nThis property is for subcontrols only–we don't support it for other elements.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#image"
+                }
+            ]
+        },
+        {
+            "name": "image-position",
+            "description": "In Qt 4.3 and later, the alignment of the image image's position can be specified using relative or absolute position.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#image-position"
+                }
+            ]
+        },
+        {
+            "name": "left",
+            "description": "If position is relative (the default), moves a subcontrol by a certain offset to the right.\nIf position is absolute, the left property specifies the subcontrol's left edge in relation to the parent's left edge (see also subcontrol-origin).\nIf this property is not specified, it defaults to 0.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#left"
+                }
+            ]
+        },
+        {
+            "name": "lineedit-password-character",
+            "description": "Properties are specific to Qt.\nThe QLineEdit password character as a Unicode number.\nIf this property is not specified, it defaults to the value specified by the current style for the SH_LineEdit_PasswordCharacter style hint.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#lineedit-password-character"
+                }
+            ]
+        },
+        {
+            "name": "lineedit-password-mask-delay",
+            "description": "Properties are specific to Qt.\nThe QLineEdit password mask delay in milliseconds before lineedit-password-character is applied to visible character.\nIf this property is not specified, it defaults to the value specified by the current style for the SH_LineEdit_PasswordMaskDelay style hint.\nAvailable since Qt 5.4.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#lineedit-password-mask-delay"
+                }
+            ]
+        },
+        {
+            "name": "margin",
+            "description": "The widget's margins. Equivalent to specifying margin-top, margin-right, margin-bottom, and margin-left.\nThis property is supported by QAbstractItemView subclasses, QAbstractSpinBox subclasses, QCheckBox, QComboBox, QFrame, QGroupBox, QLabel, QLineEdit, QMenu, QMenuBar, QPushButton, QRadioButton, QSplitter, QTextEdit, and QToolTip.\nIf this property is not specified, it defaults to 0.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#margin"
+                }
+            ]
+        },
+        {
+            "name": "margin-top",
+            "description": "The widget's top margin.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#margin-top"
+                }
+            ]
+        },
+        {
+            "name": "margin-right",
+            "description": "The widget's right margin.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#margin-right"
+                }
+            ]
+        },
+        {
+            "name": "margin-bottom",
+            "description": "The widget's bottom margin.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#margin-bottom"
+                }
+            ]
+        },
+        {
+            "name": "margin-left",
+            "description": "The widget's left margin.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#margin-left"
+                }
+            ]
+        },
+        {
+            "name": "max-height",
+            "description": "The widget's or a subcontrol's maximum height.\nThis property is supported by QAbstractItemView subclasses, QAbstractSpinBox subclasses, QCheckBox, QComboBox, QFrame, QGroupBox, QLabel, QLineEdit, QMenu, QMenuBar, QPushButton, QRadioButton, QSizeGrip, QSpinBox, QSplitter, QStatusBar, QTextEdit, and QToolTip.\nThe value is relative to the contents rect in the box model.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#max-height"
+                }
+            ]
+        },
+        {
+            "name": "max-width",
+            "description": "The widget's or a subcontrol's maximum width.\nThis property is supported by QAbstractItemView subclasses, QAbstractSpinBox subclasses, QCheckBox, QComboBox, QFrame, QGroupBox, QLabel, QLineEdit, QMenu, QMenuBar, QPushButton, QRadioButton, QSizeGrip, QSpinBox, QSplitter, QStatusBar, QTextEdit, and QToolTip.\nThe value is relative to the contents rect in the box model.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#max-width"
+                }
+            ]
+        },
+        {
+            "name": "messagebox-text-interaction-flags",
+            "description": "Properties are specific to Qt.\nThe interaction behavior for text in a message box. Possible values are based on Qt::TextInteractionFlags.\nIf this property is not specified, it defaults to the value specified by the current style for the SH_MessageBox_TextInteractionFlags style hint.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#messagebox-text-interaction-flags"
+                }
+            ]
+        },
+        {
+            "name": "min-height",
+            "description": "The widget's or a subcontrol's minimum height.\nThis property is supported by QAbstractItemView subclasses, QAbstractSpinBox subclasses, QCheckBox, QComboBox, QFrame, QGroupBox, QLabel, QLineEdit, QMenu, QMenuBar, QPushButton, QRadioButton, QSizeGrip, QSpinBox, QSplitter, QStatusBar, QTextEdit, QToolButton, and QToolTip.\nIf this property is not specified, the minimum height is derived based on the widget's contents and the style.\nThe value is relative to the contents rect in the box model.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#min-height"
+                }
+            ]
+        },
+        {
+            "name": "min-width",
+            "description": "The widget's or a subcontrol's minimum width.\nThis property is supported by QAbstractItemView subclasses, QAbstractSpinBox subclasses, QCheckBox, QComboBox, QFrame, QGroupBox, QLabel, QLineEdit, QMenu, QMenuBar, QPushButton, QRadioButton, QSizeGrip, QSpinBox, QSplitter, QStatusBar, QTextEdit, QToolButton, and QToolTip.\nIf this property is not specified, the minimum width is derived based on the widget's contents and the style.\nThe value is relative to the contents rect in the box model.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#min-width"
+                }
+            ]
+        },
+        {
+            "name": "opacity",
+            "description": "Properties are specific to Qt.\nThe opacity for a widget. Possible values are from 0 (transparent) to 255 (opaque). For the moment, this is only supported for tooltips.\nIf this property is not specified, it defaults to the value specified by the current style for the SH_ToolTipLabel_Opacity style hint.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#opacity"
+                }
+            ]
+        },
+        {
+            "name": "outline",
+            "description": "The outline drawn around the object's border.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#outline"
+                }
+            ]
+        },
+        {
+            "name": "outline-color",
+            "description": "The color of the outline. See also border-color",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#outline-color"
+                }
+            ]
+        },
+        {
+            "name": "outline-offset",
+            "description": "The outline's offset from the border of the widget.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#outline-offset"
+                }
+            ]
+        },
+        {
+            "name": "outline-style",
+            "description": "Specifies the pattern used to draw the outline. See also border-style",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#outline-style"
+                }
+            ]
+        },
+        {
+            "name": "outline-radius",
+            "description": "Adds rounded corners to the outline.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#outline-radius"
+                }
+            ]
+        },
+        {
+            "name": "outline-bottom-left-radius",
+            "description": "The radius for the bottom-left rounded corner of the outline.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#outline-bottom-left-radius"
+                }
+            ]
+        },
+        {
+            "name": "outline-bottom-right-radius",
+            "description": "The radius for the bottom-right rounded corner of the outline.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#outline-bottom-right-radius"
+                }
+            ]
+        },
+        {
+            "name": "outline-top-left-radius",
+            "description": "The radius for the top-left corner of the outline.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#outline-top-left-radius"
+                }
+            ]
+        },
+        {
+            "name": "outline-top-right-radius",
+            "description": "The radius for the top-right rounded corner of the outline.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#outline-top-right-radius"
+                }
+            ]
+        },
+        {
+            "name": "padding",
+            "description": "The widget's padding. Equivalent to specifying padding-top, padding-right, padding-bottom, and padding-left.\nThis property is supported by QAbstractItemView subclasses, QAbstractSpinBox subclasses, QCheckBox, QComboBox, QFrame, QGroupBox, QLabel, QLineEdit, QMenu, QMenuBar, QPushButton, QRadioButton, QSplitter, QTextEdit, and QToolTip.\nIf this property is not specified, it defaults to 0.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#padding"
+                }
+            ]
+        },
+        {
+            "name": "padding-top",
+            "description": "The widget's top padding.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#padding-top"
+                }
+            ]
+        },
+        {
+            "name": "padding-right",
+            "description": "The widget's right padding.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#padding-right"
+                }
+            ]
+        },
+        {
+            "name": "padding-bottom",
+            "description": "The widget's bottom padding.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#padding-bottom"
+                }
+            ]
+        },
+        {
+            "name": "padding-left",
+            "description": "The widget's left padding.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#padding-left"
+                }
+            ]
+        },
+        {
+            "name": "paint-alternating-row-colors-for-empty-area",
+            "description": "Whether the QTreeView paints alternating row colors for the empty area (i.e the area where there are no items)",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#paint-alternating-row-colors-for-empty-area"
+                }
+            ]
+        },
+        {
+            "name": "placeholder-text-color",
+            "description": "Properties are specific to Qt.\nThe color used for the placeholder text of text editing widgets.\nIf this property is not set, the default value is whatever is set for the palette's PlaceholderText role.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#placeholder-text-color"
+                }
+            ]
+        },
+        {
+            "name": "position",
+            "description": "Whether offsets specified using left, right, top, and bottom are relative or absolute coordinates.\nIf this property is not specified, it defaults to relative.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#position"
+                }
+            ]
+        },
+        {
+            "name": "right",
+            "description": "If position is relative (the default), moves a subcontrol by a certain offset to the left; specifying right: x is then equivalent to specifying left: -x.\nIf position is absolute, the right property specifies the subcontrol's right edge in relation to the parent's right edge (see also subcontrol-origin).",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#right"
+                }
+            ]
+        },
+        {
+            "name": "selection-background-color",
+            "description": "Properties are specific to Qt.\nThe background of selected text or items.\nThis property is supported by all widgets that respect the QWidget::palette and that show selection text.\nIf this property is not set, the default value is whatever is set for the palette's Highlight role.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#selection-background-color"
+                }
+            ]
+        },
+        {
+            "name": "selection-color",
+            "description": "Properties are specific to Qt.\nThe foreground of selected text or items.\nThis property is supported by all widgets that respect the QWidget::palette and that show selection text.\nIf this property is not set, the default value is whatever is set for the palette's HighlightedText role.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#selection-color"
+                }
+            ]
+        },
+        {
+            "name": "show-decoration-selected",
+            "description": "Properties are specific to Qt.\nControls whether selections in a QListView cover the entire row or just the extent of the text.\nIf this property is not specified, it defaults to the value specified by the current style for the SH_ItemView_ShowDecorationSelected style hint.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#show-decoration-selected"
+                }
+            ]
+        },
+        {
+            "name": "spacing",
+            "description": "Properties are specific to Qt.\nInternal spacing in the widget.\nThis property is supported by QCheckBox, checkable QGroupBoxes, QMenuBar, and QRadioButton.\nIf this property is not specified, the default value depends on the widget and on the current style.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#spacing"
+                }
+            ]
+        },
+        {
+            "name": "subcontrol-origin",
+            "description": "Properties are specific to Qt.\nThe origin rectangle of the subcontrol within the parent element.\nIf this property is not specified, the default is padding.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#subcontrol-origin"
+                }
+            ]
+        },
+        {
+            "name": "subcontrol-position",
+            "description": "Properties are specific to Qt.\nThe alignment of the subcontrol within the origin rectangle specified by subcontrol-origin.\nIf this property is not specified, it defaults to a value that depends on the subcontrol.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#subcontrol-position"
+                }
+            ]
+        },
+        {
+            "name": "titlebar-show-tooltips-on-buttons",
+            "description": "Whether tool tips are shown on window title bar buttons.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#titlebar-show-tooltips-on-buttons"
+                }
+            ]
+        },
+        {
+            "name": "widget-animation-duration",
+            "description": "Properties are specific to Qt.\nHow much an animation should last (in milliseconds). A value equal to zero means that the animations will be disabled.\nIf this property is not specified, it defaults to the value specified by the current style for the SH_Widget_Animation_Duration style hint.\nAvailable since Qt 5.10.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#widget-animation-duration"
+                }
+            ]
+        },
+        {
+            "name": "text-align",
+            "description": "The alignment of text and icon within the contents of the widget.\nIf this value is not specified, it defaults to the value that depends on the native style.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#text-align"
+                }
+            ]
+        },
+        {
+            "name": "text-decoration",
+            "description": "Additional text effects.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#text-decoration"
+                }
+            ]
+        },
+        {
+            "name": "top",
+            "description": "If position is relative (the default), moves a subcontrol by a certain offset down.\nIf position is absolute, the top property specifies the subcontrol's top edge in relation to the parent's top edge (see also subcontrol-origin).\nIf this property is not specified, it defaults to 0.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#top"
+                }
+            ]
+        },
+        {
+            "name": "width",
+            "description": "The width of a subcontrol (or a widget in some cases).\nIf this property is not specified, it defaults to a value that depends on the subcontrol/widget and on the current style.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#width"
+                }
+            ]
+        },
+        {
+            "name": "-qt-background-role",
+            "description": "The background-color for the subcontrol or widget based on the chosen role.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#-qt-background-role"
+                }
+            ]
+        },
+        {
+            "name": "-qt-style-features",
+            "description": "The list of CSS properties that you want to apply Qt-specific styles on.\nIcons used in Qt can be customized using the following properties. Each of the properties listed in this section have the type Icon.\nNote that for icons to appear in buttons in a QDialogButtonBox, you need to set the dialogbuttonbox-buttons-have-icons property to true. Also, to customize the size of the icons, use the icon-size property.\nThe following table summarizes the syntax and meaning of the different property types.\nThe following pseudo-states are supported:\nThe following subcontrols are available:\nSee Customizing the QPushButton's Menu Indicator Sub-Control for an example of how to customize a subcontrol.",
+            "restrictions": [
+                "enum"
+            ],
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/stylesheet-reference.html#-qt-style-features"
+                }
+            ]
+        }
+    ],
+    "pseudoElements": [
+        {
+            "name": "QAbstractScrollArea",
+            "description": "Supports the box model. \n\n All derivatives of QAbstractScrollArea, including QTextEdit, and QAbstractItemView (all item view classes), support scrollable backgrounds using background-attachment. Setting the background-attachment to fixed provides a background-image that does not scroll with the viewport. Setting the background-attachment to scroll, scrolls the background-image when the scroll bars move. \n\n See Customizing QAbstractScrollArea for an example.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qabstractscrollarea"
+                }
+            ]
+        },
+        {
+            "name": "QCheckBox",
+            "description": "Supports the box model. The check indicator can be styled using the ::indicator subcontrol. By default, the indicator is placed in the Top Left corner of the Contents rectangle of the widget. \n\n The spacing property specifies the spacing between the check indicator and the text. \n\n See Customizing QCheckBox for an example.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qcheckbox"
+                }
+            ]
+        },
+        {
+            "name": "QColumnView",
+            "description": "The grip can be styled by using the image property. \n\n The arrow indicators can by styled using the ::left-arrow subcontrol and the ::right-arrow subcontrol.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qcolumnview"
+                }
+            ]
+        },
+        {
+            "name": "QComboBox",
+            "description": "The frame around the combobox can be styled using the box model. \n\n The drop-down button can be styled using the ::drop-down subcontrol. By default, the drop-down button is placed in the top right corner of the padding rectangle of the widget. \n\n The arrow mark inside the drop-down button can be styled using the ::down-arrow subcontrol. By default, the arrow is placed in the center of the contents rectangle of the drop-down subcontrol. \n\n The color of the placeholder text can be set using the placeholder-text-color property. \n\n See Customizing QComboBox for an example.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qcombobox"
+                }
+            ]
+        },
+        {
+            "name": "QDateEdit",
+            "description": "See QSpinBox.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qdateedit"
+                }
+            ]
+        },
+        {
+            "name": "QDateTimeEdit",
+            "description": "See QSpinBox.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qdatetimeedit"
+                }
+            ]
+        },
+        {
+            "name": "QDialog",
+            "description": "Supports only the background, background-clip and background-origin properties.\nWarning: Make sure you define the Q_OBJECT macro for your custom widget.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qdialog"
+                }
+            ]
+        },
+        {
+            "name": "QDialogButtonBox",
+            "description": "The layout of buttons can be altered using the button-layout property.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qdialogbuttonbox"
+                }
+            ]
+        },
+        {
+            "name": "QDockWidget",
+            "description": "Supports styling of the title bar and the title bar buttons when docked. \n\n The dock widget border can be styled using the border property. The ::title subcontrol can be used to customize the title bar. The close and float buttons are positioned with respect to the ::title subcontrol using the ::close-button and ::float-button respectively. \n\n When the title bar is vertical, the :vertical pseudo class is set. In addition, depending on QDockWidget::DockWidgetFeature, the :closable, :floatable and :movable pseudo states are set.\nNote: Use QMainWindow::separator to style the resize handle.\n\n\nWarning: The style sheet has no effect when the QDockWidget is undocked as Qt uses native top level windows when undocked.\n\nSee Customizing QDockWidget for an example.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qdockwidget"
+                }
+            ]
+        },
+        {
+            "name": "QDoubleSpinBox",
+            "description": "See QSpinBox.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qdoublespinbox"
+                }
+            ]
+        },
+        {
+            "name": "QFrame",
+            "description": "Supports the box model. \n\n Since 4.3, setting a stylesheet on a QLabel automatically sets the QFrame::frameStyle property to QFrame::StyledPanel. \n\n See Customizing QFrame for an example.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qframe"
+                }
+            ]
+        },
+        {
+            "name": "QGroupBox",
+            "description": "Supports the box model. \n\n The title can be styled using the ::title subcontrol. By default, the title is placed depending on QGroupBox::textAlignment. \n\n In the case of a checkable QGroupBox, the title includes the check indicator. The indicator is styled using the ::indicator subcontrol. The spacing property can be used to control the spacing between the text and indicator. \n\n See Customizing QGroupBox for an example.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qgroupbox"
+                }
+            ]
+        },
+        {
+            "name": "QHeaderView",
+            "description": "Supports the box model. \n\n The sections of the header view are styled using the ::section sub control. The section Sub-control supports the :middle, :first, :last, :only-one, :next-selected, :previous-selected, :selected, and :checked pseudo states. \n\n The sort indicator can be styled using the ::up-arrow and the ::down-arrow Sub-control. \n\n See Customizing QHeaderView for an example.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qheaderview"
+                }
+            ]
+        },
+        {
+            "name": "QLabel",
+            "description": "Supports the box model. Does not support the :hover pseudo-state. \n\n Since 4.3, setting a stylesheet on a QLabel automatically sets the QFrame::frameStyle property to QFrame::StyledPanel. \n\n See Customizing QFrame for an example (a QLabel derives from QFrame).",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qlabel"
+                }
+            ]
+        },
+        {
+            "name": "QLineEdit",
+            "description": "Supports the box model. \n\n The color and background of the selected item is styled using selection-color and selection-background-color respectively. \n\n The color of the placeholder text can be set using the placeholder-text-color property. \n\n The password character can be styled using the lineedit-password-character property. \n\n The password mask delay can be changed using the lineedit-password-mask-delay \n\n See Customizing QLineEdit for an example.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qlineedit"
+                }
+            ]
+        },
+        {
+            "name": "QListView",
+            "description": "Supports the box model. \n\n When alternating row colors is enabled, the alternating colors can be styled using the alternate-background-color property. \n\n The color and background of the selected item is styled using selection-color and selection-background-color respectively. \n\n The selection behavior is controlled by the show-decoration-selected property. \n\n Use the ::item subcontrol for more fine grained control over the items in the QListView. \n\n See QAbsractScrollArea to style scrollable backgrounds. \n\n See Customzing QListView for an example.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qlistview"
+                }
+            ]
+        },
+        {
+            "name": "QListWidget",
+            "description": "See QListView.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qlistwidget"
+                }
+            ]
+        },
+        {
+            "name": "QMainWindow",
+            "description": "Supports styling of the separator. \n\n The separator in a QMainWindow when using QDockWidget is styled using the ::separator subcontrol. \n\n See Customizing QMainWindow for an example.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qmainwindow"
+                }
+            ]
+        },
+        {
+            "name": "QMenu",
+            "description": "Supports the box model. \n\n Individual items are styled using the ::item subcontrol. In addition to the usually supported pseudo states, item subcontrol supports the :selected, :default, :exclusive and the non-exclusive pseudo states. \n\n The indicator of checkable menu items is styled using the ::indicator subcontrol. \n\n The separator is styled using the ::separator subcontrol. \n\n For items with a sub menu, the arrow marks are styled using the right-arrow and left-arrow. \n\n The scroller is styled using the ::scroller. \n\n The tear-off is styled using the ::tearoff. \n\n See Customizing QMenu for an example.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qmenu"
+                }
+            ]
+        },
+        {
+            "name": "QMenuBar",
+            "description": "Supports the box model. \n\n The spacing property specifies the spacing between menu items. Individual items are styled using the ::item subcontrol.\nWarning: When running on Qt/Mac, the menu bar is usually embedded into the system-wide menu bar. In this case, the style sheet will have no effect.\n\nSee Customizing QMenuBar for an example.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qmenubar"
+                }
+            ]
+        },
+        {
+            "name": "QMessageBox",
+            "description": "The messagebox-text-interaction-flags property can be used to alter the interaction with text in the message box.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qmessagebox"
+                }
+            ]
+        },
+        {
+            "name": "QProgressBar",
+            "description": "Supports the box model. \n\n The chunks of the progress bar can be styled using the ::chunk subcontrol. The chunk is displayed on the Contents rectangle of the widget. \n\n If the progress bar displays text, use the text-align property to position the text. \n\n Indeterminate progress bars have the :indeterminate pseudo state set. \n\n See Customizing QProgressBar for an example.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qprogressbar"
+                }
+            ]
+        },
+        {
+            "name": "QPushButton",
+            "description": "Supports the box model. \n\n Supports the :default, :flat, :checked pseudo states. \n\n Since 5.15, the icon property can be set to override the button icon. \n\n For QPushButton with a menu, the menu indicator is styled using the ::menu-indicator subcontrol. Appearance of checkable push buttons can be customized using the :open and :closed pseudo-states.\nWarning: If you only set a background-color on a QPushButton, the background may not appear unless you set the border property to some value. This is because, by default, the QPushButton draws a native border which completely overlaps the background-color. For example,\n\nQPushButton { background-color: red; border: none; }\nSee Customizing QPushButton for an example.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qpushbutton"
+                }
+            ]
+        },
+        {
+            "name": "QRadioButton",
+            "description": "Supports the box model. \n\n The check indicator can be styled using the ::indicator subcontrol. By default, the indicator is placed in the Top Left corner of the Contents rectangle of the widget. \n\n The spacing property specifies the spacing between the check indicator and the text. \n\n See Customizing QRadioButton for an example.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qradiobutton"
+                }
+            ]
+        },
+        {
+            "name": "QScrollBar",
+            "description": "Supports the box model. \n\n The Contents rectangle of the widget is considered to be the groove over which the slider moves. The extent of the QScrollBar (i.e the width or the height depending on the orientation) is set using the width or height property respectively. To determine the orientation, use the :horizontal and the :vertical pseudo states. \n\n The slider can be styled using the ::handle subcontrol. Setting the min-width or min-height provides size constraints for the slider depending on the orientation. \n\n The ::add-line subcontrol can be used to style the button to add a line. By default, the add-line subcontrol is placed in top right corner of the Border rectangle of the widget. Depending on the orientation the ::right-arrow or ::down-arrow. By default, the arrows are placed in the center of the Contents rectangle of the add-line subcontrol. \n\n The ::sub-line subcontrol can be used to style the button to subtract a line. By default, the sub-line subcontrol is placed in bottom right corner of the Border rectangle of the widget. Depending on the orientation the ::left-arrow or ::up-arrow. By default, the arrows are placed in the center of the Contents rectangle of the sub-line subcontrol. \n\n The ::sub-page subcontrol can be used to style the region of the slider that subtracts a page. The ::add-page subcontrol can be used to style the region of the slider that adds a page. \n\n See Customizing QScrollBar for an example.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qscrollbar"
+                }
+            ]
+        },
+        {
+            "name": "QSizeGrip",
+            "description": "Supports the width, height, and image properties. \n\n See Customizing QSizeGrip for an example.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qsizegrip"
+                }
+            ]
+        },
+        {
+            "name": "QSlider",
+            "description": "Supports the box model. \n\n For horizontal slides, the min-width and height properties must be provided. For vertical sliders, the min-height and width properties must be provided. \n\n The groove of the slider is styled using the ::groove. The groove is positioned by default in the Contents rectangle of the widget. The thumb of the slider is styled using ::handle subcontrol. The subcontrol moves in the Contents rectangle of the groove subcontrol. \n\n See Customizing QSlider for an example.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qslider"
+                }
+            ]
+        },
+        {
+            "name": "QSpinBox",
+            "description": "The frame of the spin box can be styled using the box model. \n\n The up button and arrow can be styled using the ::up-button and ::up-arrow subcontrols. By default, the up-button is placed in the top right corner in the Padding rectangle of the widget. Without an explicit size, it occupies half the height of its reference rectangle. The up-arrow is placed in the center of the Contents rectangle of the up-button. \n\n The down button and arrow can be styled using the ::down-button and ::down-arrow subcontrols. By default, the down-button is placed in the bottom right corner in the Padding rectangle of the widget. Without an explicit size, it occupies half the height of its reference rectangle. The bottom-arrow is placed in the center of the Contents rectangle of the bottom-button. \n\n See Customizing QSpinBox for an example.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qspinbox"
+                }
+            ]
+        },
+        {
+            "name": "QSplitter",
+            "description": "Supports the box model. The handle of the splitter is styled using the ::handle subcontrol. \n\n See Customizing QSplitter for an example.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qsplitter"
+                }
+            ]
+        },
+        {
+            "name": "QStatusBar",
+            "description": "Supports only the background property. The frame for individual items can be style using the ::item subcontrol. \n\n See Customizing QStatusBar for an example.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qstatusbar"
+                }
+            ]
+        },
+        {
+            "name": "QTabBar",
+            "description": "Individual tabs may be styled using the ::tab subcontrol. Close buttons using the ::close-button. The tabs support the :only-one, :first, :last, :middle, :previous–selected, :next-selected, :selected pseudo states. \n\n The :top, :left, :right, :bottom pseudo states depending on the orientation of the tabs. \n\n Overlapping tabs for the selected state are created by using negative margins or using the absolute position scheme. \n\n The tear indicator of the QTabBar is styled using the ::tear subcontrol. \n\nQTabBar used two QToolButtons for its scrollers that can be styled using the QTabBar QToolButton selector. To specify the width of the scroll button use the ::scroller subcontrol. \n\n The alignment of the tabs within the QTabBar is styled using the alignment property. \n\nWarning: To change the position of the QTabBar within a QTabWidget, use the tab-bar subcontrol (and set subcontrol-position).\n\nSee Customizing QTabBar for an example.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qtabbar"
+                }
+            ]
+        },
+        {
+            "name": "QTabWidget",
+            "description": "The frame of the tab widget is styled using the ::pane subcontrol. The left and right corners are styled using the ::left-corner and ::right-corner respectively. The position of the tab bar is controlled using the ::tab-bar subcontrol. \n\n By default, the subcontrols have positions of a QTabWidget in the QWindowsStyle. To place the QTabBar in the center, set the subcontrol-position of the tab-bar subcontrol. \n\n The :top, :left, :right, :bottom pseudo states depending on the orientation of the tabs. \n\n See Customizing QTabWidget for an example.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qtabwidget"
+                }
+            ]
+        },
+        {
+            "name": "QTableView",
+            "description": "Supports the box model. When alternating row colors is enabled, the alternating colors can be styled using the alternate-background-color property. \n\n The color and background of the selected item is styled using selection-color and selection-background-color respectively. \n\n The corner widget in a QTableView is implemented as a QAbstractButton and can be styled using the \"QTableView QTableCornerButton::section\" selector. \n\nWarning: If you only set a background-color on a QTableCornerButton, the background may not appear unless you set the border property to some value. This is because, by default, the QTableCornerButton draws a native border which completely overlaps the background-color.\n\n\nThe color of the grid can be specified using the gridline-color property. \n\n See QAbsractScrollArea to style scrollable backgrounds. \n\n See Customzing QTableView for an example.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qtableview"
+                }
+            ]
+        },
+        {
+            "name": "QTableWidget",
+            "description": "See QTableView.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qtablewidget"
+                }
+            ]
+        },
+        {
+            "name": "QTextEdit",
+            "description": "Supports the box model. \n\n The color and background of selected text is styled using selection-color and selection-background-color respectively. \n\n The color of the placeholder text can be set using the placeholder-text-color property. \n\n See QAbsractScrollArea to style scrollable backgrounds.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qtextedit"
+                }
+            ]
+        },
+        {
+            "name": "QTimeEdit",
+            "description": "See QSpinBox.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qtimeedit"
+                }
+            ]
+        },
+        {
+            "name": "QToolBar",
+            "description": "Supports the box model. \n\n The :top, :left, :right, :bottom pseudo states depending on the area in which the tool bar is grouped. \n\n The :first, :last, :middle, :only-one pseudo states indicator the position of the tool bar within a line group (See QStyleOptionToolBar::positionWithinLine). \n\n The separator of a QToolBar is styled using the ::separator subcontrol. \n\n The handle (to move the toolbar) is styled using the ::handle subcontrol. \n\n See Customizing QToolBar for an example.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qtoolbar"
+                }
+            ]
+        },
+        {
+            "name": "QToolButton",
+            "description": "Supports the box model. \n\n If the QToolButton has a menu, is ::menu-indicator subcontrol can be used to style the indicator. By default, the menu-indicator is positioned at the bottom right of the Padding rectangle of the widget. \n\n If the QToolButton is in QToolButton::MenuButtonPopup mode, the ::menu-button subcontrol is used to draw the menu button. ::menu-arrow subcontrol is used to draw the menu arrow inside the menu-button. By default, it is positioned in the center of the Contents rectangle of the menu-button subcontrol. \n\n When the QToolButton displays arrows, the ::up-arrow, ::down-arrow, ::left-arrow and ::right-arrow subcontrols are used. \n\nWarning: If you only set a background-color on a QToolButton, the background will not appear unless you set the border property to some value. This is because, by default, the QToolButton draws a native border which completely overlaps the background-color. For example,\n\nQToolButton { background-color: red; border: none; }\nSee Customizing QToolButton for an example.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qtoolbutton"
+                }
+            ]
+        },
+        {
+            "name": "QToolBox",
+            "description": "Supports the box model. \n\n The individual tabs can by styled using the ::tab subcontrol. The tabs support the :only-one, :first, :last, :middle, :previous-selected, :next-selected, :selected pseudo states.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qtoolbox"
+                }
+            ]
+        },
+        {
+            "name": "QToolTip",
+            "description": "Supports the box model. The opacity property controls the opacity of the tooltip. \n\n See Customizing QFrame for an example (a QToolTip is a QFrame).",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qtooltip"
+                }
+            ]
+        },
+        {
+            "name": "QTreeView",
+            "description": "Supports the box model. When alternating row colors is enabled, the alternating colors can be styled using the alternate-background-color property. \n\n The color and background of the selected item is styled using selection-color and selection-background-color respectively. \n\n The selection behavior is controlled by the show-decoration-selected property. \n\n The branches of the tree view can be styled using the ::branch subcontrol. The ::branch Sub-control supports the :open, :closed, :has-sibling and :has-children pseudo states. \n\n Use the ::item subcontrol for more fine grained control over the items in the QTreeView. \n\n See QAbsractScrollArea to style scrollable backgrounds. \n\n See Customizing QTreeView for an example to style the branches.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qtreeview"
+                }
+            ]
+        },
+        {
+            "name": "QTreeWidget",
+            "description": "See QTreeView.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qtreewidget"
+                }
+            ]
+        },
+        {
+            "name": "QWidget",
+            "description": "Supports only the background, background-clip and background-origin properties. \n\n If you subclass from QWidget, you need to provide a paintEvent for your custom QWidget as below:void CustomWidget::paintEvent(QPaintEvent *)\n{\n    QStyleOption opt;\n    opt.initFrom(this);\n    QPainter p(this);\n    style()->drawPrimitive(QStyle::PE_Widget, &opt, &p, this);\n}\nThe above code is a no-operation if there is no stylesheet set.\n\nWarning: Make sure you define the Q_OBJECT macro for your custom widget.",
+            "references": [
+                {
+                    "name": "Qt Document Reference",
+                    "url": "https://doc.qt.io/qt-6/qwidget"
+                }
+            ]
+        }
+    ]
+}

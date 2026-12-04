@@ -1,0 +1,35 @@
+import Context from '../../../../android/content/Context';
+import Rect from '../../../../android/graphics/Rect';
+import LinearLayout from '../../../../android/widget/LinearLayout';
+import MenuItemImpl from '../../../../androidx/appcompat/view/menu/MenuItemImpl';
+import CharSequence from '../../../../java/lang/CharSequence';
+import LayoutInflater from '../../../../android/view/LayoutInflater';
+import ImageView from '../../../../android/widget/ImageView';
+import RadioButton from '../../../../android/widget/RadioButton';
+import SelectionBoundsAdjuster from '../../../../android/widget/AbsListView/SelectionBoundsAdjuster';
+import Drawable from '../../../../android/graphics/drawable/Drawable';
+import ItemView from '../../../../androidx/appcompat/view/menu/MenuView/ItemView';
+import TextView from '../../../../android/widget/TextView';
+import AttributeSet from '../../../../android/util/AttributeSet';
+import CheckBox from '../../../../android/widget/CheckBox';
+import View from '../../../../android/view/View';
+import Class from '../../../../java/lang/Class';
+export default class ListMenuItemView extends LinearLayout implements ItemView, SelectionBoundsAdjuster {
+    public static class: Class<ListMenuItemView>;
+    public constructor(param0: Context, param1: AttributeSet);
+    public constructor(param0: Context, param1: AttributeSet, param2: number);
+    public initialize(param0: MenuItemImpl, param1: number): void;
+    public setIcon(param0: Drawable): void;
+    protected onFinishInflate(): void;
+    public showsIcon(): boolean;
+    public setChecked(param0: boolean): void;
+    public adjustListItemSelectionBounds(param0: Rect): void;
+    protected onMeasure(param0: number, param1: number): void;
+    public prefersCondensedTitle(): boolean;
+    public setTitle(param0: CharSequence): void;
+    public getItemData(): MenuItemImpl;
+    public setForceShowIcon(param0: boolean): void;
+    public setShortcut(param0: boolean, param1: string): void;
+    public setGroupDividerEnabled(param0: boolean): void;
+    public setCheckable(param0: boolean): void;
+}

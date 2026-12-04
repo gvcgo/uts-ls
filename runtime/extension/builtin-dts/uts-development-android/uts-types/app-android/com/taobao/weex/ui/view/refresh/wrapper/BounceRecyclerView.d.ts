@@ -1,0 +1,33 @@
+import Context from '../../../../../../../android/content/Context';
+import ListComponentView from '../../../../../../../com/taobao/weex/ui/component/list/ListComponentView';
+import WXCell from '../../../../../../../com/taobao/weex/ui/component/list/WXCell';
+import StickyHeaderHelper from '../../../../../../../com/taobao/weex/ui/component/list/StickyHeaderHelper';
+import WXRecyclerView from '../../../../../../../com/taobao/weex/ui/view/listview/WXRecyclerView';
+import WXGestureObservable from '../../../../../../../com/taobao/weex/ui/view/gesture/WXGestureObservable';
+import WXGesture from '../../../../../../../com/taobao/weex/ui/view/gesture/WXGesture';
+import RecyclerViewBaseAdapter from '../../../../../../../com/taobao/weex/ui/view/listview/adapter/RecyclerViewBaseAdapter';
+import BaseBounceView from '../../../../../../../com/taobao/weex/ui/view/refresh/wrapper/BaseBounceView';
+import MotionEvent from '../../../../../../../android/view/MotionEvent';
+import View from '../../../../../../../android/view/View';
+import Class from '../../../../../../../java/lang/Class';
+export default class BounceRecyclerView extends BaseBounceView implements ListComponentView, WXGestureObservable {
+    public static class: Class<BounceRecyclerView>;
+    public static DEFAULT_COLUMN_GAP: number;
+    public static DEFAULT_COLUMN_COUNT: number;
+    public constructor(param0: Context, param1: number, param2: number, param3: number, param4: number);
+    public constructor(param0: Context, param1: number, param2: number);
+    public notifyStickyShow(param0: WXCell): void;
+    public setInnerView(param0: Context): View;
+    public onLoadmoreComplete(): void;
+    public getGestureListener(): WXGesture;
+    public getStickyHeaderHelper(): StickyHeaderHelper;
+    public getInnerView(): WXRecyclerView;
+    public registerGestureListener(param0: WXGesture): void;
+    public getRecyclerViewBaseAdapter(): RecyclerViewBaseAdapter<any>;
+    public onRefreshingComplete(): void;
+    public setRecyclerViewBaseAdapter(param0: RecyclerViewBaseAdapter<any>): void;
+    public updateStickyView(param0: number): void;
+    public notifyStickyRemove(param0: WXCell): void;
+    public setInnerView(param0: Context): WXRecyclerView;
+    public dispatchTouchEvent(param0: MotionEvent): boolean;
+}

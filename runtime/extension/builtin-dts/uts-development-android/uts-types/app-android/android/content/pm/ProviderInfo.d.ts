@@ -1,0 +1,30 @@
+import Parcelable from '../../../android/os/Parcelable';
+import Creator from '../../../android/os/Parcelable/Creator';
+import ComponentInfo from '../../../android/content/pm/ComponentInfo';
+import Parcel from '../../../android/os/Parcel';
+import PathPermission from '../../../android/content/pm/PathPermission';
+import PatternMatcher from '../../../android/os/PatternMatcher';
+import Class from '../../../java/lang/Class';
+import Printer from '../../../android/util/Printer';
+export default class ProviderInfo extends ComponentInfo implements Parcelable {
+    public static class: Class<ProviderInfo>;
+    public initOrder: number;
+    public multiprocess: boolean;
+    public isSyncable: boolean;
+    public authority: string;
+    public uriPermissionPatterns: PatternMatcher[];
+    public pathPermissions: PathPermission[];
+    public flags: number;
+    public readPermission: string;
+    public writePermission: string;
+    public grantUriPermissions: boolean;
+    public forceUriPermissions: boolean;
+    public static CREATOR: Creator<any>;
+    public static FLAG_SINGLE_USER: number;
+    public constructor(param0: ProviderInfo);
+    public constructor();
+    public toString(): string;
+    public describeContents(): number;
+    public dump(param0: Printer, param1: string): void;
+    public writeToParcel(param0: Parcel, param1: number): void;
+}

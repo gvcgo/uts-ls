@@ -1,0 +1,35 @@
+import Context from '../../../android/content/Context';
+import Bitmap from '../../../android/graphics/Bitmap';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+import Resources from '../../../android/content/res/Resources';
+export default class PointerIconCompat {
+    public static class: Class<PointerIconCompat>;
+    public static TYPE_HELP: number;
+    public static TYPE_VERTICAL_DOUBLE_ARROW: number;
+    public static TYPE_TOP_LEFT_DIAGONAL_DOUBLE_ARROW: number;
+    public static TYPE_GRABBING: number;
+    public static TYPE_GRAB: number;
+    public static TYPE_NO_DROP: number;
+    public static TYPE_CROSSHAIR: number;
+    public static TYPE_DEFAULT: number;
+    public static TYPE_WAIT: number;
+    public static TYPE_CELL: number;
+    public static TYPE_TOP_RIGHT_DIAGONAL_DOUBLE_ARROW: number;
+    public static TYPE_ZOOM_IN: number;
+    public static TYPE_CONTEXT_MENU: number;
+    public static TYPE_ALL_SCROLL: number;
+    public static TYPE_NULL: number;
+    public static TYPE_ARROW: number;
+    public static TYPE_TEXT: number;
+    public static TYPE_ALIAS: number;
+    public static TYPE_VERTICAL_TEXT: number;
+    public static TYPE_ZOOM_OUT: number;
+    public static TYPE_HORIZONTAL_DOUBLE_ARROW: number;
+    public static TYPE_HAND: number;
+    public static TYPE_COPY: number;
+    public getPointerIcon(): Object;
+    public static create(param0: Bitmap, param1: number, param2: number): PointerIconCompat;
+    public static getSystemIcon(param0: Context, param1: number): PointerIconCompat;
+    public static load(param0: Resources, param1: number): PointerIconCompat;
+}

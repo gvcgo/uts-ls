@@ -1,0 +1,30 @@
+import Context from '../../android/content/Context';
+import SimpleOnScaleGestureListener from '../../android/view/ScaleGestureDetector/SimpleOnScaleGestureListener';
+import OnScaleGestureListener from '../../android/view/ScaleGestureDetector/OnScaleGestureListener';
+import MotionEvent from '../../android/view/MotionEvent';
+import Handler from '../../android/os/Handler';
+import Class from '../../java/lang/Class';
+export default class ScaleGestureDetector {
+    public static class: Class<ScaleGestureDetector>;
+    static SimpleOnScaleGestureListener: typeof SimpleOnScaleGestureListener;
+    static OnScaleGestureListener: typeof OnScaleGestureListener;
+    public constructor(param0: Context, param1: OnScaleGestureListener, param2: Handler);
+    public constructor(param0: Context, param1: OnScaleGestureListener);
+    public getScaleFactor(): number;
+    public isQuickScaleEnabled(): boolean;
+    public isInProgress(): boolean;
+    public getFocusX(): number;
+    public getTimeDelta(): number;
+    public getCurrentSpanY(): number;
+    public getPreviousSpan(): number;
+    public getPreviousSpanY(): number;
+    public getCurrentSpan(): number;
+    public getCurrentSpanX(): number;
+    public getPreviousSpanX(): number;
+    public getEventTime(): number;
+    public getFocusY(): number;
+    public setQuickScaleEnabled(param0: boolean): void;
+    public setStylusScaleEnabled(param0: boolean): void;
+    public onTouchEvent(param0: MotionEvent): boolean;
+    public isStylusScaleEnabled(): boolean;
+}

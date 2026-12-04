@@ -1,0 +1,32 @@
+import Class from '../../java/lang/Class';
+export default class MtpEvent {
+    public static class: Class<MtpEvent>;
+    public static EVENT_REQUEST_OBJECT_TRANSFER: number;
+    public static EVENT_OBJECT_REFERENCES_CHANGED: number;
+    public static EVENT_DEVICE_PROP_CHANGED: number;
+    public static EVENT_OBJECT_ADDED: number;
+    public static EVENT_OBJECT_PROP_CHANGED: number;
+    public static EVENT_OBJECT_REMOVED: number;
+    public static EVENT_OBJECT_INFO_CHANGED: number;
+    public static EVENT_OBJECT_PROP_DESC_CHANGED: number;
+    public static EVENT_CAPTURE_COMPLETE: number;
+    public static EVENT_DEVICE_RESET: number;
+    public static EVENT_UNREPORTED_STATUS: number;
+    public static EVENT_STORE_ADDED: number;
+    public static EVENT_STORAGE_INFO_CHANGED: number;
+    public static EVENT_CANCEL_TRANSACTION: number;
+    public static EVENT_UNDEFINED: number;
+    public static EVENT_DEVICE_INFO_CHANGED: number;
+    public static EVENT_STORE_REMOVED: number;
+    public static EVENT_STORE_FULL: number;
+    public getTransactionId(): number;
+    public getParameter1(): number;
+    public getEventCode(): number;
+    public getStorageId(): number;
+    public getDevicePropCode(): number;
+    public getObjectPropCode(): number;
+    public getParameter3(): number;
+    public getObjectFormatCode(): number;
+    public getParameter2(): number;
+    public getObjectHandle(): number;
+}

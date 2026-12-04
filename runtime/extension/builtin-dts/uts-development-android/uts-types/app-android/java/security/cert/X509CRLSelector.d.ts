@@ -1,0 +1,31 @@
+import X509Certificate from '../../../java/security/cert/X509Certificate';
+import X500Principal from '../../../javax/security/auth/x500/X500Principal';
+import Date from '../../../java/util/Date';
+import Collection from '../../../java/util/Collection';
+import CRLSelector from '../../../java/security/cert/CRLSelector';
+import BigInteger from '../../../java/math/BigInteger';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+import CRL from '../../../java/security/cert/CRL';
+export default class X509CRLSelector implements CRLSelector {
+    public static class: Class<X509CRLSelector>;
+    public constructor();
+    public getCertificateChecking(): X509Certificate;
+    public toString(): string;
+    public setIssuers(param0: Collection<any>): void;
+    public setCertificateChecking(param0: X509Certificate): void;
+    public getIssuers(): Collection<any>;
+    public addIssuer(param0: X500Principal): void;
+    public setMinCRLNumber(param0: BigInteger): void;
+    public addIssuerName(param0: string): void;
+    public getMinCRL(): BigInteger;
+    public setIssuerNames(param0: Collection<any>): void;
+    public match(param0: CRL): boolean;
+    public setMaxCRLNumber(param0: BigInteger): void;
+    public clone(): Object;
+    public addIssuerName(param0: number[]): void;
+    public getIssuerNames(): Collection<any>;
+    public getMaxCRL(): BigInteger;
+    public setDateAndTime(param0: Date): void;
+    public getDateAndTime(): Date;
+}

@@ -1,0 +1,38 @@
+import X509Certificate from '../../../../../java/security/cert/X509Certificate';
+import Parcelable from '../../../../../android/os/Parcelable';
+import Creator from '../../../../../android/os/Parcelable/Creator';
+import CertificateCredential from '../../../../../android/net/wifi/hotspot2/pps/Credential/CertificateCredential';
+import Parcel from '../../../../../android/os/Parcel';
+import UserCredential from '../../../../../android/net/wifi/hotspot2/pps/Credential/UserCredential';
+import SimCredential from '../../../../../android/net/wifi/hotspot2/pps/Credential/SimCredential';
+import PrivateKey from '../../../../../java/security/PrivateKey';
+import Object from '../../../../../java/lang/Object';
+import Class from '../../../../../java/lang/Class';
+export default class Credential implements Parcelable {
+    public static class: Class<Credential>;
+    public static CREATOR: Creator<any>;
+    static UserCredential: typeof UserCredential;
+    static SimCredential: typeof SimCredential;
+    static CertificateCredential: typeof CertificateCredential;
+    public constructor(param0: Credential);
+    public constructor();
+    public toString(): string;
+    public setSimCredential(param0: SimCredential): void;
+    public getCaCertificate(): X509Certificate;
+    public setCertCredential(param0: CertificateCredential): void;
+    public getSimCredential(): SimCredential;
+    public setRealm(param0: string): void;
+    public getRealm(): string;
+    public setClientCertificateChain(param0: X509Certificate[]): void;
+    public hashCode(): number;
+    public getClientCertificateChain(): X509Certificate[];
+    public setCaCertificate(param0: X509Certificate): void;
+    public getUserCredential(): UserCredential;
+    public equals(param0: Object): boolean;
+    public describeContents(): number;
+    public getClientPrivateKey(): PrivateKey;
+    public setUserCredential(param0: UserCredential): void;
+    public writeToParcel(param0: Parcel, param1: number): void;
+    public getCertCredential(): CertificateCredential;
+    public setClientPrivateKey(param0: PrivateKey): void;
+}

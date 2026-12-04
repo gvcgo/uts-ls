@@ -1,0 +1,33 @@
+/**
+ * Constants that indicate a type of weather.
+ */
+export enum HKWeatherCondition{
+    none,
+    clear,
+    fair,
+    partlyCloudy,
+    mostlyCloudy,
+    cloudy,
+    foggy,
+    haze,
+    windy,
+    blustery,
+    smoky,
+    dust,
+    snow,
+    hail,
+    sleet,
+    freezingDrizzle,
+    freezingRain,
+    mixedRainAndHail,
+    mixedRainAndSnow,
+    mixedRainAndSleet,
+    mixedSnowAndSleet,
+    drizzle,
+    scatteredShowers,
+    showers,
+    thunderstorms,
+    tropicalStorm,
+    hurricane,
+    tornado,
+}

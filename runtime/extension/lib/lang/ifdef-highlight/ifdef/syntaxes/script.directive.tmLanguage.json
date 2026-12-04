@@ -1,0 +1,100 @@
+{
+    "name": "Comment With Directive",
+    "scopeName": "script.directive-comment.injection",
+    "injectionSelector": "L:comment.line.double-slash.js,L:comment.line.double-slash.ts",
+    "patterns": [
+        {
+            "include": "#directive-pattern"
+        }
+    ],
+    "repository": {
+        "directive-pattern": {
+            "patterns": [
+                {
+                    "include": "#block-comment-directive"
+                },
+                {
+                    "include": "#line-comment-directive"
+                }
+            ]
+        },
+        "block-comment-directive": {
+            "match": "(#ifndef|#ifdef|#else|#elif|#endif)\\s*([^*]*(?:\\*(?!/)[^*]*)*)",
+            "captures": {
+                "1": {
+                    "name": "keyword.control.conditional.key.hxDirective.comment"
+                },
+                "2": {
+                    "patterns": [
+                        {
+                            "include": "#directive-content"
+                        }
+                    ]
+                }
+            }
+        },
+        "line-comment-directive": {
+            "match": "(#ifndef|#ifdef|#else|#elif|#endif)\\s*(.*)$",
+            "captures": {
+                "1": {
+                    "name": "keyword.control.conditional.key.hxDirective.comment"
+                },
+                "2": {
+                    "patterns": [
+                        {
+                            "include": "#directive-content"
+                        }
+                    ]
+                }
+            }
+        },
+        "directive-content": {
+            "patterns": [
+                {
+                    "include": "#uniappxVersion"
+                },
+                {
+                    "include": "#keywords"
+                },
+                {
+                    "include": "#operators"
+                },
+                {
+                    "include": "#expression-operators"
+                }
+            ]
+        },
+        "operators": {
+            "match": "(\\|\\|)",
+            "name": "keyword.control.conditional.key.hxDirective.comment"
+        },
+        "uniappxVersion": {
+            "match": "([0-9.]+\\+?)",
+            "name": "constant.numeric.decimal.hxDirective.comment"
+        },
+        "keywords": {
+            "match": "(MP-KUAISHOU|MP-HARMONY|MP-TOUTIAO|MP-ALIPAY|MP-WEIXIN|MP-BAIDU|MP-LARK|MP-360|MP-XHS|MP-JD|MP-QQ|MP|VUE2|VUE3|APP-PLUS-NVUE|APP-HARMONY|APP-ANDROID|APP-PLUS|APP-NVUE|APP-VUE|APP-IOS|APP|H5|WEB|QUICKAPP-WEBVIEW-HUAWEI|QUICKAPP-WEBVIEW-UNION|QUICKAPP-WEBVIEW|UNI-APP-X|uniVersion)",
+            "name": "variable.other.conditional.value.hxDirective.comment"
+        },
+        "expression-operators": {
+            "patterns": [
+                {
+                    "name": "keyword.operator.relational.hxDirective.comment",
+                    "match": "<=|>=|<>|<|>"
+                },
+                {
+                    "name": "keyword.operator.logical.hxDirective.comment",
+                    "match": "\\!|&&|\\|\\||\\?\\?"
+                },
+                {
+                    "name": "keyword.operator.logical.hxDirective.comment",
+                    "match": "===|!==|==|!="
+                },
+                {
+                    "name": "keyword.operator.logical.hxDirective.comment",
+                    "match": "\\&|~|\\^|\\|"
+                }
+            ]
+        }
+    }
+}

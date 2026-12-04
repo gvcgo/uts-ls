@@ -1,0 +1,30 @@
+import Enumeration from '../../java/util/Enumeration';
+import InetAddress from '../../java/net/InetAddress';
+import List from '../../java/util/List';
+import Object from '../../java/lang/Object';
+import Class from '../../java/lang/Class';
+export default class NetworkInterface {
+    public static class: Class<NetworkInterface>;
+    public constructor();
+    public toString(): string;
+    public isUp(): boolean;
+    public getParent(): NetworkInterface;
+    public equals(param0: Object): boolean;
+    public getHardwareAddress(): number[];
+    public getName(): string;
+    public supportsMulticast(): boolean;
+    public isVirtual(): boolean;
+    public getInterfaceAddresses(): List<any>;
+    public getDisplayName(): string;
+    public getInetAddresses(): Enumeration<any>;
+    public getIndex(): number;
+    public isPointToPoint(): boolean;
+    public getSubInterfaces(): Enumeration<any>;
+    public isLoopback(): boolean;
+    public getMTU(): number;
+    public hashCode(): number;
+    public static getNetworkInterfaces(): Enumeration<any>;
+    public static getByName(param0: string): NetworkInterface;
+    public static getByInetAddress(param0: InetAddress): NetworkInterface;
+    public static getByIndex(param0: number): NetworkInterface;
+}

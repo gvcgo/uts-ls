@@ -1,0 +1,15 @@
+export enum MTRContentLauncherParameter{
+    actor,
+    channel,
+    character,
+    director,
+    event,
+    franchise,
+    genre,
+    league,
+    popularity,
+    provider,
+    sport,
+    sportsTeam,
+    type,
+}

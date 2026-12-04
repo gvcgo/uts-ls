@@ -1,0 +1,31 @@
+import Context from '../../android/content/Context';
+import Callback from '../../android/widget/Toast/Callback';
+import CharSequence from '../../java/lang/CharSequence';
+import View from '../../android/view/View';
+import Class from '../../java/lang/Class';
+export default class Toast {
+    public static class: Class<Toast>;
+    public static LENGTH_LONG: number;
+    public static LENGTH_SHORT: number;
+    static Callback: typeof Callback;
+    public constructor(param0: Context);
+    public getView(): View;
+    public setGravity(param0: number, param1: number, param2: number): void;
+    public getYOffset(): number;
+    public getDuration(): number;
+    public getHorizontalMargin(): number;
+    public setText(param0: number): void;
+    public setText(param0: CharSequence): void;
+    public setView(param0: View): void;
+    public setDuration(param0: number): void;
+    public setMargin(param0: number, param1: number): void;
+    public removeCallback(param0: Callback): void;
+    public getGravity(): number;
+    public getVerticalMargin(): number;
+    public cancel(): void;
+    public getXOffset(): number;
+    public show(): void;
+    public addCallback(param0: Callback): void;
+    public static makeText(param0: Context, param1: CharSequence, param2: number): Toast;
+    public static makeText(param0: Context, param1: number, param2: number): Toast;
+}

@@ -1,0 +1,34 @@
+import SerializeFilter from '../../../../../com/alibaba/fastjson/serializer/SerializeFilter';
+import FastJsonConfig from '../../../../../com/alibaba/fastjson/support/config/FastJsonConfig';
+import { SerializerFeature } from '../../../../../com/alibaba/fastjson/serializer/SerializerFeature';
+import Charset from '../../../../../java/nio/charset/Charset';
+import Type from '../../../../../java/lang/reflect/Type';
+import Object from '../../../../../java/lang/Object';
+import Class from '../../../../../java/lang/Class';
+export default class FastJsonHttpMessageConverter extends org.springframework.http.converter.AbstractHttpMessageConverter implements org.springframework.http.converter.GenericHttpMessageConverter {
+    public static class: Class<FastJsonHttpMessageConverter>;
+    protected dateFormat: string;
+    protected features: SerializerFeature[];
+    protected filters: SerializeFilter[];
+    public static APPLICATION_JAVASCRIPT: org.springframework.http.MediaType;
+    public constructor();
+    public addSerializeFilter(param0: SerializeFilter): void;
+    public setDateFormat(param0: string): void;
+    public getFastJsonConfig(): FastJsonConfig;
+    protected supports(param0: Class<any>): boolean;
+    public getDateFormat(): string;
+    public getFilters(): SerializeFilter[];
+    public setCharset(param0: Charset): void;
+    public canWrite(param0: Type, param1: Class<any>, param2: org.springframework.http.MediaType): boolean;
+    public setFastJsonConfig(param0: FastJsonConfig): void;
+    public canRead(param0: Type, param1: Class<any>, param2: org.springframework.http.MediaType): boolean;
+    public getFeatures(): SerializerFeature[];
+    public read(param0: Type, param1: Class<any>, param2: org.springframework.http.HttpInputMessage): Object;
+    protected getType(param0: Type, param1: Class<any>): Type;
+    protected readInternal(param0: Class<any>, param1: org.springframework.http.HttpInputMessage): Object;
+    public setFeatures(param0: SerializerFeature[]): void;
+    public write(param0: Object, param1: Type, param2: org.springframework.http.MediaType, param3: org.springframework.http.HttpOutputMessage): void;
+    public setFilters(param0: SerializeFilter[]): void;
+    protected writeInternal(param0: Object, param1: org.springframework.http.HttpOutputMessage): void;
+    public getCharset(): Charset;
+}

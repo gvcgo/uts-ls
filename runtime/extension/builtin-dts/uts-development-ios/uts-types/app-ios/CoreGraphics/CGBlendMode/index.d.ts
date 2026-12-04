@@ -1,0 +1,33 @@
+/**
+ * Compositing operations for images.
+ */
+export enum CGBlendMode{
+    normal,
+    multiply,
+    screen,
+    overlay,
+    darken,
+    lighten,
+    colorDodge,
+    colorBurn,
+    softLight,
+    hardLight,
+    difference,
+    exclusion,
+    hue,
+    saturation,
+    color,
+    luminosity,
+    clear,
+    copy,
+    sourceIn,
+    sourceOut,
+    sourceAtop,
+    destinationOver,
+    destinationIn,
+    destinationOut,
+    destinationAtop,
+    xor,
+    plusDarker,
+    plusLighter,
+}

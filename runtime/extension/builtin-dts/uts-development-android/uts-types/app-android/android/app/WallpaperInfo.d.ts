@@ -1,0 +1,37 @@
+import Context from '../../android/content/Context';
+import Parcelable from '../../android/os/Parcelable';
+import CharSequence from '../../java/lang/CharSequence';
+import PackageManager from '../../android/content/pm/PackageManager';
+import ComponentName from '../../android/content/ComponentName';
+import Uri from '../../android/net/Uri';
+import Creator from '../../android/os/Parcelable/Creator';
+import Drawable from '../../android/graphics/drawable/Drawable';
+import Parcel from '../../android/os/Parcel';
+import ResolveInfo from '../../android/content/pm/ResolveInfo';
+import ServiceInfo from '../../android/content/pm/ServiceInfo';
+import Class from '../../java/lang/Class';
+import Printer from '../../android/util/Printer';
+export default class WallpaperInfo implements Parcelable {
+    public static class: Class<WallpaperInfo>;
+    public static CREATOR: Creator<any>;
+    public constructor(param0: Context, param1: ResolveInfo);
+    public toString(): string;
+    public loadContextDescription(param0: PackageManager): CharSequence;
+    public getComponent(): ComponentName;
+    public getServiceInfo(): ServiceInfo;
+    public loadLabel(param0: PackageManager): CharSequence;
+    public getServiceName(): string;
+    public loadContextUri(param0: PackageManager): Uri;
+    public getShowMetadataInPreview(): boolean;
+    public describeContents(): number;
+    public dump(param0: Printer, param1: string): void;
+    public getSettingsSliceUri(): Uri;
+    public writeToParcel(param0: Parcel, param1: number): void;
+    public loadThumbnail(param0: PackageManager): Drawable;
+    public getSettingsActivity(): string;
+    public loadAuthor(param0: PackageManager): CharSequence;
+    public supportsMultipleDisplays(): boolean;
+    public loadDescription(param0: PackageManager): CharSequence;
+    public getPackageName(): string;
+    public loadIcon(param0: PackageManager): Drawable;
+}

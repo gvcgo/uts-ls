@@ -1,0 +1,34 @@
+import OnParameterChangeListener from '../../../android/media/audiofx/Equalizer/OnParameterChangeListener';
+import AudioEffect from '../../../android/media/audiofx/AudioEffect';
+import Class from '../../../java/lang/Class';
+import Settings from '../../../android/media/audiofx/Equalizer/Settings';
+export default class Equalizer extends AudioEffect {
+    public static class: Class<Equalizer>;
+    public static PARAM_BAND_LEVEL: number;
+    public static PARAM_GET_PRESET_NAME: number;
+    public static PARAM_GET_NUM_OF_PRESETS: number;
+    public static PARAM_LEVEL_RANGE: number;
+    public static PARAM_GET_BAND: number;
+    public static PARAM_CENTER_FREQ: number;
+    public static PARAM_CURRENT_PRESET: number;
+    public static PARAM_BAND_FREQ_RANGE: number;
+    public static PARAM_STRING_SIZE_MAX: number;
+    public static PARAM_NUM_BANDS: number;
+    static OnParameterChangeListener: typeof OnParameterChangeListener;
+    static Settings: typeof Settings;
+    public constructor(param0: number, param1: number);
+    public getPresetName(param0: number): string;
+    public setProperties(param0: Settings): void;
+    public setParameterListener(param0: OnParameterChangeListener): void;
+    public getBandFreqRange(param0: number): number[];
+    public getNumberOfPresets(): number;
+    public getCurrentPreset(): number;
+    public getBand(param0: number): number;
+    public getProperties(): Settings;
+    public getBandLevelRange(): number[];
+    public getNumberOfBands(): number;
+    public usePreset(param0: number): void;
+    public setBandLevel(param0: number, param1: number): void;
+    public getBandLevel(param0: number): number;
+    public getCenterFreq(param0: number): number;
+}

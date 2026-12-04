@@ -1,0 +1,31 @@
+import SSLParameters from '../../../javax/net/ssl/SSLParameters';
+import TrustManager from '../../../javax/net/ssl/TrustManager';
+import SSLServerSocketFactory from '../../../javax/net/ssl/SSLServerSocketFactory';
+import KeyManager from '../../../javax/net/ssl/KeyManager';
+import Provider from '../../../java/security/Provider';
+import SSLSocketFactory from '../../../javax/net/ssl/SSLSocketFactory';
+import SSLEngine from '../../../javax/net/ssl/SSLEngine';
+import SecureRandom from '../../../java/security/SecureRandom';
+import SSLContextSpi from '../../../javax/net/ssl/SSLContextSpi';
+import Class from '../../../java/lang/Class';
+import SSLSessionContext from '../../../javax/net/ssl/SSLSessionContext';
+export default class SSLContext {
+    public static class: Class<SSLContext>;
+    protected constructor(param0: SSLContextSpi, param1: Provider, param2: string);
+    public getProvider(): Provider;
+    public getClientSessionContext(): SSLSessionContext;
+    public getDefaultSSLParameters(): SSLParameters;
+    public getServerSessionContext(): SSLSessionContext;
+    public getSocketFactory(): SSLSocketFactory;
+    public createSSLEngine(): SSLEngine;
+    public getSupportedSSLParameters(): SSLParameters;
+    public createSSLEngine(param0: string, param1: number): SSLEngine;
+    public init(param0: KeyManager[], param1: TrustManager[], param2: SecureRandom): void;
+    public getServerSocketFactory(): SSLServerSocketFactory;
+    public getProtocol(): string;
+    public static getInstance(param0: string, param1: string): SSLContext;
+    public static getDefault(): SSLContext;
+    public static getInstance(param0: string): SSLContext;
+    public static setDefault(param0: SSLContext): void;
+    public static getInstance(param0: string, param1: Provider): SSLContext;
+}

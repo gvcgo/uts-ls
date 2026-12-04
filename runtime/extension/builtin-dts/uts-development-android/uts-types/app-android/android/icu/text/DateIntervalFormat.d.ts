@@ -1,0 +1,38 @@
+import UFormat from '../../../android/icu/text/UFormat';
+import TimeZone from '../../../android/icu/util/TimeZone';
+import ParsePosition from '../../../java/text/ParsePosition';
+import DateFormat from '../../../android/icu/text/DateFormat';
+import FormattedDateInterval from '../../../android/icu/text/DateIntervalFormat/FormattedDateInterval';
+import ULocale from '../../../android/icu/util/ULocale';
+import FieldPosition from '../../../java/text/FieldPosition';
+import Locale from '../../../java/util/Locale';
+import StringBuffer from '../../../java/lang/StringBuffer';
+import DateInterval from '../../../android/icu/util/DateInterval';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+import Calendar from '../../../android/icu/util/Calendar';
+import DateIntervalInfo from '../../../android/icu/text/DateIntervalInfo';
+export default class DateIntervalFormat extends UFormat {
+    public static class: Class<DateIntervalFormat>;
+    static FormattedDateInterval: typeof FormattedDateInterval;
+    public constructor();
+    public setDateIntervalInfo(param0: DateIntervalInfo): void;
+    public parseObject(param0: string, param1: ParsePosition): Object;
+    public getDateIntervalInfo(): DateIntervalInfo;
+    public format(param0: Calendar, param1: Calendar, param2: StringBuffer, param3: FieldPosition): StringBuffer;
+    public format(param0: DateInterval, param1: StringBuffer, param2: FieldPosition): StringBuffer;
+    public parseObject(param0: string): Object;
+    public formatToValue(param0: DateInterval): FormattedDateInterval;
+    public getTimeZone(): TimeZone;
+    public getDateFormat(): DateFormat;
+    public clone(): Object;
+    public setTimeZone(param0: TimeZone): void;
+    public format(param0: Object, param1: StringBuffer, param2: FieldPosition): StringBuffer;
+    public formatToValue(param0: Calendar, param1: Calendar): FormattedDateInterval;
+    public static getInstance(param0: string, param1: Locale, param2: DateIntervalInfo): DateIntervalFormat;
+    public static getInstance(param0: string): DateIntervalFormat;
+    public static getInstance(param0: string, param1: ULocale, param2: DateIntervalInfo): DateIntervalFormat;
+    public static getInstance(param0: string, param1: Locale): DateIntervalFormat;
+    public static getInstance(param0: string, param1: DateIntervalInfo): DateIntervalFormat;
+    public static getInstance(param0: string, param1: ULocale): DateIntervalFormat;
+}

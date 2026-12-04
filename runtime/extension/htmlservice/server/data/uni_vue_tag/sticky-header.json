@@ -1,0 +1,186 @@
+{
+  "name": "sticky-header",
+  "type": "UniStickyHeaderElement",
+  "nativeView": {
+    "android": {
+      "type": "ViewGroup",
+      "url": "https://developer.android.google.cn/reference/android/view/ViewGroup"
+    },
+    "ios": {
+      "type": "UIView",
+      "url": "https://developer.apple.com/documentation/uikit/uiview"
+    }
+  },
+  "description": {
+    "value": "吸顶布局容器 \n\n 注意：暂时仅支持作为list-view、sticky-section的子节点, sticky-header不支持css样式！当一个容器视图设置多个sticky-header时，后一个sticky-header会停靠在前一个sticky-header的末尾处。",
+    "kind": "markdown"
+  },
+  "attributes": [
+    {
+      "name": "padding",
+      "description": {
+        "value": "长度为 4 的数组，按 top、right、bottom、left 顺序指定内边距 ",
+        "kind": "markdown"
+      },
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "x",
+            "unixVer": "3.98"
+          },
+          "ios": {
+            "osVer": "12.0",
+            "uniVer": "x",
+            "unixVer": "4.11"
+          },
+          "harmony": {
+            "osVer": "3.0",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        },
+        "mp": {
+          "weixin": {
+            "skyline": true,
+            "hostVer": "3.0.0+",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "alipay": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        },
+        "web": {
+          "uniVer": "x",
+          "unixVer": "4.02"
+        }
+      },
+      "type": "array<number>",
+      "defaultValue": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "parentTags": [
+    "list-view",
+    "sticky-section"
+  ],
+  "childrenTags": [
+    "*"
+  ],
+  "uniPlatform": {
+    "app": {
+      "android": {
+        "osVer": "5.0",
+        "uniVer": "x",
+        "unixVer": "3.93"
+      },
+      "ios": {
+        "osVer": "12.0",
+        "uniVer": "x",
+        "unixVer": "4.11"
+      },
+      "harmony": {
+        "osVer": "5.0.5",
+        "uniVer": "x",
+        "unixVer": "4.71"
+      }
+    },
+    "web": {
+      "uniVer": "x",
+      "unixVer": "4.02"
+    },
+    "mp": {
+      "weixin": {
+        "skyline": true,
+        "hostVer": "2.29.0+",
+        "uniVer": "x",
+        "unixVer": "x"
+      },
+      "alipay": {
+        "hostVer": "x",
+        "uniVer": "x",
+        "unixVer": "x"
+      },
+      "baidu": {
+        "hostVer": "x",
+        "uniVer": "x",
+        "unixVer": "x"
+      },
+      "toutiao": {
+        "hostVer": "x",
+        "uniVer": "x",
+        "unixVer": "x"
+      },
+      "lark": {
+        "hostVer": "x",
+        "uniVer": "x",
+        "unixVer": "x"
+      },
+      "qq": {
+        "hostVer": "x",
+        "uniVer": "x",
+        "unixVer": "x"
+      },
+      "kuaishou": {
+        "hostVer": "x",
+        "uniVer": "x",
+        "unixVer": "x"
+      },
+      "jd": {
+        "hostVer": "x",
+        "uniVer": "x",
+        "unixVer": "x"
+      }
+    }
+  },
+  "hasGeneralAttrs": true,
+  "hasGeneralEvents": true,
+  "references": [
+    {
+      "type": "uni-app-x",
+      "name": "参见uni-app x相关文档",
+      "url": "https://doc.dcloud.net.cn/uni-app-x/component/sticky.html#sticky-header"
+    },
+    {
+      "name": "微信小程序文档",
+      "url": "https://developers.weixin.qq.com/miniprogram/dev/component/sticky-header.html"
+    }
+  ]
+}

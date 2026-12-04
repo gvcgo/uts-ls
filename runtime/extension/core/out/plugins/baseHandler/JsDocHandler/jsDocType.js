@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.ts=void 0;const tsapi_1=require("../../../tsapi");Object.defineProperty(exports,"ts",{enumerable:!0,get:function(){return tsapi_1.ts}});

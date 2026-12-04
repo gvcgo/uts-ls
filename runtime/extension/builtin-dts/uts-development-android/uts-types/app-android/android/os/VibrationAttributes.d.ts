@@ -1,0 +1,31 @@
+import Parcelable from '../../android/os/Parcelable';
+import Object from '../../java/lang/Object';
+import Creator from '../../android/os/Parcelable/Creator';
+import Class from '../../java/lang/Class';
+import Parcel from '../../android/os/Parcel';
+export default class VibrationAttributes implements Parcelable {
+    public static class: Class<VibrationAttributes>;
+    public static USAGE_ALARM: number;
+    public static USAGE_COMMUNICATION_REQUEST: number;
+    public static USAGE_CLASS_UNKNOWN: number;
+    public static USAGE_RINGTONE: number;
+    public static USAGE_HARDWARE_FEEDBACK: number;
+    public static FLAG_BYPASS_INTERRUPTION_POLICY: number;
+    public static CREATOR: Creator<any>;
+    public static USAGE_CLASS_ALARM: number;
+    public static USAGE_TOUCH: number;
+    public static USAGE_PHYSICAL_EMULATION: number;
+    public static USAGE_CLASS_MASK: number;
+    public static USAGE_NOTIFICATION: number;
+    public static USAGE_UNKNOWN: number;
+    public static USAGE_CLASS_FEEDBACK: number;
+    public getUsageClass(): number;
+    public toString(): string;
+    public isFlagSet(param0: number): boolean;
+    public hashCode(): number;
+    public equals(param0: Object): boolean;
+    public describeContents(): number;
+    public getFlags(): number;
+    public writeToParcel(param0: Parcel, param1: number): void;
+    public getUsage(): number;
+}

@@ -1,0 +1,33 @@
+import InputSource from '../../../org/xml/sax/InputSource';
+import HandlerBase from '../../../org/xml/sax/HandlerBase';
+import File from '../../../java/io/File';
+import Schema from '../../../javax/xml/validation/Schema';
+import DefaultHandler from '../../../org/xml/sax/helpers/DefaultHandler';
+import XMLReader from '../../../org/xml/sax/XMLReader';
+import Parser from '../../../org/xml/sax/Parser';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+import InputStream from '../../../java/io/InputStream';
+export default class SAXParser {
+    public static class: Class<SAXParser>;
+    protected constructor();
+    public parse(param0: File, param1: HandlerBase): void;
+    public getXMLReader(): XMLReader;
+    public parse(param0: string, param1: HandlerBase): void;
+    public parse(param0: InputStream, param1: HandlerBase): void;
+    public parse(param0: InputSource, param1: DefaultHandler): void;
+    public getProperty(param0: string): Object;
+    public parse(param0: InputStream, param1: HandlerBase, param2: string): void;
+    public setProperty(param0: string, param1: Object): void;
+    public parse(param0: InputSource, param1: HandlerBase): void;
+    public isNamespaceAware(): boolean;
+    public parse(param0: File, param1: DefaultHandler): void;
+    public parse(param0: InputStream, param1: DefaultHandler): void;
+    public parse(param0: string, param1: DefaultHandler): void;
+    public reset(): void;
+    public getSchema(): Schema;
+    public isValidating(): boolean;
+    public getParser(): Parser;
+    public parse(param0: InputStream, param1: DefaultHandler, param2: string): void;
+    public isXIncludeAware(): boolean;
+}

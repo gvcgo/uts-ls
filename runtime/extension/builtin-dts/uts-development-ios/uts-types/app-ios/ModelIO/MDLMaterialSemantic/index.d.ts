@@ -1,0 +1,32 @@
+/**
+ * Options for the semantic use of a material property’s value in rendering a particular surface appearance; used by the 
+ property.
+ */
+export enum MDLMaterialSemantic{
+    baseColor,
+    subsurface,
+    metallic,
+    specular,
+    specularExponent,
+    specularTint,
+    roughness,
+    anisotropic,
+    anisotropicRotation,
+    sheen,
+    sheenTint,
+    clearcoat,
+    clearcoatGloss,
+    emission,
+    bump,
+    opacity,
+    interfaceIndexOfRefraction,
+    materialIndexOfRefraction,
+    objectSpaceNormal,
+    tangentSpaceNormal,
+    displacement,
+    displacementScale,
+    ambientOcclusion,
+    ambientOcclusionScale,
+    none,
+    userDefined,
+}

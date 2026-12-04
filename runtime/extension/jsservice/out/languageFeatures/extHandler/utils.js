@@ -1,0 +1,1 @@
+"use strict";function getNewTags(e){let t="";const s=[];return e.forEach((e=>{if("uniPlatform"===e.name){if(!e.text)return;t="string"==typeof e.text?e.text:e.text[0].text}else s.push(e)})),{str:t,newTags:s}}Object.defineProperty(exports,"__esModule",{value:!0}),exports.getNewTags=void 0,exports.getNewTags=getNewTags;

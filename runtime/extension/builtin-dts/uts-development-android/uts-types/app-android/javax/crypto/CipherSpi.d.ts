@@ -1,0 +1,30 @@
+import Key from '../../java/security/Key';
+import SecureRandom from '../../java/security/SecureRandom';
+import Class from '../../java/lang/Class';
+import AlgorithmParameterSpec from '../../java/security/spec/AlgorithmParameterSpec';
+import AlgorithmParameters from '../../java/security/AlgorithmParameters';
+import ByteBuffer from '../../java/nio/ByteBuffer';
+export default class CipherSpi {
+    public static class: Class<CipherSpi>;
+    public constructor();
+    protected engineInit(param0: number, param1: Key, param2: AlgorithmParameters, param3: SecureRandom): void;
+    protected engineSetPadding(param0: string): void;
+    protected engineDoFinal(param0: number[], param1: number, param2: number): number[];
+    protected engineSetMode(param0: string): void;
+    protected engineGetKeySize(param0: Key): number;
+    protected engineUpdateAAD(param0: ByteBuffer): void;
+    protected engineUpdateAAD(param0: number[], param1: number, param2: number): void;
+    protected engineGetIV(): number[];
+    protected engineGetParameters(): AlgorithmParameters;
+    protected engineGetBlockSize(): number;
+    protected engineWrap(param0: Key): number[];
+    protected engineInit(param0: number, param1: Key, param2: AlgorithmParameterSpec, param3: SecureRandom): void;
+    protected engineInit(param0: number, param1: Key, param2: SecureRandom): void;
+    protected engineUnwrap(param0: number[], param1: string, param2: number): Key;
+    protected engineGetOutputSize(param0: number): number;
+    protected engineDoFinal(param0: ByteBuffer, param1: ByteBuffer): number;
+    protected engineDoFinal(param0: number[], param1: number, param2: number, param3: number[], param4: number): number;
+    protected engineUpdate(param0: ByteBuffer, param1: ByteBuffer): number;
+    protected engineUpdate(param0: number[], param1: number, param2: number): number[];
+    protected engineUpdate(param0: number[], param1: number, param2: number, param3: number[], param4: number): number;
+}

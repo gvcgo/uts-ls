@@ -1,0 +1,33 @@
+import AuthenticationCallback from '../../../android/hardware/fingerprint/FingerprintManager/AuthenticationCallback';
+import CryptoObject from '../../../android/hardware/fingerprint/FingerprintManager/CryptoObject';
+import Handler from '../../../android/os/Handler';
+import CancellationSignal from '../../../android/os/CancellationSignal';
+import Class from '../../../java/lang/Class';
+import AuthenticationResult from '../../../android/hardware/fingerprint/FingerprintManager/AuthenticationResult';
+export default class FingerprintManager {
+    public static class: Class<FingerprintManager>;
+    public static FINGERPRINT_ACQUIRED_GOOD: number;
+    public static FINGERPRINT_ERROR_TIMEOUT: number;
+    public static FINGERPRINT_ERROR_VENDOR: number;
+    public static FINGERPRINT_ERROR_LOCKOUT: number;
+    public static FINGERPRINT_ERROR_USER_CANCELED: number;
+    public static FINGERPRINT_ERROR_HW_NOT_PRESENT: number;
+    public static FINGERPRINT_ERROR_NO_SPACE: number;
+    public static FINGERPRINT_ACQUIRED_TOO_SLOW: number;
+    public static FINGERPRINT_ACQUIRED_TOO_FAST: number;
+    public static FINGERPRINT_ERROR_NO_FINGERPRINTS: number;
+    public static FINGERPRINT_ERROR_LOCKOUT_PERMANENT: number;
+    public static FINGERPRINT_ERROR_CANCELED: number;
+    public static FINGERPRINT_ACQUIRED_PARTIAL: number;
+    public static FINGERPRINT_ACQUIRED_INSUFFICIENT: number;
+    public static FINGERPRINT_ERROR_HW_UNAVAILABLE: number;
+    public static FINGERPRINT_ACQUIRED_IMAGER_DIRTY: number;
+    public static FINGERPRINT_ERROR_UNABLE_TO_PROCESS: number;
+    static AuthenticationCallback: typeof AuthenticationCallback;
+    static AuthenticationResult: typeof AuthenticationResult;
+    static CryptoObject: typeof CryptoObject;
+    public constructor();
+    public hasEnrolledFingerprints(): boolean;
+    public isHardwareDetected(): boolean;
+    public authenticate(param0: CryptoObject, param1: CancellationSignal, param2: number, param3: AuthenticationCallback, param4: Handler): void;
+}

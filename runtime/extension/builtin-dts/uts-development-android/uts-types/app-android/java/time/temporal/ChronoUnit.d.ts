@@ -1,0 +1,18 @@
+export enum ChronoUnit {
+    FOREVER,
+    MICROS,
+    SECONDS,
+    DECADES,
+    MILLENNIA,
+    DAYS,
+    MILLIS,
+    HALF_DAYS,
+    MONTHS,
+    YEARS,
+    HOURS,
+    WEEKS,
+    NANOS,
+    CENTURIES,
+    MINUTES,
+    ERAS,
+}

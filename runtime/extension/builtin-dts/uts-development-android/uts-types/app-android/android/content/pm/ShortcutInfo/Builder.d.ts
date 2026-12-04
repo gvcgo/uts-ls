@@ -1,0 +1,31 @@
+import Context from '../../../../android/content/Context';
+import CharSequence from '../../../../java/lang/CharSequence';
+import ComponentName from '../../../../android/content/ComponentName';
+import ShortcutInfo from '../../../../android/content/pm/ShortcutInfo';
+import Set from '../../../../java/util/Set';
+import Person from '../../../../android/app/Person';
+import Intent from '../../../../android/content/Intent';
+import PersistableBundle from '../../../../android/os/PersistableBundle';
+import Class from '../../../../java/lang/Class';
+import Icon from '../../../../android/graphics/drawable/Icon';
+import LocusId from '../../../../android/content/LocusId';
+export default class Builder {
+    public static class: Class<Builder>;
+    public constructor(param0: Context, param1: string);
+    public setLocusId(param0: LocusId): Builder;
+    public setActivity(param0: ComponentName): Builder;
+    public setExtras(param0: PersistableBundle): Builder;
+    public build(): ShortcutInfo;
+    public setLongLabel(param0: CharSequence): Builder;
+    public setIntent(param0: Intent): Builder;
+    public setStartingTheme(param0: number): Builder;
+    public setShortLabel(param0: CharSequence): Builder;
+    public setRank(param0: number): Builder;
+    public setCategories(param0: Set<any>): Builder;
+    public setIcon(param0: Icon): Builder;
+    public setPerson(param0: Person): Builder;
+    public setIntents(param0: Intent[]): Builder;
+    public setDisabledMessage(param0: CharSequence): Builder;
+    public setPersons(param0: Person[]): Builder;
+    public setLongLived(param0: boolean): Builder;
+}

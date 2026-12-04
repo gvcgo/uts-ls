@@ -1,0 +1,36 @@
+import { DisplayContext } from '../../../android/icu/text/DisplayContext';
+import Set from '../../../java/util/Set';
+import ULocale from '../../../android/icu/util/ULocale';
+import List from '../../../java/util/List';
+import UiListItem from '../../../android/icu/text/LocaleDisplayNames/UiListItem';
+import Locale from '../../../java/util/Locale';
+import { DialectHandling } from '../../../android/icu/text/LocaleDisplayNames/DialectHandling';
+import Class from '../../../java/lang/Class';
+import Comparator from '../../../java/util/Comparator';
+import { Type } from '../../../android/icu/text/DisplayContext/Type';
+export default class LocaleDisplayNames {
+    public static class: Class<LocaleDisplayNames>;
+    static UiListItem: typeof UiListItem;
+    static DialectHandling: typeof DialectHandling;
+    public constructor();
+    public getUiListCompareWholeItems(param0: Set<any>, param1: Comparator<any>): List<any>;
+    public scriptDisplayName(param0: number): string;
+    public getContext(param0: Type): DisplayContext;
+    public localeDisplayName(param0: Locale): string;
+    public localeDisplayName(param0: ULocale): string;
+    public getUiList(param0: Set<any>, param1: boolean, param2: Comparator<any>): List<any>;
+    public keyValueDisplayName(param0: string, param1: string): string;
+    public localeDisplayName(param0: string): string;
+    public getLocale(): ULocale;
+    public regionDisplayName(param0: string): string;
+    public keyDisplayName(param0: string): string;
+    public variantDisplayName(param0: string): string;
+    public languageDisplayName(param0: string): string;
+    public getDialectHandling(): DialectHandling;
+    public scriptDisplayName(param0: string): string;
+    public static getInstance(param0: ULocale): LocaleDisplayNames;
+    public static getInstance(param0: Locale): LocaleDisplayNames;
+    public static getInstance(param0: ULocale, param1: DialectHandling): LocaleDisplayNames;
+    public static getInstance(param0: ULocale, param1: DisplayContext[]): LocaleDisplayNames;
+    public static getInstance(param0: Locale, param1: DisplayContext[]): LocaleDisplayNames;
+}

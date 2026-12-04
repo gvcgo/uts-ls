@@ -1,0 +1,2 @@
+export interface INVisualCodeDomainHandling<INVisualCodeDomainHandling> extends INGetVisualCodeIntentHandling, NSObjectProtocol{
+}

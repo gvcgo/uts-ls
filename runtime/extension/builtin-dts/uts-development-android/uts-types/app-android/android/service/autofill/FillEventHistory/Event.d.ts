@@ -1,0 +1,31 @@
+import Bundle from '../../../../android/os/Bundle';
+import Map from '../../../../java/util/Map';
+import Set from '../../../../java/util/Set';
+import Class from '../../../../java/lang/Class';
+export default class Event {
+    public static class: Class<Event>;
+    public static NO_SAVE_UI_REASON_HAS_EMPTY_REQUIRED: number;
+    public static TYPE_AUTHENTICATION_SELECTED: number;
+    public static TYPE_DATASETS_SHOWN: number;
+    public static NO_SAVE_UI_REASON_NO_SAVE_INFO: number;
+    public static TYPE_CONTEXT_COMMITTED: number;
+    public static NO_SAVE_UI_REASON_FIELD_VALIDATION_FAILED: number;
+    public static NO_SAVE_UI_REASON_NONE: number;
+    public static TYPE_SAVE_SHOWN: number;
+    public static NO_SAVE_UI_REASON_DATASET_MATCH: number;
+    public static NO_SAVE_UI_REASON_WITH_DELAY_SAVE_FLAG: number;
+    public static TYPE_DATASET_AUTHENTICATION_SELECTED: number;
+    public static TYPE_DATASET_SELECTED: number;
+    public static NO_SAVE_UI_REASON_NO_VALUE_CHANGED: number;
+    public constructor();
+    public toString(): string;
+    public getDatasetId(): string;
+    public getFieldsClassification(): Map<any, any>;
+    public getClientState(): Bundle;
+    public getNoSaveUiReason(): number;
+    public getIgnoredDatasetIds(): Set<any>;
+    public getSelectedDatasetIds(): Set<any>;
+    public getType(): number;
+    public getChangedFields(): Map<any, any>;
+    public getManuallyEnteredField(): Map<any, any>;
+}

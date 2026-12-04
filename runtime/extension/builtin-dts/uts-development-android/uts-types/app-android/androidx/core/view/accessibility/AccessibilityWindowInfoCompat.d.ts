@@ -1,0 +1,33 @@
+import Rect from '../../../../android/graphics/Rect';
+import CharSequence from '../../../../java/lang/CharSequence';
+import Object from '../../../../java/lang/Object';
+import Class from '../../../../java/lang/Class';
+import AccessibilityNodeInfoCompat from '../../../../androidx/core/view/accessibility/AccessibilityNodeInfoCompat';
+export default class AccessibilityWindowInfoCompat {
+    public static class: Class<AccessibilityWindowInfoCompat>;
+    public static TYPE_SYSTEM: number;
+    public static TYPE_APPLICATION: number;
+    public static TYPE_ACCESSIBILITY_OVERLAY: number;
+    public static TYPE_SPLIT_SCREEN_DIVIDER: number;
+    public static TYPE_INPUT_METHOD: number;
+    public toString(): string;
+    public getParent(): AccessibilityWindowInfoCompat;
+    public getChild(param0: number): AccessibilityWindowInfoCompat;
+    public isActive(): boolean;
+    public getBoundsInScreen(param0: Rect): void;
+    public getLayer(): number;
+    public recycle(): void;
+    public getTitle(): CharSequence;
+    public getAnchor(): AccessibilityNodeInfoCompat;
+    public isAccessibilityFocused(): boolean;
+    public hashCode(): number;
+    public equals(param0: Object): boolean;
+    public getRoot(): AccessibilityNodeInfoCompat;
+    public isFocused(): boolean;
+    public getChildCount(): number;
+    public getId(): number;
+    public getType(): number;
+    public static obtain(param0: AccessibilityWindowInfoCompat): AccessibilityWindowInfoCompat;
+    public static obtain(): AccessibilityWindowInfoCompat;
+    public static wrapNonNullInstance(param0: Object): AccessibilityWindowInfoCompat;
+}

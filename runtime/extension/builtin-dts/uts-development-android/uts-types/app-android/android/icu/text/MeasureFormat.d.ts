@@ -1,0 +1,38 @@
+import UFormat from '../../../android/icu/text/UFormat';
+import ParsePosition from '../../../java/text/ParsePosition';
+import { FormatWidth } from '../../../android/icu/text/MeasureFormat/FormatWidth';
+import ULocale from '../../../android/icu/util/ULocale';
+import FieldPosition from '../../../java/text/FieldPosition';
+import Locale from '../../../java/util/Locale';
+import StringBuffer from '../../../java/lang/StringBuffer';
+import Measure from '../../../android/icu/util/Measure';
+import Object from '../../../java/lang/Object';
+import StringBuilder from '../../../java/lang/StringBuilder';
+import NumberFormat from '../../../android/icu/text/NumberFormat';
+import Class from '../../../java/lang/Class';
+import MeasureUnit from '../../../android/icu/util/MeasureUnit';
+export default class MeasureFormat extends UFormat {
+    public static class: Class<MeasureFormat>;
+    static FormatWidth: typeof FormatWidth;
+    public constructor();
+    public equals(param0: Object): boolean;
+    public parseObject(param0: string, param1: ParsePosition): Object;
+    public formatMeasures(param0: StringBuilder, param1: FieldPosition, param2: Measure[]): StringBuilder;
+    public getNumberFormat(): NumberFormat;
+    public format(param0: Object): string;
+    public formatMeasures(param0: Measure[]): string;
+    public getLocale(): ULocale;
+    public parseObject(param0: string, param1: ParsePosition): Measure;
+    public getUnitDisplayName(param0: MeasureUnit): string;
+    public getWidth(): FormatWidth;
+    public formatMeasurePerUnit(param0: Measure, param1: MeasureUnit, param2: StringBuilder, param3: FieldPosition): StringBuilder;
+    public format(param0: Object, param1: StringBuffer, param2: FieldPosition): StringBuffer;
+    public hashCode(): number;
+    public static getCurrencyFormat(): MeasureFormat;
+    public static getInstance(param0: ULocale, param1: FormatWidth): MeasureFormat;
+    public static getCurrencyFormat(param0: Locale): MeasureFormat;
+    public static getInstance(param0: Locale, param1: FormatWidth): MeasureFormat;
+    public static getCurrencyFormat(param0: ULocale): MeasureFormat;
+    public static getInstance(param0: Locale, param1: FormatWidth, param2: NumberFormat): MeasureFormat;
+    public static getInstance(param0: ULocale, param1: FormatWidth, param2: NumberFormat): MeasureFormat;
+}

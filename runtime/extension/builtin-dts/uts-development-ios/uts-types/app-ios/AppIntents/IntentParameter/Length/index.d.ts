@@ -1,0 +1,26 @@
+export namespace IntentParameter{
+    export enum Length{
+        astronomicalUnits,
+        centimeters,
+        decameters,
+        decimeters,
+        fathoms,
+        feet,
+        furlongs,
+        hectometers,
+        inches,
+        kilometers,
+        lightyears,
+        megameters,
+        meters,
+        micrometers,
+        miles,
+        millimeters,
+        nanometers,
+        nauticalMiles,
+        parsecs,
+        picometers,
+        scandinavianMiles,
+        yards,
+    }
+}

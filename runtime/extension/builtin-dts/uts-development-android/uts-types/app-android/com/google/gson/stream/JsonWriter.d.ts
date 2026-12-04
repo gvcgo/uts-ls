@@ -1,0 +1,32 @@
+import Closeable from '../../../../java/io/Closeable';
+import Writer from '../../../../java/io/Writer';
+import Boolean from '../../../../java/lang/Boolean';
+import Class from '../../../../java/lang/Class';
+import Number from '../../../../java/lang/Number';
+import Flushable from '../../../../java/io/Flushable';
+export default class JsonWriter implements Closeable, Flushable {
+    public static class: Class<JsonWriter>;
+    public constructor(param0: Writer);
+    public endArray(): JsonWriter;
+    public value(param0: boolean): JsonWriter;
+    public close(): void;
+    public name(param0: string): JsonWriter;
+    public value(param0: Number): JsonWriter;
+    public value(param0: number): JsonWriter;
+    public endObject(): JsonWriter;
+    public jsonValue(param0: string): JsonWriter;
+    public setLenient(param0: boolean): void;
+    public value(param0: Boolean): JsonWriter;
+    public value(param0: number): JsonWriter;
+    public setIndent(param0: string): void;
+    public setHtmlSafe(param0: boolean): void;
+    public flush(): void;
+    public value(param0: string): JsonWriter;
+    public beginArray(): JsonWriter;
+    public isHtmlSafe(): boolean;
+    public setSerializeNulls(param0: boolean): void;
+    public getSerializeNulls(): boolean;
+    public isLenient(): boolean;
+    public beginObject(): JsonWriter;
+    public nullValue(): JsonWriter;
+}

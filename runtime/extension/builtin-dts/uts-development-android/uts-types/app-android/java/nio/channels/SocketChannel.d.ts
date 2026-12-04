@@ -1,0 +1,38 @@
+import Socket from '../../../java/net/Socket';
+import ScatteringByteChannel from '../../../java/nio/channels/ScatteringByteChannel';
+import SocketAddress from '../../../java/net/SocketAddress';
+import SocketOption from '../../../java/net/SocketOption';
+import AbstractSelectableChannel from '../../../java/nio/channels/spi/AbstractSelectableChannel';
+import ByteBuffer from '../../../java/nio/ByteBuffer';
+import SelectorProvider from '../../../java/nio/channels/spi/SelectorProvider';
+import NetworkChannel from '../../../java/nio/channels/NetworkChannel';
+import ByteChannel from '../../../java/nio/channels/ByteChannel';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+import GatheringByteChannel from '../../../java/nio/channels/GatheringByteChannel';
+export default class SocketChannel extends AbstractSelectableChannel implements ByteChannel, ScatteringByteChannel, GatheringByteChannel, NetworkChannel {
+    public static class: Class<SocketChannel>;
+    protected constructor(param0: SelectorProvider);
+    public finishConnect(): boolean;
+    public bind(param0: SocketAddress): NetworkChannel;
+    public setOption<T>(param0: SocketOption<any>, param1: Object): SocketChannel;
+    public read(param0: ByteBuffer[], param1: number, param2: number): number;
+    public setOption(param0: SocketOption<any>, param1: Object): NetworkChannel;
+    public read(param0: ByteBuffer): number;
+    public getRemoteAddress(): SocketAddress;
+    public write(param0: ByteBuffer[]): number;
+    public write(param0: ByteBuffer[], param1: number, param2: number): number;
+    public validOps(): number;
+    public isConnected(): boolean;
+    public socket(): Socket;
+    public write(param0: ByteBuffer): number;
+    public bind(param0: SocketAddress): SocketChannel;
+    public isConnectionPending(): boolean;
+    public connect(param0: SocketAddress): boolean;
+    public getLocalAddress(): SocketAddress;
+    public shutdownInput(): SocketChannel;
+    public read(param0: ByteBuffer[]): number;
+    public shutdownOutput(): SocketChannel;
+    public static open(param0: SocketAddress): SocketChannel;
+    public static open(): SocketChannel;
+}

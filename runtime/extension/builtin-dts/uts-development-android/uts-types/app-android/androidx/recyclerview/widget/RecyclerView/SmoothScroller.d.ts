@@ -1,0 +1,33 @@
+import Action from '../../../../androidx/recyclerview/widget/RecyclerView/SmoothScroller/Action';
+import State from '../../../../androidx/recyclerview/widget/RecyclerView/State';
+import PointF from '../../../../android/graphics/PointF';
+import ScrollVectorProvider from '../../../../androidx/recyclerview/widget/RecyclerView/SmoothScroller/ScrollVectorProvider';
+import View from '../../../../android/view/View';
+import Class from '../../../../java/lang/Class';
+import RecyclerView from '../../../../androidx/recyclerview/widget/RecyclerView';
+import LayoutManager from '../../../../androidx/recyclerview/widget/RecyclerView/LayoutManager';
+export default class SmoothScroller {
+    public static class: Class<SmoothScroller>;
+    static Action: typeof Action;
+    static ScrollVectorProvider: typeof ScrollVectorProvider;
+    public constructor();
+    public isPendingInitialRun(): boolean;
+    public getLayoutManager(): LayoutManager;
+    public onAnimation(param0: number, param1: number): void;
+    protected onStart(): void;
+    public isRunning(): boolean;
+    protected stop(): void;
+    protected onStop(): void;
+    protected onTargetFound(param0: View, param1: State, param2: Action): void;
+    public getTargetPosition(): number;
+    protected normalize(param0: PointF): void;
+    protected onSeekTargetStep(param0: number, param1: number, param2: State, param3: Action): void;
+    public setTargetPosition(param0: number): void;
+    public computeScrollVectorForPosition(param0: number): PointF;
+    public instantScrollToPosition(param0: number): void;
+    public getChildCount(): number;
+    public findViewByPosition(param0: number): View;
+    public start(param0: RecyclerView, param1: LayoutManager): void;
+    public getChildPosition(param0: View): number;
+    protected onChildAttachedToWindow(param0: View): void;
+}

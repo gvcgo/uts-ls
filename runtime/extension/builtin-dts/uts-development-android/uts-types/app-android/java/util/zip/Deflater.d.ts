@@ -1,0 +1,38 @@
+import Class from '../../../java/lang/Class';
+export default class Deflater {
+    public static class: Class<Deflater>;
+    public static BEST_COMPRESSION: number;
+    public static FILTERED: number;
+    public static SYNC_FLUSH: number;
+    public static BEST_SPEED: number;
+    public static NO_COMPRESSION: number;
+    public static FULL_FLUSH: number;
+    public static DEFLATED: number;
+    public static HUFFMAN_ONLY: number;
+    public static NO_FLUSH: number;
+    public static DEFAULT_COMPRESSION: number;
+    public static DEFAULT_STRATEGY: number;
+    public constructor(param0: number);
+    public constructor(param0: number, param1: boolean);
+    public constructor();
+    public setLevel(param0: number): void;
+    public getTotalOut(): number;
+    public getBytesWritten(): number;
+    public finished(): boolean;
+    public deflate(param0: number[], param1: number, param2: number): number;
+    public setInput(param0: number[], param1: number, param2: number): void;
+    public deflate(param0: number[], param1: number, param2: number, param3: number): number;
+    protected finalize(): void;
+    public setDictionary(param0: number[], param1: number, param2: number): void;
+    public getTotalIn(): number;
+    public setInput(param0: number[]): void;
+    public needsInput(): boolean;
+    public getAdler(): number;
+    public deflate(param0: number[]): number;
+    public end(): void;
+    public finish(): void;
+    public getBytesRead(): number;
+    public setDictionary(param0: number[]): void;
+    public setStrategy(param0: number): void;
+    public reset(): void;
+}

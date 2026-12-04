@@ -1,0 +1,38 @@
+import Context from '../../../android/content/Context';
+import ActionMode from '../../../android/view/ActionMode';
+import Callback from '../../../android/view/ActionMode/Callback';
+import FrameLayout from '../../../android/widget/FrameLayout';
+import ScrollingTabContainerView from '../../../androidx/appcompat/widget/ScrollingTabContainerView';
+import Drawable from '../../../android/graphics/drawable/Drawable';
+import AttributeSet from '../../../android/util/AttributeSet';
+import MotionEvent from '../../../android/view/MotionEvent';
+import View from '../../../android/view/View';
+import Class from '../../../java/lang/Class';
+export default class ActionBarContainer extends FrameLayout {
+    public static class: Class<ActionBarContainer>;
+    public mStackedBackground: Drawable;
+    public mBackground: Drawable;
+    public mIsSplit: boolean;
+    public mIsStacked: boolean;
+    public mSplitBackground: Drawable;
+    public constructor(param0: Context, param1: AttributeSet);
+    public constructor(param0: Context);
+    public onLayout(param0: boolean, param1: number, param2: number, param3: number, param4: number): void;
+    public setSplitBackground(param0: Drawable): void;
+    public jumpDrawablesToCurrentState(): void;
+    public onFinishInflate(): void;
+    public startActionModeForChild(param0: View, param1: Callback, param2: number): ActionMode;
+    public onHoverEvent(param0: MotionEvent): boolean;
+    public getTabContainer(): View;
+    public setVisibility(param0: number): void;
+    public onMeasure(param0: number, param1: number): void;
+    public setTabContainer(param0: ScrollingTabContainerView): void;
+    public onInterceptTouchEvent(param0: MotionEvent): boolean;
+    public startActionModeForChild(param0: View, param1: Callback): ActionMode;
+    public onTouchEvent(param0: MotionEvent): boolean;
+    public setPrimaryBackground(param0: Drawable): void;
+    protected drawableStateChanged(): void;
+    public setStackedBackground(param0: Drawable): void;
+    protected verifyDrawable(param0: Drawable): boolean;
+    public setTransitioning(param0: boolean): void;
+}

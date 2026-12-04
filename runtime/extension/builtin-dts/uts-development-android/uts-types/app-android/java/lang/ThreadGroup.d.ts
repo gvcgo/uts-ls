@@ -1,0 +1,33 @@
+import Throwable from '../../java/lang/Throwable';
+import UncaughtExceptionHandler from '../../java/lang/Thread/UncaughtExceptionHandler';
+import Thread from '../../java/lang/Thread';
+import Class from '../../java/lang/Class';
+export default class ThreadGroup implements UncaughtExceptionHandler {
+    public static class: Class<ThreadGroup>;
+    public constructor(param0: string);
+    public constructor(param0: ThreadGroup, param1: string);
+    public getMaxPriority(): number;
+    public toString(): string;
+    public enumerate(param0: Thread[], param1: boolean): number;
+    public stop(): void;
+    public uncaughtException(param0: Thread, param1: Throwable): void;
+    public suspend(): void;
+    public isDaemon(): boolean;
+    public allowThreadSuspension(param0: boolean): boolean;
+    public enumerate(param0: Thread[]): number;
+    public activeGroupCount(): number;
+    public setMaxPriority(param0: number): void;
+    public enumerate(param0: ThreadGroup[]): number;
+    public isDestroyed(): boolean;
+    public parentOf(param0: ThreadGroup): boolean;
+    public list(): void;
+    public destroy(): void;
+    public getName(): string;
+    public checkAccess(): void;
+    public resume(): void;
+    public enumerate(param0: ThreadGroup[], param1: boolean): number;
+    public interrupt(): void;
+    public setDaemon(param0: boolean): void;
+    public activeCount(): number;
+    public getParent(): ThreadGroup;
+}

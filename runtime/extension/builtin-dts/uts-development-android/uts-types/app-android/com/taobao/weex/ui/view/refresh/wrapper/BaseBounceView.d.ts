@@ -1,0 +1,34 @@
+import Context from '../../../../../../../android/content/Context';
+import WXOnRefreshListener from '../../../../../../../com/taobao/weex/ui/view/refresh/core/WXSwipeLayout/WXOnRefreshListener';
+import AttributeSet from '../../../../../../../android/util/AttributeSet';
+import FrameLayout from '../../../../../../../android/widget/FrameLayout';
+import View from '../../../../../../../android/view/View';
+import Class from '../../../../../../../java/lang/Class';
+import WXOnLoadingListener from '../../../../../../../com/taobao/weex/ui/view/refresh/core/WXSwipeLayout/WXOnLoadingListener';
+import WXSwipeLayout from '../../../../../../../com/taobao/weex/ui/view/refresh/core/WXSwipeLayout';
+import WXComponent from '../../../../../../../com/taobao/weex/ui/component/WXComponent';
+export default class BaseBounceView<T> extends FrameLayout {
+    public static class: Class<BaseBounceView<any>>;
+    protected swipeLayout: WXSwipeLayout;
+    public constructor(param0: Context, param1: number);
+    public constructor(param0: Context, param1: AttributeSet, param2: number);
+    public removeView(param0: View): void;
+    public setInnerView(param0: Context): View;
+    public onLoadmoreComplete(): void;
+    public setOnLoadingListener(param0: WXOnLoadingListener): void;
+    public getSwipeLayout(): WXSwipeLayout;
+    public setHeaderView(param0: WXComponent<any>): void;
+    public getInnerView(): View;
+    public setRefreshEnable(param0: boolean): void;
+    public setOnRefreshListener(param0: WXOnRefreshListener): void;
+    public isVertical(): boolean;
+    public removeFooterView(param0: WXComponent<any>): void;
+    public finishPullRefresh(): void;
+    public onRefreshingComplete(): void;
+    public setFooterView(param0: WXComponent<any>): void;
+    public setLoadmoreEnable(param0: boolean): void;
+    public init(param0: Context): void;
+    public finishPullLoad(): void;
+    public getOrientation(): number;
+    public removeHeaderView(param0: WXComponent<any>): void;
+}

@@ -1,0 +1,37 @@
+import SocketAddress from '../../../java/net/SocketAddress';
+import SocketOption from '../../../java/net/SocketOption';
+import CompletionHandler from '../../../java/nio/channels/CompletionHandler';
+import ByteBuffer from '../../../java/nio/ByteBuffer';
+import AsynchronousByteChannel from '../../../java/nio/channels/AsynchronousByteChannel';
+import { TimeUnit } from '../../../java/util/concurrent/TimeUnit';
+import Future from '../../../java/util/concurrent/Future';
+import AsynchronousChannelGroup from '../../../java/nio/channels/AsynchronousChannelGroup';
+import NetworkChannel from '../../../java/nio/channels/NetworkChannel';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+import AsynchronousChannelProvider from '../../../java/nio/channels/spi/AsynchronousChannelProvider';
+export default class AsynchronousSocketChannel implements AsynchronousByteChannel, NetworkChannel {
+    public static class: Class<AsynchronousSocketChannel>;
+    protected constructor(param0: AsynchronousChannelProvider);
+    public connect<A>(param0: SocketAddress, param1: Object, param2: CompletionHandler<any, any>): void;
+    public shutdownInput(): AsynchronousSocketChannel;
+    public connect(param0: SocketAddress): Future<any>;
+    public bind(param0: SocketAddress): NetworkChannel;
+    public setOption(param0: SocketOption<any>, param1: Object): NetworkChannel;
+    public read<A>(param0: ByteBuffer, param1: Object, param2: CompletionHandler<any, any>): void;
+    public write<A>(param0: ByteBuffer, param1: number, param2: TimeUnit, param3: Object, param4: CompletionHandler<any, any>): void;
+    public getRemoteAddress(): SocketAddress;
+    public shutdownOutput(): AsynchronousSocketChannel;
+    public read(param0: ByteBuffer): Future<any>;
+    public read<A>(param0: ByteBuffer, param1: number, param2: TimeUnit, param3: Object, param4: CompletionHandler<any, any>): void;
+    public read<A>(param0: ByteBuffer[], param1: number, param2: number, param3: number, param4: TimeUnit, param5: Object, param6: CompletionHandler<any, any>): void;
+    public provider(): AsynchronousChannelProvider;
+    public write(param0: ByteBuffer): Future<any>;
+    public setOption<T>(param0: SocketOption<any>, param1: Object): AsynchronousSocketChannel;
+    public bind(param0: SocketAddress): AsynchronousSocketChannel;
+    public getLocalAddress(): SocketAddress;
+    public write<A>(param0: ByteBuffer[], param1: number, param2: number, param3: number, param4: TimeUnit, param5: Object, param6: CompletionHandler<any, any>): void;
+    public write<A>(param0: ByteBuffer, param1: Object, param2: CompletionHandler<any, any>): void;
+    public static open(): AsynchronousSocketChannel;
+    public static open(param0: AsynchronousChannelGroup): AsynchronousSocketChannel;
+}

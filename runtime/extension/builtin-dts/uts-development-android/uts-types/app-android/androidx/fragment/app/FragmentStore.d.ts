@@ -1,0 +1,38 @@
+import FragmentStateManager from '../../../androidx/fragment/app/FragmentStateManager';
+import PrintWriter from '../../../java/io/PrintWriter';
+import HashMap from '../../../java/util/HashMap';
+import ArrayList from '../../../java/util/ArrayList';
+import FragmentManagerViewModel from '../../../androidx/fragment/app/FragmentManagerViewModel';
+import List from '../../../java/util/List';
+import FileDescriptor from '../../../java/io/FileDescriptor';
+import Fragment from '../../../androidx/fragment/app/Fragment';
+import Class from '../../../java/lang/Class';
+export default class FragmentStore {
+    public static class: Class<FragmentStore>;
+    public constructor();
+    public findFragmentByWho(param0: string): Fragment;
+    public removeFragment(param0: Fragment): void;
+    public makeInactive(param0: FragmentStateManager): void;
+    public setNonConfig(param0: FragmentManagerViewModel): void;
+    public findFragmentIndexInContainer(param0: Fragment): number;
+    public findFragmentByTag(param0: string): Fragment;
+    public getNonConfig(): FragmentManagerViewModel;
+    public getFragmentStateManager(param0: string): FragmentStateManager;
+    public containsActiveFragment(param0: string): boolean;
+    public makeActive(param0: FragmentStateManager): void;
+    public burpActive(): void;
+    public resetActiveFragments(): void;
+    public getFragments(): List<any>;
+    public saveActiveFragments(): ArrayList<any>;
+    public dump(param0: string, param1: FileDescriptor, param2: PrintWriter, param3: string[]): void;
+    public findFragmentById(param0: number): Fragment;
+    public getActiveFragments(): List<any>;
+    public findActiveFragment(param0: string): Fragment;
+    public restoreAddedFragments(param0: List<any>): void;
+    public getActiveFragmentCount(): number;
+    public moveToExpectedState(): void;
+    public addFragment(param0: Fragment): void;
+    public dispatchStateChange(param0: number): void;
+    public getActiveFragmentStateManagers(): List<any>;
+    public saveAddedFragments(): ArrayList<any>;
+}

@@ -1,0 +1,17 @@
+export enum CFCharacterSetPredefinedSet{
+    control,
+    whitespace,
+    whitespaceAndNewline,
+    decimalDigit,
+    letter,
+    lowercaseLetter,
+    uppercaseLetter,
+    nonBase,
+    decomposable,
+    alphaNumeric,
+    punctuation,
+    capitalizedLetter,
+    symbol,
+    newline,
+    illegal,
+}

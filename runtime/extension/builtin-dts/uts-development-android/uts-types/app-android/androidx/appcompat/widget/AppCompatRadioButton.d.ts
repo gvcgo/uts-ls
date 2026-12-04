@@ -1,0 +1,32 @@
+import AppCompatBackgroundHelper from '../../../androidx/appcompat/widget/AppCompatBackgroundHelper';
+import Context from '../../../android/content/Context';
+import AppCompatTextHelper from '../../../androidx/appcompat/widget/AppCompatTextHelper';
+import TintableBackgroundView from '../../../androidx/core/view/TintableBackgroundView';
+import RadioButton from '../../../android/widget/RadioButton';
+import TintableCompoundButton from '../../../androidx/core/widget/TintableCompoundButton';
+import Drawable from '../../../android/graphics/drawable/Drawable';
+import AppCompatCompoundButtonHelper from '../../../androidx/appcompat/widget/AppCompatCompoundButtonHelper';
+import ColorStateList from '../../../android/content/res/ColorStateList';
+import AttributeSet from '../../../android/util/AttributeSet';
+import { Mode } from '../../../android/graphics/PorterDuff/Mode';
+import Class from '../../../java/lang/Class';
+export default class AppCompatRadioButton extends RadioButton implements TintableCompoundButton, TintableBackgroundView {
+    public static class: Class<AppCompatRadioButton>;
+    public constructor(param0: Context, param1: AttributeSet);
+    public constructor(param0: Context);
+    public constructor(param0: Context, param1: AttributeSet, param2: number);
+    public getSupportBackgroundTintList(): ColorStateList;
+    public setSupportButtonTintList(param0: ColorStateList): void;
+    public setButtonDrawable(param0: number): void;
+    public getSupportButtonTintList(): ColorStateList;
+    public setSupportButtonTintMode(param0: Mode): void;
+    public getSupportBackgroundTintMode(): Mode;
+    protected drawableStateChanged(): void;
+    public getCompoundPaddingLeft(): number;
+    public getSupportButtonTintMode(): Mode;
+    public setSupportBackgroundTintMode(param0: Mode): void;
+    public setBackgroundDrawable(param0: Drawable): void;
+    public setButtonDrawable(param0: Drawable): void;
+    public setSupportBackgroundTintList(param0: ColorStateList): void;
+    public setBackgroundResource(param0: number): void;
+}

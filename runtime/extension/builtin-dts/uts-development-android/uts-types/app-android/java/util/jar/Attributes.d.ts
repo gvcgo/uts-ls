@@ -1,0 +1,33 @@
+import Cloneable from '../../../java/lang/Cloneable';
+import Name from '../../../java/util/jar/Attributes/Name';
+import Collection from '../../../java/util/Collection';
+import Set from '../../../java/util/Set';
+import Map from '../../../java/util/Map';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+export default class Attributes implements Map, Cloneable {
+    public static class: Class<Attributes>;
+    protected map: Map<any, any>;
+    static Name: typeof Name;
+    public constructor(param0: number);
+    public constructor();
+    public constructor(param0: Attributes);
+    public get(param0: Object): Object;
+    public containsValue(param0: Object): boolean;
+    public equals(param0: Object): boolean;
+    public isEmpty(): boolean;
+    public values(): Collection<any>;
+    public getValue(param0: Name): string;
+    public put(param0: Object, param1: Object): Object;
+    public putAll(param0: Map<any, any>): void;
+    public keySet(): Set<any>;
+    public putValue(param0: string, param1: string): string;
+    public containsKey(param0: Object): boolean;
+    public size(): number;
+    public remove(param0: Object): Object;
+    public clone(): Object;
+    public clear(): void;
+    public entrySet(): Set<any>;
+    public getValue(param0: string): string;
+    public hashCode(): number;
+}

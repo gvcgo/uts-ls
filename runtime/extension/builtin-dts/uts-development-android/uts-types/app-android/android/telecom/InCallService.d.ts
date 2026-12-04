@@ -1,0 +1,31 @@
+import BluetoothDevice from '../../android/bluetooth/BluetoothDevice';
+import VideoCall from '../../android/telecom/InCallService/VideoCall';
+import Bundle from '../../android/os/Bundle';
+import Service from '../../android/app/Service';
+import Intent from '../../android/content/Intent';
+import Call from '../../android/telecom/Call';
+import IBinder from '../../android/os/IBinder';
+import List from '../../java/util/List';
+import CallAudioState from '../../android/telecom/CallAudioState';
+import Class from '../../java/lang/Class';
+export default class InCallService extends Service {
+    public static class: Class<InCallService>;
+    public static SERVICE_INTERFACE: string;
+    static VideoCall: typeof VideoCall;
+    public constructor();
+    public canAddCall(): boolean;
+    public onConnectionEvent(param0: Call, param1: string, param2: Bundle): void;
+    public setMuted(param0: boolean): void;
+    public getCallAudioState(): CallAudioState;
+    public onBringToForeground(param0: boolean): void;
+    public setAudioRoute(param0: number): void;
+    public onCanAddCallChanged(param0: boolean): void;
+    public onBind(param0: Intent): IBinder;
+    public onUnbind(param0: Intent): boolean;
+    public getCalls(): List<any>;
+    public requestBluetoothAudio(param0: BluetoothDevice): void;
+    public onCallAdded(param0: Call): void;
+    public onCallAudioStateChanged(param0: CallAudioState): void;
+    public onCallRemoved(param0: Call): void;
+    public onSilenceRinger(): void;
+}

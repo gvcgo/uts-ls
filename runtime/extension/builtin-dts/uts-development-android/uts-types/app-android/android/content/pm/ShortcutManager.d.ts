@@ -1,0 +1,36 @@
+import List from '../../../java/util/List';
+import IntentSender from '../../../android/content/IntentSender';
+import CharSequence from '../../../java/lang/CharSequence';
+import ShortcutInfo from '../../../android/content/pm/ShortcutInfo';
+import Intent from '../../../android/content/Intent';
+import Class from '../../../java/lang/Class';
+export default class ShortcutManager {
+    public static class: Class<ShortcutManager>;
+    public static FLAG_MATCH_MANIFEST: number;
+    public static FLAG_MATCH_DYNAMIC: number;
+    public static FLAG_MATCH_CACHED: number;
+    public static FLAG_MATCH_PINNED: number;
+    public constructor();
+    public createShortcutResultIntent(param0: ShortcutInfo): Intent;
+    public updateShortcuts(param0: List<any>): boolean;
+    public getManifestShortcuts(): List<any>;
+    public addDynamicShortcuts(param0: List<any>): boolean;
+    public isRequestPinShortcutSupported(): boolean;
+    public getMaxShortcutCountPerActivity(): number;
+    public getDynamicShortcuts(): List<any>;
+    public getShortcuts(param0: number): List<any>;
+    public enableShortcuts(param0: List<any>): void;
+    public getPinnedShortcuts(): List<any>;
+    public removeDynamicShortcuts(param0: List<any>): void;
+    public isRateLimitingActive(): boolean;
+    public getIconMaxWidth(): number;
+    public disableShortcuts(param0: List<any>, param1: CharSequence): void;
+    public removeAllDynamicShortcuts(): void;
+    public setDynamicShortcuts(param0: List<any>): boolean;
+    public getIconMaxHeight(): number;
+    public reportShortcutUsed(param0: string): void;
+    public disableShortcuts(param0: List<any>): void;
+    public pushDynamicShortcut(param0: ShortcutInfo): void;
+    public requestPinShortcut(param0: ShortcutInfo, param1: IntentSender): boolean;
+    public removeLongLivedShortcuts(param0: List<any>): void;
+}

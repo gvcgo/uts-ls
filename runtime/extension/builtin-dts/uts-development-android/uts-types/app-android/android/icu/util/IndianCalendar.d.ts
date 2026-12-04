@@ -1,0 +1,38 @@
+import TimeZone from '../../../android/icu/util/TimeZone';
+import Locale from '../../../java/util/Locale';
+import Date from '../../../java/util/Date';
+import Class from '../../../java/lang/Class';
+import Calendar from '../../../android/icu/util/Calendar';
+import ULocale from '../../../android/icu/util/ULocale';
+export default class IndianCalendar extends Calendar {
+    public static class: Class<IndianCalendar>;
+    public static BHADRA: number;
+    public static AGRAHAYANA: number;
+    public static ASADHA: number;
+    public static CHAITRA: number;
+    public static MAGHA: number;
+    public static VAISAKHA: number;
+    public static SRAVANA: number;
+    public static ASVINA: number;
+    public static JYAISTHA: number;
+    public static PHALGUNA: number;
+    public static KARTIKA: number;
+    public static IE: number;
+    public static PAUSA: number;
+    public constructor(param0: TimeZone);
+    public constructor(param0: ULocale);
+    public constructor(param0: TimeZone, param1: ULocale);
+    public constructor(param0: number, param1: number, param2: number);
+    public constructor(param0: number, param1: number, param2: number, param3: number, param4: number, param5: number);
+    public constructor();
+    public constructor(param0: Locale);
+    public constructor(param0: Date);
+    public constructor(param0: TimeZone, param1: Locale);
+    public getType(): string;
+    protected handleGetYearLength(param0: number): number;
+    protected handleGetLimit(param0: number, param1: number): number;
+    protected handleComputeFields(param0: number): void;
+    protected handleGetMonthLength(param0: number, param1: number): number;
+    protected handleComputeMonthStart(param0: number, param1: number, param2: boolean): number;
+    protected handleGetExtendedYear(): number;
+}

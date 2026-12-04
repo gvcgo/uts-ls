@@ -1,0 +1,37 @@
+import Bundle from '../../../android/os/Bundle';
+import Parcelable from '../../../android/os/Parcelable';
+import CharSequence from '../../../java/lang/CharSequence';
+import Creator from '../../../android/os/Parcelable/Creator';
+import Parcel from '../../../android/os/Parcel';
+import Builder from '../../../android/media/tv/TvTrackInfo/Builder';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+export default class TvTrackInfo implements Parcelable {
+    public static class: Class<TvTrackInfo>;
+    public static TYPE_AUDIO: number;
+    public static TYPE_VIDEO: number;
+    public static CREATOR: Creator<any>;
+    public static TYPE_SUBTITLE: number;
+    static Builder: typeof Builder;
+    public getId(): string;
+    public getVideoPixelAspectRatio(): number;
+    public getVideoWidth(): number;
+    public isAudioDescription(): boolean;
+    public getVideoFrameRate(): number;
+    public getDescription(): CharSequence;
+    public getVideoHeight(): number;
+    public hashCode(): number;
+    public getAudioChannelCount(): number;
+    public equals(param0: Object): boolean;
+    public getExtra(): Bundle;
+    public getLanguage(): string;
+    public isEncrypted(): boolean;
+    public getVideoActiveFormatDescription(): number;
+    public getAudioSampleRate(): number;
+    public describeContents(): number;
+    public getEncoding(): string;
+    public isSpokenSubtitle(): boolean;
+    public writeToParcel(param0: Parcel, param1: number): void;
+    public getType(): number;
+    public isHardOfHearing(): boolean;
+}

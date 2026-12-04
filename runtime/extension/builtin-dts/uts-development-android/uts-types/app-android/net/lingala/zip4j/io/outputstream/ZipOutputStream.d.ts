@@ -1,0 +1,31 @@
+import CompressedOutputStream from '../../../../../net/lingala/zip4j/io/outputstream/CompressedOutputStream';
+import ZipModel from '../../../../../net/lingala/zip4j/model/ZipModel';
+import LocalFileHeader from '../../../../../net/lingala/zip4j/model/LocalFileHeader';
+import CipherOutputStream from '../../../../../net/lingala/zip4j/io/outputstream/CipherOutputStream';
+import Charset from '../../../../../java/nio/charset/Charset';
+import HeaderWriter from '../../../../../net/lingala/zip4j/headers/HeaderWriter';
+import CountingOutputStream from '../../../../../net/lingala/zip4j/io/outputstream/CountingOutputStream';
+import FileHeader from '../../../../../net/lingala/zip4j/model/FileHeader';
+import OutputStream from '../../../../../java/io/OutputStream';
+import ZipParameters from '../../../../../net/lingala/zip4j/model/ZipParameters';
+import Zip4jConfig from '../../../../../net/lingala/zip4j/model/Zip4jConfig';
+import FileHeaderFactory from '../../../../../net/lingala/zip4j/headers/FileHeaderFactory';
+import ZipEntryOutputStream from '../../../../../net/lingala/zip4j/io/outputstream/ZipEntryOutputStream';
+import CRC32 from '../../../../../java/util/zip/CRC32';
+import Class from '../../../../../java/lang/Class';
+import RawIO from '../../../../../net/lingala/zip4j/util/RawIO';
+export default class ZipOutputStream extends OutputStream {
+    public static class: Class<ZipOutputStream>;
+    public constructor(param0: OutputStream, param1: string[]);
+    public constructor(param0: OutputStream, param1: Charset);
+    public constructor(param0: OutputStream, param1: string[], param2: Charset);
+    public constructor(param0: OutputStream);
+    public constructor(param0: OutputStream, param1: string[], param2: Zip4jConfig, param3: ZipModel);
+    public close(): void;
+    public write(param0: number[]): void;
+    public write(param0: number[], param1: number, param2: number): void;
+    public closeEntry(): FileHeader;
+    public write(param0: number): void;
+    public setComment(param0: string): void;
+    public putNextEntry(param0: ZipParameters): void;
+}

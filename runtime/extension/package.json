@@ -1,0 +1,272 @@
+{
+    "name": "hbuilderx-language-services",
+    "displayName": "uni-app x语言服务",
+    "description": "支持uni-app x项目的代码提示、悬浮、转到定义、查找引用、大纲、校验等",
+    "version": "4.87.0",
+    "author": "dcloudio",
+    "publisher": "dcloud-ide",
+    "icon": "lib/img/icon/uni.png",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/dcloudio/hbuilderx-language-services.git"
+    },
+    "license": "Apache-2.0",
+    "engines": {
+        "vscode": "^1.22.0"
+    },
+    "categories": [
+        "Programming Languages"
+    ],
+    "activationEvents": [
+        "onUri",
+        "onStartupFinished"
+    ],
+    "keywords": [
+        "uts",
+        "uvue",
+        "uni",
+        "uniapp",
+        "uni-app",
+        "uniappx",
+        "uniapp x",
+        "uni-appx",
+        "uni-app x",
+        "语言服务",
+        "代码提示"
+    ],
+    "contributes": {
+        "configuration": {
+            "type": "object",
+            "title": "uni-app x Extension Settings",
+            "properties": {
+                "enable.conditional.compilation.graying": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "%enable.conditional.compilation.graying.detail%",
+                    "scope": "resource"
+                }
+            }
+        },
+        "languages": [
+            {
+                "id": "uts",
+                "extensions": [
+                    ".uts"
+                ],
+                "aliases": [
+                    "UTS",
+                    "uts"
+                ],
+                "configuration": "./lib/lang/uts-language/language-configuration.json",
+                "icon": {
+                    "light": "./lib/img/icon/uts_light.svg",
+                    "dark": "./lib/img/icon/uts.svg"
+                }
+            },
+            {
+                "id": "uvue",
+                "extensions": [
+                    ".uvue"
+                ],
+                "aliases": [
+                    "UVUE",
+                    "Uvue"
+                ],
+                "configuration": "./lib/lang/uvue-language/uvue-language-configuration.json",
+                "icon": {
+                    "light": "./lib/img/icon/uvue_light.svg",
+                    "dark": "./lib/img/icon/uvue.svg"
+                }
+            }
+        ],
+        "grammars": [
+            {
+                "language": "uts",
+                "path": "./lib/lang/uts-language/syntaxes/uts.tmLanguage.json",
+                "scopeName": "source.uts",
+                "unbalancedBracketScopes": [
+                    "keyword.operator.relational",
+                    "storage.type.function.arrow",
+                    "keyword.operator.bitwise.shift",
+                    "meta.brace.angle",
+                    "punctuation.definition.tag"
+                ],
+                "tokenTypes": {
+                    "meta.template.expression": "other",
+                    "meta.template.expression string": "string",
+                    "meta.template.expression comment": "comment",
+                    "entity.name.type.instance.jsdoc": "other",
+                    "entity.name.function.tagged-template": "other",
+                    "meta.import string.quoted": "other",
+                    "variable.other.jsdoc": "other"
+                }
+            },
+            {
+                "language": "uvue",
+                "path": "./lib/lang/uvue-language/syntaxes/uvue.tmLanguage.json",
+                "scopeName": "source.uvue",
+                "embeddedLanguages": {
+                    "source.uvue": "uvue",
+                    "text": "plaintext",
+                    "text.html.derivative": "html",
+                    "text.html.markdown": "markdown",
+                    "text.pug": "jade",
+                    "source.css": "css",
+                    "source.css.scss": "scss",
+                    "source.css.less": "less",
+                    "source.sass": "sass",
+                    "source.stylus": "stylus",
+                    "source.postcss": "postcss",
+                    "source.js": "javascript",
+                    "source.ts": "typescript",
+                    "source.js.jsx": "javascriptreact",
+                    "source.tsx": "typescriptreact",
+                    "source.coffee": "coffeescript",
+                    "meta.tag.js": "jsx-tags",
+                    "meta.tag.tsx": "jsx-tags",
+                    "meta.tag.without-attributes.js": "jsx-tags",
+                    "meta.tag.without-attributes.tsx": "jsx-tags",
+                    "source.json": "json",
+                    "source.json.comments": "jsonc",
+                    "source.json5": "json5",
+                    "source.yaml": "yaml",
+                    "source.toml": "toml",
+                    "source.graphql": "graphql"
+                }
+            },
+            {
+                "path": "./lib/lang/ifdef-highlight/ifdef/syntaxes/script.directive.tmLanguage.json",
+                "scopeName": "script.directive-comment.injection",
+                "injectTo": [
+                    "source.js",
+                    "source.ts",
+                    "text.html.derivative",
+                    "source.uvue"
+                ]
+            },
+            {
+                "path": "./lib/lang/ifdef-highlight/ifdef/syntaxes/style.directive.tmLanguage.json",
+                "scopeName": "style.directive-comment.injection",
+                "injectTo": [
+                    "source.css",
+                    "text.html.derivative",
+                    "source.uvue"
+                ]
+            },
+            {
+                "path": "./lib/lang/ifdef-highlight/ifdef/syntaxes/tag.directive.tmLanguage.json",
+                "scopeName": "tag.directive-comment.injection",
+                "injectTo": [
+                    "text.html.derivative"
+                ]
+            }
+        ],
+        "colors": [
+            {
+                "id": "editor.embeddedCodeBackground",
+                "description": "条件编译置灰的背景颜色",
+                "defaults": {
+                    "dark": "#454545",
+                    "light": "#F5F2F0",
+                    "highContrast": "#010203",
+                    "highContrastLight": "#feedc3"
+                }
+            },
+            {
+                "id": "editor.embeddedCodeForeground",
+                "description": "条件编译置灰的前景颜色",
+                "defaults": {
+                    "dark": "#999999",
+                    "light": "#B3B3B3",
+                    "highContrast": "#010203",
+                    "highContrastLight": "#feedc3"
+                }
+            }
+        ]
+    },
+    "main": "./out/extension.js",
+    "scripts": {
+        "build": "node scripts/build.js",
+        "clean": "node scripts/clean.js",
+        "release": "node scripts/release.js",
+        "watch": "node scripts/watch.js",
+        "sync-syntaxdoc": "node scripts/sync-syntaxdoc.js",
+        "syncgithub": "git push -f github hh/hx-for-vscode:dev",
+        "format": "node scripts/format.js",
+        "vspackage": "node scripts/vspackage.js"
+    },
+    "dependencies": {
+        "@babel/types": "7.22.10",
+        "@dcloudio/uni-preprocess": "3.0.0-alpha-4000020240117003",
+        "@emmetio/abbreviation": "2.3.3",
+        "@emmetio/css-abbreviation": "2.1.8",
+        "@emmetio/html-matcher": "0.3.3",
+        "@emmetio/math-expression": "1.0.5",
+        "@emmetio/scanner": "1.0.4",
+        "@emmetio/stream-reader": "2.2.0",
+        "@emmetio/stream-reader-utils": "0.1.0",
+        "@jridgewell/sourcemap-codec": "1.4.15",
+        "@jridgewell/trace-mapping": "0.3.25",
+        "@volar/code-gen": "0.39.5",
+        "@volar/vue-code-gen": "0.39.5",
+        "@vscode/l10n": "0.0.18",
+        "@vue/compiler-core": "3.2.47",
+        "@vue/compiler-dom": "3.2.47",
+        "@vue/compiler-sfc": "3.2.47",
+        "@vue/compiler-ssr": "3.2.47",
+        "@vue/reactivity": "3.2.47",
+        "@vue/reactivity-transform": "3.2.47",
+        "@vue/shared": "3.2.47",
+        "chardet": "1.4.0",
+        "chokidar": "3.5.3",
+        "css-parser2": "0.4.0",
+        "element-helper-json": "2.0.6",
+        "emmet": "2.4.4",
+        "es-abstract": "1.21.1",
+        "fs-extra": "10.1.0",
+        "gridsome-helper-json": "1.0.3",
+        "image-size": "1.0.2",
+        "js-beautify": "1.14.9",
+        "jsonc": "2.0.0",
+        "jsonc-parser": "2.3.1",
+        "magic-string": "0.30.11",
+        "md5": "2.3.0",
+        "pidusage": "^3.0.2",
+        "rimraf": "2.7.1",
+        "save-dev": "^0.0.1-security",
+        "semver": "5.5.1",
+        "string.prototype.matchall": "4.0.8",
+        "stylus": "0.55.0",
+        "typescript": "5.2.2",
+        "typescript-vscode-sh-plugin": "0.6.14",
+        "volar": "0.0.0",
+        "vscode-languageclient": "7.0.0-next.5.1",
+        "vscode-languageserver": "7.0.0-next.3",
+        "vscode-languageserver-protocol": "3.16.0-next.4",
+        "vscode-languageserver-textdocument": "1.0.1",
+        "vscode-languageserver-types": "3.17.5",
+        "vscode-nls": "4.1.2",
+        "vscode-uri": "3.0.7",
+        "vue-onsenui-helper-json": "1.0.2"
+    },
+    "devDependencies": {
+        "@types/fs-extra": "^9.0.13",
+        "@types/glob": "^7.1.4",
+        "@types/md5": "^2.3.2",
+        "@types/minimist": "^1.2.2",
+        "@types/node": "12.x",
+        "@types/pidusage": "^2.0.5",
+        "@types/rimraf": "2.0.2",
+        "@types/semver": "^5.5.0",
+        "@types/string.prototype.matchall": "^4.0.1",
+        "chalk": "^4.1.2",
+        "execa": "^5.1.1",
+        "glob": "7.2.0",
+        "gulp": "^4.0.2",
+        "gulp-uglify-es": "^3.0.0",
+        "merge-options": "^3.0.4",
+        "minimist": "^1.2.5",
+        "mocha-junit-reporter": "^1.17.0",
+        "mocha-multi-reporters": "^1.1.7"
+    }
+}

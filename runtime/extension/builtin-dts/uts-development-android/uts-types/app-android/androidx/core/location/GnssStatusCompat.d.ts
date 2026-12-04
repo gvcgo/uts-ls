@@ -1,0 +1,34 @@
+import GpsStatus from '../../../android/location/GpsStatus';
+import Callback from '../../../androidx/core/location/GnssStatusCompat/Callback';
+import Class from '../../../java/lang/Class';
+import ConstellationType from '../../../androidx/core/location/GnssStatusCompat/ConstellationType';
+import GnssStatus from '../../../android/location/GnssStatus';
+export default class GnssStatusCompat {
+    public static class: Class<GnssStatusCompat>;
+    public static CONSTELLATION_IRNSS: number;
+    public static CONSTELLATION_GLONASS: number;
+    public static CONSTELLATION_QZSS: number;
+    public static CONSTELLATION_UNKNOWN: number;
+    public static CONSTELLATION_SBAS: number;
+    public static CONSTELLATION_GALILEO: number;
+    public static CONSTELLATION_BEIDOU: number;
+    public static CONSTELLATION_GPS: number;
+    static ConstellationType: typeof ConstellationType;
+    static Callback: typeof Callback;
+    public constructor();
+    public getSatelliteCount(): number;
+    public getSvid(param0: number): number;
+    public hasEphemerisData(param0: number): boolean;
+    public hasCarrierFrequencyHz(param0: number): boolean;
+    public getConstellationType(param0: number): number;
+    public hasBasebandCn0DbHz(param0: number): boolean;
+    public usedInFix(param0: number): boolean;
+    public getElevationDegrees(param0: number): number;
+    public getCn0DbHz(param0: number): number;
+    public getBasebandCn0DbHz(param0: number): number;
+    public getAzimuthDegrees(param0: number): number;
+    public getCarrierFrequencyHz(param0: number): number;
+    public hasAlmanacData(param0: number): boolean;
+    public static wrap(param0: GpsStatus): GnssStatusCompat;
+    public static wrap(param0: GnssStatus): GnssStatusCompat;
+}

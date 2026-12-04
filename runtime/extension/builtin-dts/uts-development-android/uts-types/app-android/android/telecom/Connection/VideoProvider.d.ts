@@ -1,0 +1,38 @@
+import VideoProfile from '../../../android/telecom/VideoProfile';
+import Surface from '../../../android/view/Surface';
+import CameraCapabilities from '../../../android/telecom/VideoProfile/CameraCapabilities';
+import Uri from '../../../android/net/Uri';
+import Class from '../../../java/lang/Class';
+export default class VideoProvider {
+    public static class: Class<VideoProvider>;
+    public static SESSION_EVENT_TX_START: number;
+    public static SESSION_EVENT_TX_STOP: number;
+    public static SESSION_MODIFY_REQUEST_FAIL: number;
+    public static SESSION_EVENT_CAMERA_PERMISSION_ERROR: number;
+    public static SESSION_EVENT_RX_PAUSE: number;
+    public static SESSION_MODIFY_REQUEST_INVALID: number;
+    public static SESSION_EVENT_RX_RESUME: number;
+    public static SESSION_MODIFY_REQUEST_REJECTED_BY_REMOTE: number;
+    public static SESSION_EVENT_CAMERA_READY: number;
+    public static SESSION_EVENT_CAMERA_FAILURE: number;
+    public static SESSION_MODIFY_REQUEST_TIMED_OUT: number;
+    public static SESSION_MODIFY_REQUEST_SUCCESS: number;
+    public constructor();
+    public onSetZoom(param0: number): void;
+    public onSetDeviceOrientation(param0: number): void;
+    public changePeerDimensions(param0: number, param1: number): void;
+    public onSetDisplaySurface(param0: Surface): void;
+    public onSetCamera(param0: string): void;
+    public onRequestConnectionDataUsage(): void;
+    public changeCameraCapabilities(param0: CameraCapabilities): void;
+    public onSendSessionModifyResponse(param0: VideoProfile): void;
+    public onSetPreviewSurface(param0: Surface): void;
+    public onSendSessionModifyRequest(param0: VideoProfile, param1: VideoProfile): void;
+    public receiveSessionModifyRequest(param0: VideoProfile): void;
+    public changeVideoQuality(param0: number): void;
+    public onSetPauseImage(param0: Uri): void;
+    public onRequestCameraCapabilities(): void;
+    public receiveSessionModifyResponse(param0: number, param1: VideoProfile, param2: VideoProfile): void;
+    public handleCallSessionEvent(param0: number): void;
+    public setCallDataUsage(param0: number): void;
+}

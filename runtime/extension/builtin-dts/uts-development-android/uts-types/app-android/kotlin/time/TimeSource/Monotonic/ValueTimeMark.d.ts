@@ -1,0 +1,38 @@
+import ComparableTimeMark from '../../../../kotlin/time/ComparableTimeMark';
+import Object from '../../../../java/lang/Object';
+import Class from '../../../../java/lang/Class';
+import TimeMark from '../../../../kotlin/time/TimeMark';
+export default class ValueTimeMark implements ComparableTimeMark {
+    public static class: Class<ValueTimeMark>;
+    public toString(): string;
+    public minus-UwyO8pc(param0: ComparableTimeMark): number;
+    public unbox-impl(): number;
+    public hasPassedNow(): boolean;
+    public plus-LRDsOJo(param0: number): ComparableTimeMark;
+    public hasNotPassedNow(): boolean;
+    public hashCode(): number;
+    public compareTo(param0: ComparableTimeMark): number;
+    public equals(param0: Object): boolean;
+    public minus-LRDsOJo(param0: number): number;
+    public plus-LRDsOJo(param0: number): number;
+    public plus-LRDsOJo(param0: number): TimeMark;
+    public compareTo(param0: Object): number;
+    public minus-LRDsOJo(param0: number): TimeMark;
+    public minus-LRDsOJo(param0: number): ComparableTimeMark;
+    public elapsedNow-UwyO8pc(): number;
+    public static hasNotPassedNow-impl(param0: number): boolean;
+    public static hasPassedNow-impl(param0: number): boolean;
+    public static hashCode-impl(param0: number): number;
+    public static minus-LRDsOJo(param0: number, param1: number): number;
+    public static minus-UwyO8pc(param0: number, param1: ComparableTimeMark): number;
+    public static compareTo-impl(param0: number, param1: ComparableTimeMark): number;
+    public static equals-impl(param0: number, param1: Object): boolean;
+    public static toString-impl(param0: number): string;
+    public static minus-6eNON_k(param0: number, param1: number): number;
+    public static box-impl(param0: number): ValueTimeMark;
+    public static equals-impl0(param0: number, param1: number): boolean;
+    public static constructor-impl(param0: number): number;
+    public static compareTo-6eNON_k(param0: number, param1: number): number;
+    public static plus-LRDsOJo(param0: number, param1: number): number;
+    public static elapsedNow-UwyO8pc(param0: number): number;
+}

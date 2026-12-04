@@ -1,0 +1,30 @@
+import ParsePosition from '../../java/text/ParsePosition';
+import NumberFormat from '../../java/text/NumberFormat';
+import FieldPosition from '../../java/text/FieldPosition';
+import StringBuffer from '../../java/lang/StringBuffer';
+import Object from '../../java/lang/Object';
+import Class from '../../java/lang/Class';
+import Number from '../../java/lang/Number';
+export default class ChoiceFormat extends NumberFormat {
+    public static class: Class<ChoiceFormat>;
+    public constructor(param0: number[], param1: string[]);
+    public constructor(param0: string);
+    public setChoices(param0: number[], param1: string[]): void;
+    public equals(param0: Object): boolean;
+    public format(param0: number): string;
+    public getLimits(): number[];
+    public format(param0: number, param1: StringBuffer, param2: FieldPosition): StringBuffer;
+    public toPattern(): string;
+    public parse(param0: string, param1: ParsePosition): Number;
+    public applyPattern(param0: string): void;
+    public getFormats(): Object[];
+    public format(param0: number, param1: StringBuffer, param2: FieldPosition): StringBuffer;
+    public format(param0: number): string;
+    public clone(): Object;
+    public parse(param0: string): Number;
+    public format(param0: Object, param1: StringBuffer, param2: FieldPosition): StringBuffer;
+    public hashCode(): number;
+    public static nextDouble(param0: number): number;
+    public static previousDouble(param0: number): number;
+    public static nextDouble(param0: number, param1: boolean): number;
+}

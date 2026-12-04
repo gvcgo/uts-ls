@@ -1,0 +1,15 @@
+export enum CarKeyErrorCode{
+    Internal,
+    VehicleNotConnected,
+    AnotherRequestInProgress,
+    SessionNotActive,
+    FunctionUnknown,
+    SecurityViolation,
+    VehicleNotFound,
+    MessageTooLong,
+    RequestTimedOut,
+    EnduringRequestUsingEventMethod,
+    RequestNotInProgress,
+    ClientInBackground,
+    FeatureNotSupported,
+}

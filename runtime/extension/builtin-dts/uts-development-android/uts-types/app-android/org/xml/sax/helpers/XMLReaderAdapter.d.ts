@@ -1,0 +1,35 @@
+import InputSource from '../../../../org/xml/sax/InputSource';
+import Locator from '../../../../org/xml/sax/Locator';
+import XMLReader from '../../../../org/xml/sax/XMLReader';
+import Parser from '../../../../org/xml/sax/Parser';
+import ErrorHandler from '../../../../org/xml/sax/ErrorHandler';
+import DTDHandler from '../../../../org/xml/sax/DTDHandler';
+import Locale from '../../../../java/util/Locale';
+import Attributes from '../../../../org/xml/sax/Attributes';
+import DocumentHandler from '../../../../org/xml/sax/DocumentHandler';
+import Class from '../../../../java/lang/Class';
+import ContentHandler from '../../../../org/xml/sax/ContentHandler';
+import EntityResolver from '../../../../org/xml/sax/EntityResolver';
+export default class XMLReaderAdapter implements Parser, ContentHandler {
+    public static class: Class<XMLReaderAdapter>;
+    public constructor(param0: XMLReader);
+    public constructor();
+    public setEntityResolver(param0: EntityResolver): void;
+    public setErrorHandler(param0: ErrorHandler): void;
+    public setLocale(param0: Locale): void;
+    public endPrefixMapping(param0: string): void;
+    public parse(param0: string): void;
+    public parse(param0: InputSource): void;
+    public startPrefixMapping(param0: string, param1: string): void;
+    public ignorableWhitespace(param0: string[], param1: number, param2: number): void;
+    public endDocument(): void;
+    public endElement(param0: string, param1: string, param2: string): void;
+    public characters(param0: string[], param1: number, param2: number): void;
+    public processingInstruction(param0: string, param1: string): void;
+    public setDTDHandler(param0: DTDHandler): void;
+    public startElement(param0: string, param1: string, param2: string, param3: Attributes): void;
+    public startDocument(): void;
+    public setDocumentLocator(param0: Locator): void;
+    public setDocumentHandler(param0: DocumentHandler): void;
+    public skippedEntity(param0: string): void;
+}

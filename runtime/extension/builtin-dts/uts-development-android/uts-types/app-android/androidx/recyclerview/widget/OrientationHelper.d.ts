@@ -1,0 +1,34 @@
+import Rect from '../../../android/graphics/Rect';
+import 1 from '../../../androidx/recyclerview/widget/OrientationHelper/1';
+import View from '../../../android/view/View';
+import Class from '../../../java/lang/Class';
+import LayoutManager from '../../../androidx/recyclerview/widget/RecyclerView/LayoutManager';
+export default class OrientationHelper {
+    public static class: Class<OrientationHelper>;
+    protected mLayoutManager: LayoutManager;
+    public mTmpRect: Rect;
+    public static HORIZONTAL: number;
+    public static VERTICAL: number;
+    public constructor(param0: LayoutManager, param1: any);
+    public getDecoratedMeasurementInOther(param0: View): number;
+    public offsetChild(param0: View, param1: number): void;
+    public getLayoutManager(): LayoutManager;
+    public getTransformedEndWithDecoration(param0: View): number;
+    public getModeInOther(): number;
+    public onLayoutComplete(): void;
+    public getDecoratedEnd(param0: View): number;
+    public getEndAfterPadding(): number;
+    public getMode(): number;
+    public getStartAfterPadding(): number;
+    public getTransformedStartWithDecoration(param0: View): number;
+    public getEnd(): number;
+    public getEndPadding(): number;
+    public getTotalSpaceChange(): number;
+    public getDecoratedStart(param0: View): number;
+    public getDecoratedMeasurement(param0: View): number;
+    public offsetChildren(param0: number): void;
+    public getTotalSpace(): number;
+    public static createHorizontalHelper(param0: LayoutManager): OrientationHelper;
+    public static createOrientationHelper(param0: LayoutManager, param1: number): OrientationHelper;
+    public static createVerticalHelper(param0: LayoutManager): OrientationHelper;
+}

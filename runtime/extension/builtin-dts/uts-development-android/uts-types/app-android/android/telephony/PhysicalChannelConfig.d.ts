@@ -1,0 +1,33 @@
+import Parcelable from '../../android/os/Parcelable';
+import Object from '../../java/lang/Object';
+import Creator from '../../android/os/Parcelable/Creator';
+import Class from '../../java/lang/Class';
+import Parcel from '../../android/os/Parcel';
+export default class PhysicalChannelConfig implements Parcelable {
+    public static class: Class<PhysicalChannelConfig>;
+    public static CHANNEL_NUMBER_UNKNOWN: number;
+    public static CONNECTION_SECONDARY_SERVING: number;
+    public static PHYSICAL_CELL_ID_UNKNOWN: number;
+    public static CELL_BANDWIDTH_UNKNOWN: number;
+    public static FREQUENCY_UNKNOWN: number;
+    public static PHYSICAL_CELL_ID_MAXIMUM_VALUE: number;
+    public static CREATOR: Creator<any>;
+    public static BAND_UNKNOWN: number;
+    public static CONNECTION_UNKNOWN: number;
+    public static CONNECTION_PRIMARY_SERVING: number;
+    public toString(): string;
+    public getDownlinkChannelNumber(): number;
+    public getPhysicalCellId(): number;
+    public getBand(): number;
+    public getUplinkChannelNumber(): number;
+    public getCellBandwidthDownlinkKhz(): number;
+    public hashCode(): number;
+    public getNetworkType(): number;
+    public equals(param0: Object): boolean;
+    public getConnectionStatus(): number;
+    public getDownlinkFrequencyKhz(): number;
+    public describeContents(): number;
+    public getUplinkFrequencyKhz(): number;
+    public writeToParcel(param0: Parcel, param1: number): void;
+    public getCellBandwidthUplinkKhz(): number;
+}

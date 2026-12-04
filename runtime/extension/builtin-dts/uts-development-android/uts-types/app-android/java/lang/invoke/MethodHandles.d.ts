@@ -1,0 +1,33 @@
+import MethodHandle from '../../../java/lang/invoke/MethodHandle';
+import Member from '../../../java/lang/reflect/Member';
+import Lookup from '../../../java/lang/invoke/MethodHandles/Lookup';
+import List from '../../../java/util/List';
+import MethodType from '../../../java/lang/invoke/MethodType';
+import Class from '../../../java/lang/Class';
+import Object from '../../../java/lang/Object';
+export default class MethodHandles {
+    public static class: Class<MethodHandles>;
+    static Lookup: typeof Lookup;
+    public static permuteArguments(param0: MethodHandle, param1: MethodType, param2: number[]): MethodHandle;
+    public static arrayElementGetter(param0: Class<any>): MethodHandle;
+    public static guardWithTest(param0: MethodHandle, param1: MethodHandle, param2: MethodHandle): MethodHandle;
+    public static explicitCastArguments(param0: MethodHandle, param1: MethodType): MethodHandle;
+    public static filterArguments(param0: MethodHandle, param1: number, param2: MethodHandle[]): MethodHandle;
+    public static reflectAs<T>(param0: Class<any>, param1: MethodHandle): Member;
+    public static arrayElementSetter(param0: Class<any>): MethodHandle;
+    public static filterReturnValue(param0: MethodHandle, param1: MethodHandle): MethodHandle;
+    public static lookup(): Lookup;
+    public static invoker(param0: MethodType): MethodHandle;
+    public static spreadInvoker(param0: MethodType, param1: number): MethodHandle;
+    public static dropArguments(param0: MethodHandle, param1: number, param2: List<any>): MethodHandle;
+    public static throwException(param0: Class<any>, param1: Class<any>): MethodHandle;
+    public static constant(param0: Class<any>, param1: Object): MethodHandle;
+    public static insertArguments(param0: MethodHandle, param1: number, param2: Object[]): MethodHandle;
+    public static catchException(param0: MethodHandle, param1: Class<any>, param2: MethodHandle): MethodHandle;
+    public static foldArguments(param0: MethodHandle, param1: MethodHandle): MethodHandle;
+    public static publicLookup(): Lookup;
+    public static identity(param0: Class<any>): MethodHandle;
+    public static exactInvoker(param0: MethodType): MethodHandle;
+    public static collectArguments(param0: MethodHandle, param1: number, param2: MethodHandle): MethodHandle;
+    public static dropArguments(param0: MethodHandle, param1: number, param2: Class<any>[]): MethodHandle;
+}

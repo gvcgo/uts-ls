@@ -1,0 +1,33 @@
+import Class from '../../../java/lang/Class';
+export default class Constants {
+    public static class: Class<Constants>;
+    public static CHARSET_ISO_8859_5: string;
+    public static CHARSET_WINDOWS_1253: string;
+    public static CHARSET_IBM855: string;
+    public static CHARSET_TIS620: string;
+    public static CHARSET_SHIFT_JIS: string;
+    public static CHARSET_WINDOWS_1255: string;
+    public static CHARSET_WINDOWS_1252: string;
+    public static CHARSET_WINDOWS_1251: string;
+    public static CHARSET_UTF_16LE: string;
+    public static CHARSET_X_ISO_10646_UCS_4_3412: string;
+    public static CHARSET_EUC_KR: string;
+    public static CHARSET_ISO_2022_KR: string;
+    public static CHARSET_ISO_8859_7: string;
+    public static CHARSET_ISO_8859_8: string;
+    public static CHARSET_MACCYRILLIC: string;
+    public static CHARSET_IBM866: string;
+    public static CHARSET_UTF_16BE: string;
+    public static CHARSET_KOI8_R: string;
+    public static CHARSET_BIG5: string;
+    public static CHARSET_EUC_TW: string;
+    public static CHARSET_ISO_2022_CN: string;
+    public static CHARSET_ISO_2022_JP: string;
+    public static CHARSET_X_ISO_10646_UCS_4_2143: string;
+    public static CHARSET_UTF_32BE: string;
+    public static CHARSET_HZ_GB_2312: string;
+    public static CHARSET_UTF_8: string;
+    public static CHARSET_UTF_32LE: string;
+    public static CHARSET_EUC_JP: string;
+    public constructor();
+}

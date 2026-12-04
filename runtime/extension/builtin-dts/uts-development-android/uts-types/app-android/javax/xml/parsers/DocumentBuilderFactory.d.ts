@@ -1,0 +1,32 @@
+import DocumentBuilder from '../../../javax/xml/parsers/DocumentBuilder';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+import ClassLoader from '../../../java/lang/ClassLoader';
+import Schema from '../../../javax/xml/validation/Schema';
+export default class DocumentBuilderFactory {
+    public static class: Class<DocumentBuilderFactory>;
+    protected constructor();
+    public setExpandEntityReferences(param0: boolean): void;
+    public isCoalescing(): boolean;
+    public setIgnoringComments(param0: boolean): void;
+    public setFeature(param0: string, param1: boolean): void;
+    public setXIncludeAware(param0: boolean): void;
+    public setIgnoringElementContentWhitespace(param0: boolean): void;
+    public getAttribute(param0: string): Object;
+    public isExpandEntityReferences(): boolean;
+    public setSchema(param0: Schema): void;
+    public newDocumentBuilder(): DocumentBuilder;
+    public isNamespaceAware(): boolean;
+    public setNamespaceAware(param0: boolean): void;
+    public isIgnoringComments(): boolean;
+    public setValidating(param0: boolean): void;
+    public isIgnoringElementContentWhitespace(): boolean;
+    public setCoalescing(param0: boolean): void;
+    public getSchema(): Schema;
+    public isValidating(): boolean;
+    public setAttribute(param0: string, param1: Object): void;
+    public getFeature(param0: string): boolean;
+    public isXIncludeAware(): boolean;
+    public static newInstance(): DocumentBuilderFactory;
+    public static newInstance(param0: string, param1: ClassLoader): DocumentBuilderFactory;
+}

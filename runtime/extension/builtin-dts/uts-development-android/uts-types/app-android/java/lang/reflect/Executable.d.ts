@@ -1,0 +1,30 @@
+import GenericDeclaration from '../../../java/lang/reflect/GenericDeclaration';
+import AccessibleObject from '../../../java/lang/reflect/AccessibleObject';
+import TypeVariable from '../../../java/lang/reflect/TypeVariable';
+import Member from '../../../java/lang/reflect/Member';
+import Type from '../../../java/lang/reflect/Type';
+import Parameter from '../../../java/lang/reflect/Parameter';
+import Annotation from '../../../java/lang/annotation/Annotation';
+import Class from '../../../java/lang/Class';
+export default class Executable extends AccessibleObject implements Member, GenericDeclaration {
+    public static class: Class<Executable>;
+    public constructor();
+    public getParameters(): Parameter[];
+    public isAnnotationPresent(param0: Class<any>): boolean;
+    public getTypeParameters(): TypeVariable<any>[];
+    public getExceptionTypes(): Class<any>[];
+    public getGenericExceptionTypes(): Type[];
+    public getGenericParameterTypes(): Type[];
+    public getName(): string;
+    public getModifiers(): number;
+    public isVarArgs(): boolean;
+    public isSynthetic(): boolean;
+    public getParameterAnnotations(): Annotation[][];
+    public getParameterTypes(): Class<any>[];
+    public getDeclaredAnnotations(): Annotation[];
+    public getParameterCount(): number;
+    public getDeclaringClass(): Class<any>;
+    public getAnnotation<T>(param0: Class<any>): Annotation;
+    public getAnnotationsByType<T>(param0: Class<any>): Annotation[];
+    public toGenericString(): string;
+}

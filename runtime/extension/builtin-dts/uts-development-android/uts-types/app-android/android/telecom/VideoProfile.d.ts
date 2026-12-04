@@ -1,0 +1,33 @@
+import Parcelable from '../../android/os/Parcelable';
+import CameraCapabilities from '../../android/telecom/VideoProfile/CameraCapabilities';
+import Creator from '../../android/os/Parcelable/Creator';
+import Class from '../../java/lang/Class';
+import Parcel from '../../android/os/Parcel';
+export default class VideoProfile implements Parcelable {
+    public static class: Class<VideoProfile>;
+    public static QUALITY_MEDIUM: number;
+    public static QUALITY_DEFAULT: number;
+    public static STATE_RX_ENABLED: number;
+    public static QUALITY_LOW: number;
+    public static STATE_TX_ENABLED: number;
+    public static CREATOR: Creator<any>;
+    public static STATE_BIDIRECTIONAL: number;
+    public static STATE_AUDIO_ONLY: number;
+    public static QUALITY_HIGH: number;
+    public static STATE_PAUSED: number;
+    static CameraCapabilities: typeof CameraCapabilities;
+    public constructor(param0: number);
+    public constructor(param0: number, param1: number);
+    public getQuality(): number;
+    public toString(): string;
+    public describeContents(): number;
+    public getVideoState(): number;
+    public writeToParcel(param0: Parcel, param1: number): void;
+    public static videoStateToString(param0: number): string;
+    public static isBidirectional(param0: number): boolean;
+    public static isVideo(param0: number): boolean;
+    public static isReceptionEnabled(param0: number): boolean;
+    public static isTransmissionEnabled(param0: number): boolean;
+    public static isPaused(param0: number): boolean;
+    public static isAudioOnly(param0: number): boolean;
+}

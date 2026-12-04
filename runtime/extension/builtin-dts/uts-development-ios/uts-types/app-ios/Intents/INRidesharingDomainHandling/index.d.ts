@@ -1,0 +1,2 @@
+export interface INRidesharingDomainHandling<INRidesharingDomainHandling> extends INGetRideStatusIntentHandling, NSObjectProtocol, INRequestRideIntentHandling, INListRideOptionsIntentHandling{
+}

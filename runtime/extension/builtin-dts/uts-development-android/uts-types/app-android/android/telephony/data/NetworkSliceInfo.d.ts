@@ -1,0 +1,32 @@
+import Parcelable from '../../../android/os/Parcelable';
+import Object from '../../../java/lang/Object';
+import Creator from '../../../android/os/Parcelable/Creator';
+import Class from '../../../java/lang/Class';
+import Parcel from '../../../android/os/Parcel';
+import Builder from '../../../android/telephony/data/NetworkSliceInfo/Builder';
+export default class NetworkSliceInfo implements Parcelable {
+    public static class: Class<NetworkSliceInfo>;
+    public static SLICE_STATUS_ALLOWED: number;
+    public static SLICE_DIFFERENTIATOR_NO_SLICE: number;
+    public static SLICE_SERVICE_TYPE_URLLC: number;
+    public static SLICE_SERVICE_TYPE_EMBB: number;
+    public static CREATOR: Creator<any>;
+    public static SLICE_STATUS_REJECTED_NOT_AVAILABLE_IN_REGISTERED_AREA: number;
+    public static SLICE_STATUS_CONFIGURED: number;
+    public static SLICE_SERVICE_TYPE_NONE: number;
+    public static SLICE_STATUS_DEFAULT_CONFIGURED: number;
+    public static SLICE_SERVICE_TYPE_MIOT: number;
+    public static SLICE_STATUS_REJECTED_NOT_AVAILABLE_IN_PLMN: number;
+    public static SLICE_STATUS_UNKNOWN: number;
+    static Builder: typeof Builder;
+    public toString(): string;
+    public equals(param0: Object): boolean;
+    public describeContents(): number;
+    public getSliceServiceType(): number;
+    public getSliceDifferentiator(): number;
+    public getStatus(): number;
+    public writeToParcel(param0: Parcel, param1: number): void;
+    public getMappedHplmnSliceServiceType(): number;
+    public getMappedHplmnSliceDifferentiator(): number;
+    public hashCode(): number;
+}

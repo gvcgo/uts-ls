@@ -1,0 +1,2 @@
+export interface DDDiscoveryExtensionConfigurationProtocol<DDDiscoveryExtensionConfigurationProtocol> extends AppExtensionConfiguration{
+}

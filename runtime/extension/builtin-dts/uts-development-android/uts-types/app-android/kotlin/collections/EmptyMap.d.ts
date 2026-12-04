@@ -1,0 +1,35 @@
+import Void from '../../java/lang/Void';
+import Collection from '../../java/util/Collection';
+import Set from '../../java/util/Set';
+import KMappedMarker from '../../kotlin/jvm/internal/markers/KMappedMarker';
+import Serializable from '../../java/io/Serializable';
+import Map from '../../java/util/Map';
+import Object from '../../java/lang/Object';
+import Class from '../../java/lang/Class';
+export default class EmptyMap implements Map, Serializable, KMappedMarker {
+    public static class: Class<EmptyMap>;
+    public static INSTANCE: EmptyMap;
+    public static toString(): string;
+    public static getKeys(): Set<any>;
+    public static values(): Collection<any>;
+    public static remove(param0: Object): Void;
+    public static getSize(): number;
+    public static putAll(param0: Map<any, any>): void;
+    public static keySet(): Set<any>;
+    public static containsKey(param0: Object | undefined): boolean;
+    public static remove(param0: Object): Object;
+    public static getValues(): Collection<any>;
+    public static clear(): void;
+    public static containsValue(param0: Void): boolean;
+    public static hashCode(): number;
+    public static get(param0: Object): Object;
+    public static equals(param0: Object | undefined): boolean;
+    public static containsValue(param0: Object): boolean;
+    public static isEmpty(): boolean;
+    public static getEntries(): Set<any>;
+    public static put(param0: Object, param1: Object): Object;
+    public static get(param0: Object | undefined): Void | undefined;
+    public static size(): number;
+    public static put(param0: Object, param1: Void): Void;
+    public static entrySet(): Set<any>;
+}

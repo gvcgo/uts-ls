@@ -1,0 +1,32 @@
+import SyncParams from '../../android/media/SyncParams';
+import Surface from '../../android/view/Surface';
+import MediaTimestamp from '../../android/media/MediaTimestamp';
+import Callback from '../../android/media/MediaSync/Callback';
+import AudioTrack from '../../android/media/AudioTrack';
+import ByteBuffer from '../../java/nio/ByteBuffer';
+import OnErrorListener from '../../android/media/MediaSync/OnErrorListener';
+import Handler from '../../android/os/Handler';
+import Class from '../../java/lang/Class';
+import PlaybackParams from '../../android/media/PlaybackParams';
+export default class MediaSync {
+    public static class: Class<MediaSync>;
+    public static MEDIASYNC_ERROR_AUDIOTRACK_FAIL: number;
+    public static MEDIASYNC_ERROR_SURFACE_FAIL: number;
+    static OnErrorListener: typeof OnErrorListener;
+    static Callback: typeof Callback;
+    public constructor();
+    public setPlaybackParams(param0: PlaybackParams): void;
+    public setSyncParams(param0: SyncParams): void;
+    public flush(): void;
+    public setSurface(param0: Surface): void;
+    public release(): void;
+    public setOnErrorListener(param0: OnErrorListener, param1: Handler): void;
+    public createInputSurface(): Surface;
+    protected finalize(): void;
+    public setAudioTrack(param0: AudioTrack): void;
+    public setCallback(param0: Callback, param1: Handler): void;
+    public getSyncParams(): SyncParams;
+    public getPlaybackParams(): PlaybackParams;
+    public queueAudio(param0: ByteBuffer, param1: number, param2: number): void;
+    public getTimestamp(): MediaTimestamp;
+}

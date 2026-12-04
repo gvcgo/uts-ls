@@ -1,0 +1,17 @@
+export enum AbsoluteUnit {
+    MONTH,
+    THURSDAY,
+    SUNDAY,
+    HOUR,
+    TUESDAY,
+    FRIDAY,
+    WEDNESDAY,
+    MONDAY,
+    QUARTER,
+    YEAR,
+    NOW,
+    SATURDAY,
+    MINUTE,
+    WEEK,
+    DAY,
+}

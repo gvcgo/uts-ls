@@ -1,0 +1,34 @@
+import Context from '../../../android/content/Context';
+import Bundle from '../../../android/os/Bundle';
+import ParcelFileDescriptor from '../../../android/os/ParcelFileDescriptor';
+import Uri from '../../../android/net/Uri';
+import CancellationSignal from '../../../android/os/CancellationSignal';
+import HashMap from '../../../java/util/HashMap';
+import ContentProvider from '../../../android/content/ContentProvider';
+import File from '../../../java/io/File';
+import ProviderInfo from '../../../android/content/pm/ProviderInfo';
+import PathStrategy from '../../../androidx/core/content/FileProvider/PathStrategy';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+import ContentValues from '../../../android/content/ContentValues';
+import Cursor from '../../../android/database/Cursor';
+export default class FileProvider extends ContentProvider {
+    public static class: Class<FileProvider>;
+    public constructor();
+    public onCreate(): boolean;
+    public update(param0: Uri, param1: ContentValues, param2: Bundle): number;
+    public update(param0: Uri, param1: ContentValues, param2: string, param3: string[]): number;
+    public delete(param0: Uri, param1: string, param2: string[]): number;
+    public openFile(param0: Uri, param1: string): ParcelFileDescriptor;
+    public query(param0: Uri, param1: string[], param2: Bundle, param3: CancellationSignal): Cursor;
+    public insert(param0: Uri, param1: ContentValues, param2: Bundle): Uri;
+    public insert(param0: Uri, param1: ContentValues): Uri;
+    public getType(param0: Uri): string;
+    public attachInfo(param0: Context, param1: ProviderInfo): void;
+    public query(param0: Uri, param1: string[], param2: string, param3: string[], param4: string, param5: CancellationSignal): Cursor;
+    public delete(param0: Uri, param1: Bundle): number;
+    public openFile(param0: Uri, param1: string, param2: CancellationSignal): ParcelFileDescriptor;
+    public query(param0: Uri, param1: string[], param2: string, param3: string[], param4: string): Cursor;
+    public static getUriForFile(param0: Context, param1: string, param2: File, param3: string): Uri;
+    public static getUriForFile(param0: Context, param1: string, param2: File): Uri;
+}

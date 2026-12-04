@@ -1,0 +1,34 @@
+import Context from '../../../android/content/Context';
+import List from '../../../java/util/List';
+import AttributeSet from '../../../android/util/AttributeSet';
+import Transformation from '../../../android/view/animation/Transformation';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+import Animation from '../../../android/view/animation/Animation';
+export default class AnimationSet extends Animation {
+    public static class: Class<AnimationSet>;
+    public constructor(param0: Context, param1: AttributeSet);
+    public constructor(param0: boolean);
+    public setFillAfter(param0: boolean): void;
+    protected clone(): Animation;
+    protected clone(): AnimationSet;
+    public getDuration(): number;
+    public getAnimations(): List<any>;
+    public getTransformation(param0: number, param1: Transformation, param2: number): boolean;
+    public restrictDuration(param0: number): void;
+    public initialize(param0: number, param1: number, param2: number, param3: number): void;
+    public setRepeatMode(param0: number): void;
+    public computeDurationHint(): number;
+    public willChangeBounds(): boolean;
+    public setFillBefore(param0: boolean): void;
+    public setDuration(param0: number): void;
+    public getTransformation(param0: number, param1: Transformation): boolean;
+    public setStartTime(param0: number): void;
+    public scaleCurrentDuration(param0: number): void;
+    public setStartOffset(param0: number): void;
+    public willChangeTransformationMatrix(): boolean;
+    protected clone(): Object;
+    public reset(): void;
+    public getStartTime(): number;
+    public addAnimation(param0: Animation): void;
+}

@@ -1,0 +1,37 @@
+import KeyEvent from '../../../android/view/KeyEvent';
+import CharSequence from '../../../java/lang/CharSequence';
+import Spannable from '../../../android/text/Spannable';
+import View from '../../../android/view/View';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+import Editable from '../../../android/text/Editable';
+export default class MetaKeyKeyListener {
+    public static class: Class<MetaKeyKeyListener>;
+    public static META_ALT_ON: number;
+    public static META_CAP_LOCKED: number;
+    public static META_SYM_ON: number;
+    public static META_ALT_LOCKED: number;
+    public static META_SYM_LOCKED: number;
+    public static META_SHIFT_ON: number;
+    public constructor();
+    public clearMetaKeyState(param0: View, param1: Editable, param2: number): void;
+    public clearMetaKeyState(param0: number, param1: number): number;
+    public onKeyUp(param0: View, param1: Editable, param2: number, param3: KeyEvent): boolean;
+    public onKeyDown(param0: View, param1: Editable, param2: number, param3: KeyEvent): boolean;
+    public static resetMetaState(param0: Spannable): void;
+    public static getMetaState(param0: number): number;
+    public static handleKeyDown(param0: number, param1: number, param2: KeyEvent): number;
+    public static getMetaState(param0: CharSequence, param1: number): number;
+    public static getMetaState(param0: CharSequence): number;
+    public static isMetaTracker(param0: CharSequence, param1: Object): boolean;
+    protected static resetLockedMeta(param0: Spannable): void;
+    public static getMetaState(param0: CharSequence, param1: number, param2: KeyEvent): number;
+    public static resetLockedMeta(param0: number): number;
+    public static handleKeyUp(param0: number, param1: number, param2: KeyEvent): number;
+    public static adjustMetaAfterKeypress(param0: number): number;
+    public static getMetaState(param0: CharSequence, param1: KeyEvent): number;
+    public static isSelectingMetaTracker(param0: CharSequence, param1: Object): boolean;
+    public static getMetaState(param0: number, param1: number): number;
+    public static adjustMetaAfterKeypress(param0: Spannable): void;
+    public static clearMetaKeyState(param0: Editable, param1: number): void;
+}

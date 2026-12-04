@@ -1,0 +1,2 @@
+export class DynamicIslandExpandedContent<Content>{
+}

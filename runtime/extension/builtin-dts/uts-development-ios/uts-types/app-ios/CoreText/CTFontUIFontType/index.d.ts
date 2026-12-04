@@ -1,0 +1,33 @@
+/**
+ * Constants that represent the specific user-interface purpose to specify for font creation.
+ */
+export enum CTFontUIFontType{
+    none,
+    user,
+    userFixedPitch,
+    system,
+    emphasizedSystem,
+    smallSystem,
+    smallEmphasizedSystem,
+    miniSystem,
+    miniEmphasizedSystem,
+    views,
+    application,
+    label,
+    menuTitle,
+    menuItem,
+    menuItemMark,
+    menuItemCmdKey,
+    windowTitle,
+    pushButton,
+    utilityWindowTitle,
+    alertHeader,
+    systemDetail,
+    emphasizedSystemDetail,
+    toolbar,
+    smallToolbar,
+    message,
+    palette,
+    toolTip,
+    controlContent,
+}

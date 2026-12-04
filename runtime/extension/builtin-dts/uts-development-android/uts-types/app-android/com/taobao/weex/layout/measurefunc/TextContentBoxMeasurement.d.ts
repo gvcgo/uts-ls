@@ -1,0 +1,36 @@
+import Spanned from '../../../../../android/text/Spanned';
+import Spannable from '../../../../../android/text/Spannable';
+import AtomicReference from '../../../../../java/util/concurrent/atomic/AtomicReference';
+import ContentBoxMeasurement from '../../../../../com/taobao/weex/layout/ContentBoxMeasurement';
+import Editable from '../../../../../android/text/Editable';
+import { TruncateAt } from '../../../../../android/text/TextUtils/TruncateAt';
+import { WXTextDecoration } from '../../../../../com/taobao/weex/ui/component/WXTextDecoration';
+import Layout from '../../../../../android/text/Layout';
+import TextPaint from '../../../../../android/text/TextPaint';
+import { Alignment } from '../../../../../android/text/Layout/Alignment';
+import Map from '../../../../../java/util/Map';
+import Canvas from '../../../../../android/graphics/Canvas';
+import Object from '../../../../../java/lang/Object';
+import Class from '../../../../../java/lang/Class';
+import WXComponent from '../../../../../com/taobao/weex/ui/component/WXComponent';
+export default class TextContentBoxMeasurement extends ContentBoxMeasurement {
+    public static class: Class<TextContentBoxMeasurement>;
+    protected mTextPaint: TextPaint;
+    protected mColor: number;
+    protected mAlignment: Alignment;
+    protected mIsColorSet: boolean;
+    protected mFontWeight: number;
+    protected mFontFamily: string;
+    protected mLineHeight: number;
+    protected mFontStyle: number;
+    protected mFontSize: number;
+    protected mTextDecoration: WXTextDecoration;
+    public constructor(param0: WXComponent<any>);
+    public measureInternal(param0: number, param1: number, param2: number, param3: number): void;
+    protected createSpanned(param0: string): Spanned;
+    protected setSpan(param0: Spannable, param1: Object, param2: number, param3: number, param4: number): void;
+    public forceRelayout(): void;
+    protected updateSpannable(param0: Spannable, param1: number): void;
+    public layoutBefore(): void;
+    public layoutAfter(param0: number, param1: number): void;
+}

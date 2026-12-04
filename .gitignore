@@ -1,4 +1,3 @@
-node_modules/
-.data/
-runtime/
+/node_modules/
+/.data/
 dcloud-ide*.vsix

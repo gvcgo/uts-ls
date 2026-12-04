@@ -1,0 +1,36 @@
+import Bundle from '../../../android/os/Bundle';
+import Flags from '../../../androidx/core/view/ContentInfoCompat/Flags';
+import Builder from '../../../androidx/core/view/ContentInfoCompat/Builder';
+import Uri from '../../../android/net/Uri';
+import Pair from '../../../android/util/Pair';
+import Source from '../../../androidx/core/view/ContentInfoCompat/Source';
+import Predicate from '../../../androidx/core/util/Predicate';
+import ClipData from '../../../android/content/ClipData';
+import List from '../../../java/util/List';
+import ClipDescription from '../../../android/content/ClipDescription';
+import Class from '../../../java/lang/Class';
+export default class ContentInfoCompat {
+    public static class: Class<ContentInfoCompat>;
+    public mExtras: Bundle;
+    public mLinkUri: Uri;
+    public mSource: number;
+    public mFlags: number;
+    public mClip: ClipData;
+    public static SOURCE_INPUT_METHOD: number;
+    public static SOURCE_CLIPBOARD: number;
+    public static FLAG_CONVERT_TO_PLAIN_TEXT: number;
+    public static SOURCE_APP: number;
+    public static SOURCE_DRAG_AND_DROP: number;
+    static Flags: typeof Flags;
+    static Source: typeof Source;
+    public constructor(param0: Builder);
+    public toString(): string;
+    public getSource(): number;
+    public getExtras(): Bundle;
+    public getClip(): ClipData;
+    public getLinkUri(): Uri;
+    public getFlags(): number;
+    public partition(param0: Predicate<any>): Pair<any, any>;
+    public static sourceToString(param0: number): string;
+    public static flagsToString(param0: number): string;
+}

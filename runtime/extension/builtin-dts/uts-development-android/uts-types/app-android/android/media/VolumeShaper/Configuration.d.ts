@@ -1,0 +1,30 @@
+import Parcelable from '../../../android/os/Parcelable';
+import Creator from '../../../android/os/Parcelable/Creator';
+import Parcel from '../../../android/os/Parcel';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+import Builder from '../../../android/media/VolumeShaper/Configuration/Builder';
+export default class Configuration implements Parcelable {
+    public static class: Class<Configuration>;
+    public static INTERPOLATOR_TYPE_CUBIC_MONOTONIC: number;
+    public static SCURVE_RAMP: Configuration;
+    public static SINE_RAMP: Configuration;
+    public static CREATOR: Creator<any>;
+    public static INTERPOLATOR_TYPE_LINEAR: number;
+    public static INTERPOLATOR_TYPE_CUBIC: number;
+    public static LINEAR_RAMP: Configuration;
+    public static CUBIC_RAMP: Configuration;
+    public static INTERPOLATOR_TYPE_STEP: number;
+    static Builder: typeof Builder;
+    public constructor();
+    public toString(): string;
+    public equals(param0: Object): boolean;
+    public getDuration(): number;
+    public describeContents(): number;
+    public getTimes(): number[];
+    public getInterpolatorType(): number;
+    public getVolumes(): number[];
+    public writeToParcel(param0: Parcel, param1: number): void;
+    public hashCode(): number;
+    public static getMaximumCurvePoints(): number;
+}

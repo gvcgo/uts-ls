@@ -1,0 +1,33 @@
+import Socket from '../../java/net/Socket';
+import Parcelable from '../../android/os/Parcelable';
+import URL from '../../java/net/URL';
+import Creator from '../../android/os/Parcelable/Creator';
+import Parcel from '../../android/os/Parcel';
+import SocketFactory from '../../javax/net/SocketFactory';
+import InetAddress from '../../java/net/InetAddress';
+import DatagramSocket from '../../java/net/DatagramSocket';
+import Proxy from '../../java/net/Proxy';
+import URLConnection from '../../java/net/URLConnection';
+import FileDescriptor from '../../java/io/FileDescriptor';
+import Object from '../../java/lang/Object';
+import Class from '../../java/lang/Class';
+export default class Network implements Parcelable {
+    public static class: Class<Network>;
+    public static CREATOR: Creator<any>;
+    public constructor();
+    public toString(): string;
+    public openConnection(param0: URL): URLConnection;
+    public equals(param0: Object): boolean;
+    public bindSocket(param0: FileDescriptor): void;
+    public getSocketFactory(): SocketFactory;
+    public getNetworkHandle(): number;
+    public describeContents(): number;
+    public getByName(param0: string): InetAddress;
+    public openConnection(param0: URL, param1: Proxy): URLConnection;
+    public bindSocket(param0: Socket): void;
+    public writeToParcel(param0: Parcel, param1: number): void;
+    public getAllByName(param0: string): InetAddress[];
+    public bindSocket(param0: DatagramSocket): void;
+    public hashCode(): number;
+    public static fromNetworkHandle(param0: number): Network;
+}

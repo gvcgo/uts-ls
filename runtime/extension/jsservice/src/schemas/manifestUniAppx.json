@@ -1,0 +1,2487 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "title": "基础配置",
+  "additionalProperties": false,
+  "description": "<a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/collocation/manifest'>配置指南</a>",
+  "markdownDescription": "[配置指南](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest)",
+  "definitions": {
+    "ChannelListItem": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "title": "渠道标识"
+        },
+        "name": {
+          "type": "string",
+          "title": "可视化界面显示的渠道名称"
+        }
+      }
+    }
+  },
+  "properties": {
+    "appid": {
+      "type": "string",
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "√",
+            "unixVer": "3.9"
+          },
+          "ios": {
+            "osVer": "12.0",
+            "uniVer": "√",
+            "unixVer": "4.11"
+          },
+          "harmony": {
+            "osVer": "5.0.0",
+            "uniVer": "4.23",
+            "unixVer": "4.61"
+          }
+        },
+        "web": {
+          "uniVer": "√",
+          "unixVer": "4.0"
+        }
+      },
+      "title": "uni-app应用标识(AppID)",
+      "readOnly": false,
+      "description": "<a style='color:#298bdb' href='https://ask.dcloud.net.cn/article/35907'>DCloud AppID 使用说明</a>",
+      "markdownDescription": "[DCloud AppID 使用说明](https://ask.dcloud.net.cn/article/35907)"
+    },
+    "name": {
+      "type": "string",
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "√",
+            "unixVer": "3.9"
+          },
+          "ios": {
+            "osVer": "12.0",
+            "uniVer": "√",
+            "unixVer": "4.11"
+          },
+          "harmony": {
+            "osVer": "5.0.0",
+            "uniVer": "4.23",
+            "unixVer": "4.61"
+          }
+        },
+        "web": {
+          "uniVer": "√",
+          "unixVer": "4.0"
+        }
+      },
+      "title": "应用名称"
+    },
+    "description": {
+      "type": "string",
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "√",
+            "unixVer": "3.9"
+          },
+          "ios": {
+            "osVer": "12.0",
+            "uniVer": "√",
+            "unixVer": "4.11"
+          },
+          "harmony": {
+            "osVer": "5.0.0",
+            "uniVer": "4.23",
+            "unixVer": "4.61"
+          }
+        },
+        "web": {
+          "uniVer": "√",
+          "unixVer": "4.0"
+        }
+      },
+      "title": "应用描述"
+    },
+    "versionName": {
+      "type": "string",
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "√",
+            "unixVer": "3.9"
+          },
+          "ios": {
+            "osVer": "12.0",
+            "uniVer": "√",
+            "unixVer": "4.11"
+          },
+          "harmony": {
+            "osVer": "5.0.0",
+            "uniVer": "4.23",
+            "unixVer": "4.61"
+          }
+        },
+        "web": {
+          "uniVer": "√",
+          "unixVer": "4.0"
+        }
+      },
+      "title": "应用版本名称"
+    },
+    "versionCode": {
+      "type": "integer",
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "√",
+            "unixVer": "3.9"
+          },
+          "ios": {
+            "osVer": "12.0",
+            "uniVer": "√",
+            "unixVer": "4.11"
+          },
+          "harmony": {
+            "osVer": "5.0.0",
+            "uniVer": "4.23",
+            "unixVer": "4.61"
+          }
+        },
+        "web": {
+          "uniVer": "√",
+          "unixVer": "4.0"
+        }
+      },
+      "title": "应用版本号",
+      "description": "应用版本号，必须是整数，取值范围1~2147483647；升级时必须高于上一次设置的值。"
+    },
+    "locale": {
+      "type": "string",
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "ios": {
+            "osVer": "12.0",
+            "uniVer": "√",
+            "unixVer": "x"
+          }
+        },
+        "web": {
+          "uniVer": "√",
+          "unixVer": "x"
+        }
+      },
+      "title": "默认语言",
+      "enum": [
+        ""
+      ]
+    },
+    "fallbackLocale": {
+      "type": "string",
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "√",
+            "unixVer": "x"
+          },
+          "ios": {
+            "osVer": "12.0",
+            "uniVer": "√",
+            "unixVer": "x"
+          }
+        },
+        "web": {
+          "uniVer": "√",
+          "unixVer": "x"
+        }
+      },
+      "title": "默认回退语言",
+      "enum": [
+        ""
+      ]
+    },
+    "uni-app-x": {
+      "type": "object",
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "x",
+            "unixVer": "3.9"
+          },
+          "ios": {
+            "osVer": "12.0",
+            "uniVer": "x",
+            "unixVer": "4.11"
+          },
+          "harmony": {
+            "osVer": "5.0.0",
+            "uniVer": "x",
+            "unixVer": "4.61"
+          }
+        },
+        "web": {
+          "uniVer": "x",
+          "unixVer": "4.0"
+        }
+      },
+      "title": "UNI-APP-X配置",
+      "description": "存在uni-app-x节点则表示为uni-app x项目",
+      "properties": {
+        "flex-direction": {
+          "type": "string",
+          "title": "uvue页面默认flex排列方向",
+          "defaultValue": "column",
+          "enum": [
+            "row",
+            "row-reverse",
+            "column",
+            "column-reverse"
+          ],
+          "enumMetadatas": {
+            "row": {
+              "description": "从左到右"
+            },
+            "row-reverse": {
+              "description": "从右到左"
+            },
+            "column": {
+              "description": "从上到下"
+            },
+            "column-reverse": {
+              "description": "与 column 相反"
+            }
+          }
+        }
+      }
+    },
+    "app": {
+      "type": "object",
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "√",
+            "unixVer": "3.9"
+          },
+          "ios": {
+            "osVer": "12.0",
+            "uniVer": "√",
+            "unixVer": "4.11"
+          }
+        },
+        "web": {
+          "uniVer": "x",
+          "unixVer": "x"
+        }
+      },
+      "title": "APP配置",
+      "description": "App平台（原生App）配置",
+      "properties": {
+        "defaultAppTheme": {
+          "type": "string",
+          "uniPlatform": {
+            "app": {
+              "android": {
+                "osVer": "5.0",
+                "uniVer": "x",
+                "unixVer": "4.18"
+              },
+              "ios": {
+                "osVer": "12.0",
+                "uniVer": "x",
+                "unixVer": "4.18"
+              }
+            }
+          },
+          "enum": ["auto", "light", "dark"],
+          "enumMetadatas": {
+            "auto": {
+              "description": "跟随系统主题"
+            },
+            "light": {
+              "description": "浅色主题"
+            },
+            "dark": {
+              "description": "深色主题"
+            }
+          },
+          "defaultValue": "light",
+          "title": "应用默认主题配置",
+          "description": "应用默认主题，可取值 light/dark/auto，默认值为 light。应用主题适配<a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/collocation/themejson.html'>参考文档</a>",
+          "markdownDescription": "应用默认主题，可取值 light/dark/auto，默认值为 light。应用主题适配[参考文档](https://doc.dcloud.net.cn/uni-app-x/collocation/themejson.html)"
+        },
+        "distribute": {
+          "type": "object",
+          "title": "DISTRIBUTE配置",
+          "description": "App平台发布配置",
+          "properties": {
+            "syncDebug": {
+              "type": "boolean",
+              "defaultValue": "false",
+              "title": "是否为自定义调试基座"
+            },
+            "icons": {
+              "type": "object",
+              "title": "App平台图标配置",
+              "description": "Android、iOS平台应用图标配置。云打包后生效，建议在HBuilderX中 manifest.json 的可视化界面操作，不推荐手动在源码视图中修改。",
+              "properties": {
+                "android": {
+                  "type": "object",
+                  "title": "Android图标配置",
+                  "properties": {
+                    "hdpi": {
+                      "type": "string",
+                      "title": "72x72图标",
+                      "description": "高分屏设备应用图标，分辨率要求72x72"
+                    },
+                    "xhdpi": {
+                      "type": "string",
+                      "title": "96x96图标",
+                      "description": "720P高分屏设备应用图标，分辨率要求96x96"
+                    },
+                    "xxhdpi": {
+                      "type": "string",
+                      "title": "144x144图标",
+                      "description": "1080P高分屏设备应用图标，分辨率要求144x144"
+                    },
+                    "xxxhdpi": {
+                      "type": "string",
+                      "title": "192x192图标",
+                      "description": "2K屏设备应用图标，分辨率要求192x192"
+                    }
+                  }
+                },
+                "ios": {
+                  "type": "object",
+                  "title": "iOS图标配置",
+                  "properties": {
+                    "appstore": {
+                      "type": "string",
+                      "title": "iPhone/iPad设备应用图标，分辨率要求 1024x1024"
+                    }
+                  }
+                }
+              }
+            },
+            "splashScreens": {
+              "type": "object",
+              "title": "App平台启动界面配置",
+              "description": "Android、iOS平台应用启动界面配置。云端打包后生效，建议在HBuilderX中 manifest.json 的可视化界面操作 <a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-splashscreen.html'>参考文档</a>",
+              "markdownDescription": "Android、iOS平台应用启动界面配置。云端打包后生效，建议在HBuilderX中 manifest.json 的可视化界面操作 [参考文档](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-splashscreen.html)",
+              "properties": {
+                "android": {
+                  "type": "object",
+                  "title": "Android平台启动图配置",
+                  "properties": {
+                    "ldpi": {
+                      "type": "string",
+                      "title": "ldpi密度屏幕启动图",
+                      "description": "适用于（mdpi）密度屏幕（~120dpi），建议分辨率 240x320。此类设备不常见，通常可以不用配置此项。"
+                    },
+                    "mdpi": {
+                      "type": "string",
+                      "title": "mdpi密度屏幕启动图",
+                      "description": "适用于（mdpi）密度屏幕（~160dpi），建议分辨率 320x480。此类设备不常见，通常可以不用配置此项。"
+                    },
+                    "hdpi": {
+                      "type": "string",
+                      "title": "hdpi密度屏幕启动图",
+                      "description": "适用于（hdpi）密度屏幕（~240dpi），建议分辨率 480x800。此类设备不常见，通常可以不用配置此项。"
+                    },
+                    "xhdpi": {
+                      "type": "string",
+                      "title": "xhdpi密度屏幕启动图",
+                      "description": "适用于（xhdpi）密度屏幕（~320dpi），建议分辨率 720x1280"
+                    },
+                    "xxhdpi": {
+                      "type": "string",
+                      "title": "xxhdpi密度屏幕启动图",
+                      "description": "适用于（xxhdpi）密度屏幕（~480dpi），建议分辨率 1080x1920"
+                    },
+                    "xxxhdpi": {
+                      "type": "string",
+                      "title": "xxxhdpi密度屏幕启动图",
+                      "description": "适用于（xxxhdpi）密度屏幕（~640dpi），建议分辨率 2160x3840"
+                    }
+                  }
+                },
+                "android12": {
+                  "type": "object",
+                  "title": "Android12启动界面配置",
+                  "description": "适配支持Android12启动界面。无此配置项表示不适配支持Android12启动界面。",
+                  "properties": {
+                    "background": {
+                      "type": "string",
+                      "title": "Android12启动界面背景颜色",
+                      "description": "仅在Android12及以上设备生效，默认值为白色"
+                    },
+                    "icon": {
+                      "type": "object",
+                      "title": "Android12启动界面中部Logo图标",
+                      "properties": {
+                        "xhdpi": {
+                          "type": "string",
+                          "title": "xhdpi密度屏幕启动界面Logo图标",
+                          "description": "适用于（xhdpi）密度屏幕（~320dpi），建议分辨率 480x480"
+                        },
+                        "xxhdpi": {
+                          "type": "string",
+                          "title": "xxhdpi密度屏幕启动界面Logo图标",
+                          "description": "适用于（xxhdpi）密度屏幕（~480dpi），建议分辨率 720x720"
+                        },
+                        "xxxhdpi": {
+                          "type": "string",
+                          "title": "xxxhdpi密度屏幕启动界面Logo图标",
+                          "description": "适用于（xxxhdpi）密度屏幕（~640dpi），建议分辨率 960x960"
+                        }
+                      }
+                    },
+                    "brand": {
+                      "type": "object",
+                      "title": "Android12启动界面底部品牌图标",
+                      "properties": {
+                        "xhdpi": {
+                          "type": "string",
+                          "title": "xhdpi密度屏幕启动界面品牌图标",
+                          "description": "适用于（xhdpi）密度屏幕（~320dpi），建议分辨率 400x160"
+                        },
+                        "xxhdpi": {
+                          "type": "string",
+                          "title": "xxhdpi密度屏幕启动界面品牌图标",
+                          "description": "适用于（xxhdpi）密度屏幕（~480dpi），建议分辨率 600x240"
+                        },
+                        "xxxhdpi": {
+                          "type": "string",
+                          "title": "xxxhdpi密度屏幕启动界面品牌图标",
+                          "description": "适用于（xxxhdpi）密度屏幕（~640dpi），建议分辨率 800x320"
+                        }
+                      }
+                    }
+                  }
+                },
+                "ios": {
+                  "type": "object",
+                  "title": "iOS平台启动界面配置",
+                  "properties": {
+                    "storyboard": {
+                      "type": "string",
+                      "title": "自定义storyboard启动界面文件路径",
+                      "description": "用于iOS平台自定义storyboard启动界面，<a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-splashscreen.html#ios'>详情参考</a>",
+                      "markdownDescription": "用于iOS平台自定义storyboard启动界面，[参考文档](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-splashscreen.html#ios)"
+                    }
+                  }
+                }
+              }
+            },
+            "android": {
+              "type": "object",
+              "title": "ANDROID配置",
+              "description": "App-Android平台发布配置",
+              "properties": {
+                "permissions": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "title": "额外添加的权限",
+                  "description": "额外添加的权限 <a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#incloudpermissions'>参考文档</a>",
+                  "markdownDescription": "额外添加的权限 [参考文档](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#incloudpermissions)",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "√",
+                        "unixVer": "4.53"
+                      },
+                      "ios": {
+                        "osVer": "12.0",
+                        "uniVer": "x",
+                        "unixVer": "x"
+                      }
+                    }
+                  }
+                },
+                "excludePermissions": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "title": "强制移除的权限",
+                  "description": "强制移除的权限 <a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#excludepermissions'>参考文档</a>",
+                  "markdownDescription": "强制移除的权限 [参考文档](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#excludepermissions)",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "√",
+                        "unixVer": "4.53"
+                      },
+                      "ios": {
+                        "osVer": "12.0",
+                        "uniVer": "x",
+                        "unixVer": "x"
+                      }
+                    }
+                  }
+                },
+                "minSdkVersion": {
+                  "type": "integer",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "√",
+                        "unixVer": "3.9"
+                      },
+                      "ios": {
+                        "osVer": "12.0",
+                        "uniVer": "x",
+                        "unixVer": "x"
+                      }
+                    }
+                  },
+                  "title": "minSdkVersion",
+                  "description": "应用兼容的最低Android版本（API等级） <a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#minsdkversion'>参考文档</a>",
+                  "markdownDescription": "应用兼容的最低Android版本（API等级） [参考文档](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#minsdkversion)",
+                  "defaultValue": 21
+                },
+                "targetSdkVersion": {
+                  "type": "integer",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "√",
+                        "unixVer": "3.9"
+                      },
+                      "ios": {
+                        "osVer": "12.0",
+                        "uniVer": "x",
+                        "unixVer": "x"
+                      }
+                    }
+                  },
+                  "title": "targetSdkVersion",
+                  "description": "应用适配的目标Android版本（API等级），部分应用市场要求设置较高的targetSdkVersion才能提交审核 <a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#targetsdkversion'>参考文档</a>",
+                  "markdownDescription": "应用适配的目标Android版本（API等级），部分应用市场要求设置较高的targetSdkVersion才能提交审核 [参考文档](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#targetsdkversion)",
+                  "defaultValue": 32
+                },
+                "abiFilters": {
+                  "type": "array",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "√",
+                        "unixVer": "3.9"
+                      },
+                      "ios": {
+                        "osVer": "12.0",
+                        "uniVer": "x",
+                        "unixVer": "x"
+                      }
+                    }
+                  },
+                  "title": "abiFilters",
+                  "description": "应用支持的CPU类型 <a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#abifilters'>参考文档</a>",
+                  "markdownDescription": "应用支持的CPU类型 [参考文档](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#abifilters)",
+                  "defaultValue": [
+                    "arm64-v8a"
+                  ],
+                  "items": {
+                    "type": "string",
+                    "enum": [
+                      "armeabi-v7a",
+                      "arm64-v8a",
+                      "x86",
+                      "x86_64"
+                    ]
+                  }
+                },
+                "enableResourceOptimizations": {
+                  "type": "boolean",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "√",
+                        "unixVer": "4.33"
+                      },
+                      "ios": {
+                        "osVer": "12.0",
+                        "uniVer": "x",
+                        "unixVer": "x"
+                      }
+                    }
+                  },
+                  "defaultValue": "true",
+                  "title": "enableResourceOptimizations",
+                  "description": "是否开启Android原生res资源文件优化，开启后res资源文件名称会被混淆 <a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#enableresourceoptimizations'>参考文档</a>",
+                  "markdownDescription": "是否开启Android原生res资源文件优化，开启后res资源文件名称会被混淆 [参考文档](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#enableresourceoptimizations)"
+                },
+                "aaptOptions": {
+                  "type": "array",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "√",
+                        "unixVer": "4.31"
+                      },
+                      "ios": {
+                        "osVer": "12.0",
+                        "uniVer": "x",
+                        "unixVer": "x"
+                      }
+                    }
+                  },
+                  "title": "aaptOptions 配置项",
+                  "description": "aaptOptions 配置项 <a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#aaptoptions'>参考文档</a>",
+                  "markdownDescription": "aaptOptions 配置项 [参考文档](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#aaptoptions)",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "buildFeatures": {
+                  "type": "array",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "√",
+                        "unixVer": "4.31"
+                      },
+                      "ios": {
+                        "osVer": "12.0",
+                        "uniVer": "x",
+                        "unixVer": "x"
+                      }
+                    }
+                  },
+                  "title": "buildFeatures 配置项",
+                  "description": "buildFeatures 配置项 <a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#buildfeatures'>参考文档</a>",
+                  "markdownDescription": "buildFeatures 配置项 [参考文档](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#buildfeatures)",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "packagingOptions": {
+                  "type": "array",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "√",
+                        "unixVer": "4.27"
+                      },
+                      "ios": {
+                        "osVer": "12.0",
+                        "uniVer": "x",
+                        "unixVer": "x"
+                      }
+                    }
+                  },
+                  "title": "packagingOptions 配置项",
+                  "description": "packagingOptions 配置项 <a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#packagingoptions'>参考文档</a>",
+                  "markdownDescription": "packagingOptions 配置项 [参考文档](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#packagingoptions)",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "ios": {
+              "type": "object",
+              "title": "IOS配置",
+              "properties": {
+                "devices": {
+                  "type": "string",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "x",
+                        "unixVer": "x"
+                      },
+                      "ios": {
+                        "osVer": "12.0",
+                        "uniVer": "√",
+                        "unixVer": "4.11"
+                      }
+                    }
+                  },
+                  "enum": ["iphone", "ipad", "universal"],
+                  "enumMetadatas": {
+                    "iphone": {
+                      "description": "仅支持iPhone设备（可安装到iPad设备，运行时会有黑边）"
+                    },
+                    "ipad": {
+                      "description": "仅支持iPad设备（不可安装到iPhone设备）"
+                    },
+                    "universal": {
+                      "description": "同时支持iPhone和iPad设备"
+                    }
+                  },
+                  "defaultValue": "auto",
+                  "description": "iOS支持的设备"
+                },
+                "CFBundleName": {
+                  "type": "string",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "x",
+                        "unixVer": "x"
+                      },
+                      "ios": {
+                        "osVer": "12.0",
+                        "uniVer": "√",
+                        "unixVer": "4.34"
+                      }
+                    }
+                  },
+                  "defaultValue": "UniAppX",
+                  "description": "应用内部名称（可作为开发者标识），最多可使用15个字符 <a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-ios.html#cfbundlename'>详情参考</a>",
+                  "markdownDescription": "应用内部名称（可作为开发者标识），最多可使用15个字符，[详情参考](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-ios.html#cfbundlename)"
+                },
+                "UIRequiresFullScreen": {
+                  "type": "boolean",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "x",
+                        "unixVer": "x"
+                      },
+                      "ios": {
+                        "osVer": "12.0",
+                        "uniVer": "x",
+                        "unixVer": "4.34"
+                      }
+                    }
+                  },
+                  "defaultValue": "false",
+                  "description": "在iPad设备是否全屏显示，设置为false表示应用能够与其他应用共享屏幕显示（分屏显示） <a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-ios.html#uirequiresfullscreen'>详情参考</a>",
+                  "markdownDescription": "在iPad设备是否全屏显示，设置为false表示应用能够与其他应用共享屏幕显示（分屏显示） [详情参考](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-ios.html#uirequiresfullscreen)"
+                }
+              }
+            },
+            "modules": {
+              "type": "object",
+              "description": "app内置模块配置",
+              "properties": {
+                "uni-ad": {
+                  "type": "object",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "x",
+                        "unixVer": "4.0"
+                      },
+                      "ios": {
+                        "osVer": "12.0",
+                        "uniVer": "x",
+                        "unixVer": "4.22"
+                      }
+                    }
+                  },
+                  "description": "uni-ad广告联盟模块",
+                  "markdownDescription": "[uni-ad广告联盟](https://uniad.dcloud.net.cn/)模块",
+                  "properties": {
+                    "gdt": {
+                      "type": "object",
+                      "description": "腾讯优量汇广告联盟"
+                    },
+                    "gm": {
+                      "type": "object",
+                      "description": "穿山甲GroMore"
+                    },
+                    "ks": {
+                      "type": "object",
+                      "description": "快手广告联盟"
+                    },
+                    "sgm": {
+                      "type": "object",
+                      "description": "Sigmob广告联盟"
+                    },
+                    "bd": {
+                      "type": "object",
+                      "description": "百度百青藤广告联盟"
+                    }
+                  }
+                },
+                "uni-canvas": {
+                  "type": "object",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "x",
+                        "unixVer": "4.25"
+                      },
+                      "ios": {
+                        "osVer": "12.0",
+                        "uniVer": "x",
+                        "unixVer": "4.25"
+                      }
+                    }
+                  },
+                  "description": "canvas画布组件模块（HBuilderX4.25+）",
+                  "markdownDescription": "[canvas画布](https://doc.dcloud.net.cn/uni-app-x/component/canvas.html)组件模块（HBuilderX4.0+）"
+                },
+                "uni-cloud-client": {
+                  "type": "object",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "x",
+                        "unixVer": "4.25"
+                      },
+                      "ios": {
+                        "osVer": "12.0",
+                        "uniVer": "x",
+                        "unixVer": "4.25"
+                      }
+                    }
+                  },
+                  "description": "uniCloud云函数/云对象模块（HBuilderX4.25+）",
+                  "markdownDescription": "[uniCloud云函数/云对象](https://doc.dcloud.net.cn/uniCloud/cf-functions.html)模块（HBuilderX4.25+）"
+                },
+                "uni-createRequestPermissionListener": {
+                  "type": "object",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "x",
+                        "unixVer": "4.0"
+                      },
+                      "ios": {
+                        "osVer": "12.0",
+                        "uniVer": "x",
+                        "unixVer": "x"
+                      }
+                    }
+                  },
+                  "description": "监听权限申请模块（HBuilderX4.0+）",
+                  "markdownDescription": "[监听权限申请](https://doc.dcloud.net.cn/uni-app-x/api/create-request-permission-listener.html)模块（HBuilderX4.0+）"
+                },
+                "uni-createWebviewContext": {
+                  "type": "object",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "x",
+                        "unixVer": "4.0"
+                      },
+                      "ios": {
+                        "osVer": "12.0",
+                        "uniVer": "x",
+                        "unixVer": "x"
+                      }
+                    }
+                  },
+                  "description": "创建 web-view 组件的上下文对象模块",
+                  "markdownDescription": "创建[web-view 组件的上下文对象](https://doc.dcloud.net.cn/uni-app-x/api/create-webview-context.html)模块"
+                },
+                "uni-facialRecognitionVerify": {
+                  "type": "object",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "x",
+                        "unixVer": "3.91"
+                      },
+                      "ios": {
+                        "osVer": "12.0",
+                        "uniVer": "x",
+                        "unixVer": "4.11"
+                      }
+                    }
+                  },
+                  "description": "uni实人认证模块",
+                  "markdownDescription": "[uni实人认证](https://doc.dcloud.net.cn/uni-app-x/api/facial-recognition-meta-info.html)模块"
+                },
+                "uni-fileSystemManager": {
+                  "type": "object",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "x",
+                        "unixVer": "3.91"
+                      },
+                      "ios": {
+                        "osVer": "12.0",
+                        "uniVer": "x",
+                        "unixVer": "4.11"
+                      }
+                    }
+                  },
+                  "description": "文件管理模块",
+                  "markdownDescription": "[文件管理](https://doc.dcloud.net.cn/uni-app-x/api/get-file-system-manager.html)模块"
+                },
+                "uni-location": {
+                  "type": "object",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "x",
+                        "unixVer": "3.91"
+                      },
+                      "ios": {
+                        "osVer": "12.0",
+                        "uniVer": "x",
+                        "unixVer": "4.11"
+                      }
+                    }
+                  },
+                  "description": "系统定位模块",
+                  "markdownDescription": "[系统定位](https://doc.dcloud.net.cn/uni-app-x/api/get-location.html)模块, HBuilderX 4.61- 之前是`uni-getLocation`",
+                  "properties": {
+                    "system": {
+                      "type": "object",
+                      "description": "系统定位"
+                    },
+                    "tencent": {
+                      "type": "object",
+                      "description": "腾讯定位"
+                    }
+                  }
+                },
+                "uni-getNetworkType": {
+                  "type": "object",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "x",
+                        "unixVer": "3.91"
+                      },
+                      "ios": {
+                        "osVer": "12.0",
+                        "uniVer": "x",
+                        "unixVer": "4.11"
+                      }
+                    }
+                  },
+                  "description": "获取网络类型模块",
+                  "markdownDescription": "[获取网络类型](https://doc.dcloud.net.cn/uni-app-x/api/get-network-type.html)模块"
+                },
+                "uni-installApk": {
+                  "type": "object",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "x",
+                        "unixVer": "3.99"
+                      },
+                      "ios": {
+                        "osVer": "12.0",
+                        "uniVer": "x",
+                        "unixVer": "x"
+                      }
+                    }
+                  },
+                  "description": "安装apk模块",
+                  "markdownDescription": "[安装apk](https://doc.dcloud.net.cn/uni-app-x/api/install-apk.html)模块"
+                },
+                "uni-payment": {
+                  "type": "object",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "x",
+                        "unixVer": "4.02"
+                      },
+                      "ios": {
+                        "osVer": "12.0",
+                        "uniVer": "x",
+                        "unixVer": "4.18"
+                      }
+                    }
+                  },
+                  "description": "请求支付模块",
+                  "markdownDescription": "[请求支付](https://doc.dcloud.net.cn/uni-app-x/api/request-payment.html)模块",
+                  "properties": {
+                    "alipay": {
+                      "type": "object",
+                      "uniPlatform": {
+                        "app": {
+                          "android": {
+                            "osVer": "5.0",
+                            "uniVer": "x",
+                            "unixVer": "3.91"
+                          },
+                          "ios": {
+                            "osVer": "12.0",
+                            "uniVer": "x",
+                            "unixVer": "4.18"
+                          }
+                        }
+                      },
+                      "description": "支付宝支付"
+                    },
+                    "wxpay": {
+                      "type": "object",
+                      "uniPlatform": {
+                        "app": {
+                          "android": {
+                            "osVer": "5.0",
+                            "uniVer": "x",
+                            "unixVer": "4.11"
+                          },
+                          "ios": {
+                            "osVer": "12.0",
+                            "uniVer": "x",
+                            "unixVer": "4.18"
+                          }
+                        }
+                      },
+                      "description": "微信支付",
+                      "properties": {
+                        "android": {
+                          "type": "object",
+                          "description": "android平台微信支付配置信息"
+                        },
+                        "ios": {
+                          "type": "object",
+                          "description": "ios平台微信支付配置信息",
+                          "properties": {
+                            "appid": {
+                              "type": "string",
+                              "description": "微信开放平台申请的应用ID（AppID）"
+                            },
+                            "universalLink": {
+                              "type": "string",
+                              "description": "通用链接（Universal Link）",
+                              "markdownDescription": "通用链接（Universal Link），配置方式参考：[iOS通用链接](https://uniapp.dcloud.net.cn/tutorial/app-ios-capabilities.html#%E9%80%9A%E7%94%A8%E9%93%BE%E6%8E%A5-universal-link)"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                "uni-getProvider": {
+                  "type": "object",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "x",
+                        "unixVer": "4.11"
+                      },
+                      "ios": {
+                        "osVer": "12.0",
+                        "uniVer": "x",
+                        "unixVer": "4.11"
+                      }
+                    }
+                  },
+                  "description": "获取服务供应商模块",
+                  "markdownDescription": "[获取服务供应商](https://doc.dcloud.net.cn/uni-app-x/api/get-provider.html#getprovider)模块"
+                },
+                "uni-push": {
+                  "type": "object",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "x",
+                        "unixVer": "3.97"
+                      },
+                      "ios": {
+                        "osVer": "12.0",
+                        "uniVer": "x",
+                        "unixVer": "4.11"
+                      }
+                    }
+                  },
+                  "description": "统一推送模块",
+                  "markdownDescription": "[统一推送](https://doc.dcloud.net.cn/uni-app-x/api/get-provider.html#getprovider)模块"
+                },
+                "uni-media": {
+                  "type": "object",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "x",
+                        "unixVer": "3.91"
+                      },
+                      "ios": {
+                        "osVer": "12.0",
+                        "uniVer": "x",
+                        "unixVer": "4.11"
+                      }
+                    }
+                  },
+                  "description": "多媒体模块",
+                  "markdownDescription": "[多媒体](https://doc.dcloud.net.cn/uni-app-x/api/choose-image.html)模块"
+                },
+                "uni-network": {
+                  "type": "object",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "x",
+                        "unixVer": "3.91"
+                      },
+                      "ios": {
+                        "osVer": "12.0",
+                        "uniVer": "x",
+                        "unixVer": "4.11"
+                      }
+                    }
+                  },
+                  "description": "网络请求（文件上传/下载）模块",
+                  "markdownDescription": "[网络请求（文件上传/下载）](https://doc.dcloud.net.cn/uni-app-x/api/choose-image.html)模块"
+                },
+                "uni-virtualPayment": {
+                  "type": "object",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "x",
+                        "unixVer": "x"
+                      },
+                      "ios": {
+                        "osVer": "12.0",
+                        "uniVer": "x",
+                        "unixVer": "4.25"
+                      }
+                    }
+                  },
+                  "description": "虚拟支付模块",
+                  "markdownDescription": "[虚拟支付](https://doc.dcloud.net.cn/uni-app-x/api/choose-image.html)模块"
+                },
+                "uni-video": {
+                  "type": "object",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "x",
+                        "unixVer": "3.91"
+                      },
+                      "ios": {
+                        "osVer": "12.0",
+                        "uniVer": "x",
+                        "unixVer": "4.11"
+                      }
+                    }
+                  },
+                  "description": "video视频组件模块",
+                  "markdownDescription": "[video视频组件](https://doc.dcloud.net.cn/uni-app-x/component/video.html)模块"
+                },
+                "uni-websocket": {
+                  "type": "object",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "x",
+                        "unixVer": "3.91"
+                      },
+                      "ios": {
+                        "osVer": "12.0",
+                        "uniVer": "x",
+                        "unixVer": "4.11"
+                      }
+                    }
+                  },
+                  "description": "WebSocket模块",
+                  "markdownDescription": "[WebSocket](https://doc.dcloud.net.cn/uni-app-x/api/websocket.html)模块"
+                },
+                "uni-verify": {
+                  "type": "object",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "x",
+                        "unixVer": "3.99"
+                      },
+                      "ios": {
+                        "osVer": "12.0",
+                        "uniVer": "x",
+                        "unixVer": "4.18"
+                      }
+                    }
+                  },
+                  "description": "一键登录模块",
+                  "markdownDescription": "[一键登录](https://doc.dcloud.net.cn/uni-app-x/api/get-univerify-manager.html)模块"
+                }
+              }
+            }
+          }
+        },
+        "initPrivacyAuthorization": {
+          "type": "string",
+          "uniPlatform": {
+            "app": {
+              "android": {
+                "osVer": "5.0",
+                "uniVer": "x",
+                "unixVer": "4.31"
+              },
+              "ios": {
+                "osVer": "12.0",
+                "uniVer": "x",
+                "unixVer": "4.31"
+              },
+              "harmony": {
+                "osVer": "x",
+                "uniVer": "x",
+                "unixVer": "x"
+              }
+            }
+          },
+          "enum": ["auto", "agree", "disagree"],
+          "enumMetadatas": {
+            "auto": {
+              "description": "根据平台自动设置同意隐私协议的初始值。app-android平台为disagree，app-ios平台为agree"
+            },
+            "agree": {
+              "description": "初始值为同意隐私协议"
+            },
+            "disagree": {
+              "description": "初始值为未同意隐私协议"
+            }
+          },
+          "defaultValue": "auto",
+          "title": "隐私协议初始状态",
+          "description": "隐私协议初始状态，可取值 auto/agree/disagree，默认值为 auto。获取应用隐私协议状态相关api<a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/api/privacy.html'>参考文档</a>",
+          "markdownDescription": "隐私协议初始状态，可取值 auto/agree/disagree，默认值为 auto。获取应用隐私协议状态相关api[参考文档](https://doc.dcloud.net.cn/uni-app-x/api/privacy.html)"
+        }
+      }
+    },
+    "app-android": {
+      "type": "object",
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "x",
+            "unixVer": "4.71"
+          }
+        }
+      },
+      "title": "安卓App配置",
+      "description": "App-Android平台配置",
+      "properties": {
+        "defaultAppTheme": {
+          "type": "string",
+          "uniPlatform": {
+            "app": {
+              "android": {
+                "osVer": "5.0",
+                "uniVer": "x",
+                "unixVer": "4.18"
+              }
+            }
+          },
+          "enum": ["auto", "light", "dark"],
+          "enumMetadatas": {
+            "auto": {
+              "description": "跟随系统主题"
+            },
+            "light": {
+              "description": "浅色主题"
+            },
+            "dark": {
+              "description": "深色主题"
+            }
+          },
+          "defaultValue": "light",
+          "title": "应用默认主题配置",
+          "description": "应用默认主题，可取值 light/dark/auto，默认值为 light。应用主题适配<a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/collocation/themejson.html'>参考文档</a>",
+          "markdownDescription": "应用默认主题，可取值 light/dark/auto，默认值为 light。应用主题适配[参考文档](https://doc.dcloud.net.cn/uni-app-x/collocation/themejson.html)"
+        },
+        "distribute": {
+          "type": "object",
+          "title": "DISTRIBUTE配置",
+          "description": "Android平台发布配置",
+          "properties": {
+            "syncDebug": {
+              "type": "boolean",
+              "defaultValue": "false",
+              "title": "是否为自定义调试基座"
+            },
+            "icons": {
+              "type": "object",
+              "title": "Android平台图标配置",
+              "description": "Android平台应用图标配置。云打包后生效，建议在HBuilderX中 manifest.json 的可视化界面操作，不推荐手动在源码视图中修改。",
+              "properties": {
+                "hdpi": {
+                  "type": "string",
+                  "title": "72x72图标",
+                  "description": "高分屏设备应用图标，分辨率要求72x72"
+                },
+                "xhdpi": {
+                  "type": "string",
+                  "title": "96x96图标",
+                  "description": "720P高分屏设备应用图标，分辨率要求96x96"
+                },
+                "xxhdpi": {
+                  "type": "string",
+                  "title": "144x144图标",
+                  "description": "1080P高分屏设备应用图标，分辨率要求144x144"
+                },
+                "xxxhdpi": {
+                  "type": "string",
+                  "title": "192x192图标",
+                  "description": "2K屏设备应用图标，分辨率要求192x192"
+                }
+              }
+            },
+            "splashScreens": {
+              "type": "object",
+              "title": "Android平台启动界面配置",
+              "description": "Android平台应用启动界面配置。云端打包后生效，建议在HBuilderX中 manifest.json 的可视化界面操作，<a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#splashscreen'>参考文档</a>",
+              "markdownDescription": "Android平台应用启动界面配置。云端打包后生效，建议在HBuilderX中 manifest.json 的可视化界面操作，[参考文档](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#splashscreen)",
+              "properties": {
+                "default": {
+                  "type": "object",
+                  "title": "Android平台启动图配置",
+                  "properties": {
+                    "ldpi": {
+                      "type": "string",
+                      "title": "ldpi密度屏幕启动图",
+                      "description": "适用于（mdpi）密度屏幕（~120dpi），建议分辨率 240x320。此类设备不常见，通常可以不用配置此项。"
+                    },
+                    "mdpi": {
+                      "type": "string",
+                      "title": "mdpi密度屏幕启动图",
+                      "description": "适用于（mdpi）密度屏幕（~160dpi），建议分辨率 320x480。此类设备不常见，通常可以不用配置此项。"
+                    },
+                    "hdpi": {
+                      "type": "string",
+                      "title": "hdpi密度屏幕启动图",
+                      "description": "适用于（hdpi）密度屏幕（~240dpi），建议分辨率 480x800。此类设备不常见，通常可以不用配置此项。"
+                    },
+                    "xhdpi": {
+                      "type": "string",
+                      "title": "xhdpi密度屏幕启动图",
+                      "description": "适用于（xhdpi）密度屏幕（~320dpi），建议分辨率 720x1280"
+                    },
+                    "xxhdpi": {
+                      "type": "string",
+                      "title": "xxhdpi密度屏幕启动图",
+                      "description": "适用于（xxhdpi）密度屏幕（~480dpi），建议分辨率 1080x1920"
+                    },
+                    "xxxhdpi": {
+                      "type": "string",
+                      "title": "xxxhdpi密度屏幕启动图",
+                      "description": "适用于（xxxhdpi）密度屏幕（~640dpi），建议分辨率 2160x3840"
+                    }
+                  }
+                },
+                "background": {
+                  "type": "string",
+                  "title": "Android12启动界面背景颜色",
+                  "description": "仅在Android12及以上设备生效，默认值为白色"
+                },
+                "icon": {
+                  "type": "object",
+                  "title": "Android12启动界面中部Logo图标",
+                  "properties": {
+                    "xhdpi": {
+                      "type": "string",
+                      "title": "xhdpi密度屏幕启动界面Logo图标",
+                      "description": "适用于（xhdpi）密度屏幕（~320dpi），建议分辨率 480x480"
+                    },
+                    "xxhdpi": {
+                      "type": "string",
+                      "title": "xxhdpi密度屏幕启动界面Logo图标",
+                      "description": "适用于（xxhdpi）密度屏幕（~480dpi），建议分辨率 720x720"
+                    },
+                    "xxxhdpi": {
+                      "type": "string",
+                      "title": "xxxhdpi密度屏幕启动界面Logo图标",
+                      "description": "适用于（xxxhdpi）密度屏幕（~640dpi），建议分辨率 960x960"
+                    }
+                  }
+                },
+                "brand": {
+                  "type": "object",
+                  "title": "Android12启动界面底部品牌图标",
+                  "properties": {
+                    "xhdpi": {
+                      "type": "string",
+                      "title": "xhdpi密度屏幕启动界面品牌图标",
+                      "description": "适用于（xhdpi）密度屏幕（~320dpi），建议分辨率 400x160"
+                    },
+                    "xxhdpi": {
+                      "type": "string",
+                      "title": "xxhdpi密度屏幕启动界面品牌图标",
+                      "description": "适用于（xxhdpi）密度屏幕（~480dpi），建议分辨率 600x240"
+                    },
+                    "xxxhdpi": {
+                      "type": "string",
+                      "title": "xxxhdpi密度屏幕启动界面品牌图标",
+                      "description": "适用于（xxxhdpi）密度屏幕（~640dpi），建议分辨率 800x320"
+                    }
+                  }
+                }
+              }
+            },
+            "modules": {
+              "type": "object",
+              "description": "app内置模块配置",
+              "properties": {
+                "uni-location": {
+                  "type": "object",
+                  "description": "定位Provider配置",
+                  "markdownDescription": "[Android平台uni-location（定位）](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#moduleslocation)模块Provider配置",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "x",
+                        "unixVer": "3.91"
+                      }
+                    }
+                  },
+                  "properties": {
+                    "system": {
+                      "type": "object",
+                      "description": "系统定位"
+                    },
+                    "tencent": {
+                      "type": "object",
+                      "description": "腾讯定位",
+                      "properties": {
+                        "key": {
+                          "type": "string",
+                          "description": "腾讯位置服务后台申请的Key"
+                        }
+                      }
+                    }
+                  }
+                },
+                "uni-map": {
+                  "type": "object",
+                  "description": "地图Provider配置",
+                  "markdownDescription": "[Android平台uni-map（地图）](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#modulesmap)模块Provider配置",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "x",
+                        "unixVer": "4.31"
+                      }
+                    }
+                  },
+                  "properties": {
+                    "tencent": {
+                      "type": "object",
+                      "description": "腾讯地图",
+                      "properties": {
+                        "key": {
+                          "type": "string",
+                          "description": "腾讯位置服务后台申请的Key"
+                        }
+                      }
+                    }
+                  }
+                },
+                "uni-payment": {
+                  "type": "object",
+                  "description": "支付Provider配置",
+                  "markdownDescription": "[Android平台uni-payment（支付）](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#modulespayment)模块Provider配置",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "x",
+                        "unixVer": "4.02"
+                      }
+                    }
+                  },
+                  "properties": {
+                    "alipay": {
+                      "type": "object",
+                      "description": "支付宝支付"
+                    },
+                    "wxpay": {
+                      "type": "object",
+                      "description": "微信支付"
+                    }
+                  }
+                }
+              }
+            },
+            "permissions": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "title": "额外添加的权限",
+              "description": "额外添加的权限 <a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#incloudpermissions'>参考文档</a>",
+              "markdownDescription": "额外添加的权限 [参考文档](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#incloudpermissions)",
+              "uniPlatform": {
+                "app": {
+                  "android": {
+                    "osVer": "5.0",
+                    "uniVer": "√",
+                    "unixVer": "4.53"
+                  }
+                }
+              }
+            },
+            "excludePermissions": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "title": "强制移除的权限",
+              "description": "强制移除的权限 <a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#excludepermissions'>参考文档</a>",
+              "markdownDescription": "强制移除的权限 [参考文档](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#excludepermissions)",
+              "uniPlatform": {
+                "app": {
+                  "android": {
+                    "osVer": "5.0",
+                    "uniVer": "√",
+                    "unixVer": "4.53"
+                  }
+                }
+              }
+            },
+            "minSdkVersion": {
+              "type": "integer",
+              "uniPlatform": {
+                "app": {
+                  "android": {
+                    "osVer": "5.0",
+                    "uniVer": "√",
+                    "unixVer": "3.9"
+                  }
+                }
+              },
+              "title": "minSdkVersion",
+              "description": "应用兼容的最低Android版本（API等级） <a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#minsdkversion'>参考文档</a>",
+              "markdownDescription": "应用兼容的最低Android版本（API等级） [参考文档](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#minsdkversion)",
+              "defaultValue": 21
+            },
+            "targetSdkVersion": {
+              "type": "integer",
+              "uniPlatform": {
+                "app": {
+                  "android": {
+                    "osVer": "5.0",
+                    "uniVer": "√",
+                    "unixVer": "3.9"
+                  }
+                }
+              },
+              "title": "targetSdkVersion",
+              "description": "应用适配的目标Android版本（API等级），部分应用市场要求设置较高的targetSdkVersion才能提交审核 <a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#targetsdkversion'>参考文档</a>",
+              "markdownDescription": "应用适配的目标Android版本（API等级），部分应用市场要求设置较高的targetSdkVersion才能提交审核 [参考文档](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#targetsdkversion)",
+              "defaultValue": 32
+            },
+            "abiFilters": {
+              "type": "array",
+              "uniPlatform": {
+                "app": {
+                  "android": {
+                    "osVer": "5.0",
+                    "uniVer": "√",
+                    "unixVer": "3.9"
+                  }
+                }
+              },
+              "title": "abiFilters",
+              "description": "应用支持的CPU类型 <a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#abifilters'>参考文档</a>",
+              "markdownDescription": "应用支持的CPU类型 [参考文档](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#abifilters)",
+              "defaultValue": [
+                "arm64-v8a"
+              ],
+              "items": {
+                "type": "string",
+                "enum": [
+                  "armeabi-v7a",
+                  "arm64-v8a",
+                  "x86",
+                  "x86_64"
+                ]
+              }
+            },
+            "enableResourceOptimizations": {
+              "type": "boolean",
+              "uniPlatform": {
+                "app": {
+                  "android": {
+                    "osVer": "5.0",
+                    "uniVer": "√",
+                    "unixVer": "4.33"
+                  }
+                }
+              },
+              "defaultValue": "true",
+              "title": "enableResourceOptimizations",
+              "description": "是否开启Android原生res资源文件优化，开启后res资源文件名称会被混淆 <a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#enableresourceoptimizations'>参考文档</a>",
+              "markdownDescription": "是否开启Android原生res资源文件优化，开启后res资源文件名称会被混淆 [参考文档](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#enableresourceoptimizations)"
+            },
+            "aaptOptions": {
+              "type": "array",
+              "uniPlatform": {
+                "app": {
+                  "android": {
+                    "osVer": "5.0",
+                    "uniVer": "√",
+                    "unixVer": "4.31"
+                  }
+                }
+              },
+              "title": "aaptOptions 配置项",
+              "description": "aaptOptions 配置项 <a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#aaptoptions'>参考文档</a>",
+              "markdownDescription": "aaptOptions 配置项 [参考文档](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#aaptoptions)",
+              "items": {
+                "type": "string"
+              }
+            },
+            "buildFeatures": {
+              "type": "array",
+              "uniPlatform": {
+                "app": {
+                  "android": {
+                    "osVer": "5.0",
+                    "uniVer": "√",
+                    "unixVer": "4.31"
+                  }
+                }
+              },
+              "title": "buildFeatures 配置项",
+              "description": "buildFeatures 配置项 <a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#buildfeatures'>参考文档</a>",
+              "markdownDescription": "buildFeatures 配置项 [参考文档](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#buildfeatures)",
+              "items": {
+                "type": "string"
+              }
+            },
+            "packagingOptions": {
+              "type": "array",
+              "uniPlatform": {
+                "app": {
+                  "android": {
+                    "osVer": "5.0",
+                    "uniVer": "√",
+                    "unixVer": "4.27"
+                  }
+                }
+              },
+              "title": "packagingOptions 配置项",
+              "description": "packagingOptions 配置项 <a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#packagingoptions'>参考文档</a>",
+              "markdownDescription": "packagingOptions 配置项 [参考文档](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-android.html#packagingoptions)",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "initPrivacyAuthorization": {
+          "type": "string",
+          "uniPlatform": {
+            "app": {
+              "android": {
+                "osVer": "5.0",
+                "uniVer": "x",
+                "unixVer": "4.31"
+              }
+            }
+          },
+          "enum": ["auto", "agree", "disagree"],
+          "enumMetadatas": {
+            "auto": {
+              "description": "根据平台自动设置同意隐私协议的初始值，Android平台为disagree"
+            },
+            "agree": {
+              "description": "初始值为同意隐私协议"
+            },
+            "disagree": {
+              "description": "初始值为未同意隐私协议"
+            }
+          },
+          "defaultValue": "auto",
+          "title": "隐私协议初始状态",
+          "description": "隐私协议初始状态，可取值 auto/agree/disagree，默认值为 auto。获取应用隐私协议状态相关api<a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/api/privacy.html'>参考文档</a>",
+          "markdownDescription": "隐私协议初始状态，可取值 auto/agree/disagree，默认值为 auto。获取应用隐私协议状态相关api[参考文档](https://doc.dcloud.net.cn/uni-app-x/api/privacy.html)"
+        }
+      }
+    },
+    "app-ios": {
+      "type": "object",
+      "uniPlatform": {
+        "app": {
+          "ios": {
+            "osVer": "5.0",
+            "uniVer": "x",
+            "unixVer": "4.71"
+          }
+        }
+      },
+      "title": "iOS App配置",
+      "description": "iOS App平台配置",
+      "properties": {
+        "defaultAppTheme": {
+          "type": "string",
+          "uniPlatform": {
+            "app": {
+              "android": {
+                "osVer": "5.0",
+                "uniVer": "x",
+                "unixVer": "4.18"
+              }
+            }
+          },
+          "enum": ["auto", "light", "dark"],
+          "enumMetadatas": {
+            "auto": {
+              "description": "跟随系统主题"
+            },
+            "light": {
+              "description": "浅色主题"
+            },
+            "dark": {
+              "description": "深色主题"
+            }
+          },
+          "defaultValue": "light",
+          "title": "应用默认主题配置",
+          "description": "应用默认主题，可取值 light/dark/auto，默认值为 light。应用主题适配<a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/collocation/themejson.html'>参考文档</a>",
+          "markdownDescription": "应用默认主题，可取值 light/dark/auto，默认值为 light。应用主题适配[参考文档](https://doc.dcloud.net.cn/uni-app-x/collocation/themejson.html)"
+        },
+        "distribute": {
+          "type": "object",
+          "title": "DISTRIBUTE配置",
+          "description": "iOS平台发布配置",
+          "properties": {
+            "syncDebug": {
+              "type": "boolean",
+              "defaultValue": "false",
+              "title": "是否为自定义调试基座"
+            },
+            "icons": {
+              "type": "object",
+              "title": "iOS平台图标配置",
+              "description": "iOS平台应用图标配置。云打包后生效，建议在HBuilderX中 manifest.json 的可视化界面操作，不推荐手动在源码视图中修改。",
+              "properties": {
+                "appstore": {
+                  "type": "string",
+                  "title": "iPhone/iPad设备应用图标，分辨率要求 1024x1024"
+                }
+              }
+            },
+            "splashScreens": {
+              "type": "object",
+              "title": "iOS平台启动界面配置",
+              "description": "iOS平台应用启动界面配置。云端打包后生效，建议在HBuilderX中 manifest.json 的可视化界面操作，<a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-ios.html#splashscreen'>参考文档</a>",
+              "markdownDescription": "iOS平台应用启动界面配置。云端打包后生效，建议在HBuilderX中 manifest.json 的可视化界面操作，[参考文档](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-ios.html#splashscreen)",
+              "properties": {
+                "storyboard": {
+                  "type": "string",
+                  "title": "自定义storyboard启动界面文件路径",
+                  "description": "用于iOS平台自定义storyboard启动界面，<a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-splashscreen.html#ios'>详情参考</a>",
+                  "markdownDescription": "用于iOS平台自定义storyboard启动界面，[参考文档](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-splashscreen.html#ios)"
+                }
+              }
+            },
+            "modules": {
+              "type": "object",
+              "description": "app内置模块配置",
+              "properties": {
+                "uni-location": {
+                  "type": "object",
+                  "description": "定位Provider配置",
+                  "markdownDescription": "[iOS平台uni-location（定位）](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-ios.html#moduleslocation)模块Provider配置",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "x",
+                        "unixVer": "4.11"
+                      }
+                    }
+                  },
+                  "properties": {
+                    "system": {
+                      "type": "object",
+                      "description": "系统定位"
+                    },
+                    "tencent": {
+                      "type": "object",
+                      "description": "腾讯定位",
+                      "properties": {
+                        "key": {
+                          "type": "string",
+                          "description": "腾讯位置服务后台申请的Key"
+                        }
+                      }
+                    }
+                  }
+                },
+                "uni-map": {
+                  "type": "object",
+                  "description": "地图Provider配置",
+                  "markdownDescription": "[iOS平台uni-map（地图）](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-ios.html#modulesmap)模块Provider配置",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "x",
+                        "unixVer": "4.31"
+                      }
+                    }
+                  },
+                  "properties": {
+                    "tencent": {
+                      "type": "object",
+                      "description": "腾讯地图",
+                      "properties": {
+                        "key": {
+                          "type": "string",
+                          "description": "腾讯位置服务后台申请的Key"
+                        }
+                      }
+                    }
+                  }
+                },
+                "uni-payment": {
+                  "type": "object",
+                  "description": "支付Provider配置",
+                  "markdownDescription": "[iOS平台uni-payment（支付）](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-ios.html#modulespayment)模块Provider配置",
+                  "uniPlatform": {
+                    "app": {
+                      "android": {
+                        "osVer": "5.0",
+                        "uniVer": "x",
+                        "unixVer": "4.18"
+                      }
+                    }
+                  },
+                  "properties": {
+                    "alipay": {
+                      "type": "object",
+                      "description": "支付宝支付"
+                    },
+                    "wxpay": {
+                      "type": "object",
+                      "description": "微信支付",
+                      "properties": {
+                        "appid": {
+                          "type": "string",
+                          "description": "微信开放平台创建移动应用时获取的APPID，以wx开头的字符串"
+                        },
+                        "universalLink": {
+                          "type": "string",
+                          "description": "微信开放平台的应用开发配置中设置的 Universal Links 值"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "devices": {
+              "type": "string",
+              "uniPlatform": {
+                "app": {
+                  "ios": {
+                    "osVer": "12.0",
+                    "uniVer": "√",
+                    "unixVer": "4.11"
+                  }
+                }
+              },
+              "enum": ["iphone", "ipad", "universal"],
+              "enumMetadatas": {
+                "iphone": {
+                  "description": "仅支持iPhone设备（可安装到iPad设备，运行时会有黑边）"
+                },
+                "ipad": {
+                  "description": "仅支持iPad设备（不可安装到iPhone设备）"
+                },
+                "universal": {
+                  "description": "同时支持iPhone和iPad设备"
+                }
+              },
+              "defaultValue": "auto",
+              "description": "iOS支持的设备"
+            },
+            "CFBundleName": {
+              "type": "string",
+              "uniPlatform": {
+                "app": {
+                  "ios": {
+                    "osVer": "12.0",
+                    "uniVer": "√",
+                    "unixVer": "4.34"
+                  }
+                }
+              },
+              "defaultValue": "UniAppX",
+              "description": "应用内部名称（可作为开发者标识），最多可使用15个字符 <a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-ios.html#cfbundlename'>详情参考</a>",
+              "markdownDescription": "应用内部名称（可作为开发者标识），最多可使用15个字符，[详情参考](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-ios.html#cfbundlename)"
+            },
+            "UIRequiresFullScreen": {
+              "type": "boolean",
+              "uniPlatform": {
+                "app": {
+                  "ios": {
+                    "osVer": "12.0",
+                    "uniVer": "x",
+                    "unixVer": "4.34"
+                  }
+                }
+              },
+              "defaultValue": "false",
+              "description": "在iPad设备是否全屏显示，设置为false表示应用能够与其他应用共享屏幕显示（分屏显示） <a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-ios.html#uirequiresfullscreen'>详情参考</a>",
+              "markdownDescription": "在iPad设备是否全屏显示，设置为false表示应用能够与其他应用共享屏幕显示（分屏显示） [详情参考](https://doc.dcloud.net.cn/uni-app-x/collocation/manifest-ios.html#uirequiresfullscreen)"
+            }
+          }
+        },
+        "initPrivacyAuthorization": {
+          "type": "string",
+          "uniPlatform": {
+            "app": {
+              "android": {
+                "osVer": "5.0",
+                "uniVer": "x",
+                "unixVer": "4.31"
+              }
+            }
+          },
+          "enum": ["auto", "agree", "disagree"],
+          "enumMetadatas": {
+            "auto": {
+              "description": "根据平台自动设置同意隐私协议的初始值，iOS平台为agree"
+            },
+            "agree": {
+              "description": "初始值为同意隐私协议"
+            },
+            "disagree": {
+              "description": "初始值为未同意隐私协议"
+            }
+          },
+          "defaultValue": "auto",
+          "title": "隐私协议初始状态",
+          "description": "隐私协议初始状态，可取值 auto/agree/disagree，默认值为 auto。获取应用隐私协议状态相关api<a style='color:#298bdb' href='https://doc.dcloud.net.cn/uni-app-x/api/privacy.html'>参考文档</a>",
+          "markdownDescription": "隐私协议初始状态，可取值 auto/agree/disagree，默认值为 auto。获取应用隐私协议状态相关api[参考文档](https://doc.dcloud.net.cn/uni-app-x/api/privacy.html)"
+        }
+      }
+    },
+    "app-harmony": {
+      "type": "object",
+      "uniPlatform": {
+        "app": {
+          "harmony": {
+            "osVer": "x",
+            "uniVer": "x",
+            "unixVer": "4.61"
+          }
+        }
+      },
+      "title": "HarmonyOS配置",
+      "description": "HarmonyOS平台配置",
+      "properties": {
+        "distribute": {
+          "type": "object",
+          "uniPlatform": {
+            "app": {
+              "harmony": {
+                "osVer": "x",
+                "uniVer": "x",
+                "unixVer": "4.61"
+              }
+            }
+          },
+          "description": "HarmonyOS分发配置",
+          "properties": {
+            "modules": {
+              "type": "object",
+              "description": "HarmonyOS分发模块配置",
+              "properties": {
+                "uni-location-system": {
+                  "type": "object",
+                  "description": "系统定位模块",
+                  "uniPlatform": {
+                    "app": {
+                      "harmony": {
+                        "osVer": "5.0",
+                        "uniVer": "x",
+                        "unixVer": "4.61"
+                      }
+                    }
+                  }
+                },
+                "uni-map-tencent": {
+                  "type": "object",
+                  "description": "腾讯地图模块",
+                  "uniPlatform": {
+                    "app": {
+                      "harmony": {
+                        "osVer": "5.0",
+                        "uniVer": "x",
+                        "unixVer": "4.61"
+                      }
+                    }
+                  }
+                },
+                "uni-oauth": {
+                  "type": "object",
+                  "description": "华为OAuth模块",
+                  "properties": {
+                    "huawei": {
+                      "type": "object",
+                      "description": "华为OAuth模块",
+                      "uniPlatform": {
+                        "app": {
+                          "harmony": {
+                            "osVer": "5.0",
+                            "uniVer": "4.23",
+                            "unixVer": "4.61"
+                          }
+                        }
+                      }
+                    },
+                    "weixin": {
+                      "type": "object",
+                      "description": "微信OAuth模块",
+                      "uniPlatform": {
+                        "app": {
+                          "harmony": {
+                            "osVer": "5.0",
+                            "uniVer": "4.75",
+                            "unixVer": "4.75"
+                          }
+                        }
+                      },
+                      "properties": {
+                        "appid": {
+                          "type": "string",
+                          "description": "微信开放平台申请的应用ID（AppID）"
+                        }
+                      }
+                    }
+                  }
+                },
+                "uni-share": {
+                  "type": "object",
+                  "description": "share 模块",
+                  "uniPlatform": {
+                    "app": {
+                      "harmony": {
+                        "osVer": "5.0",
+                        "uniVer": "4.75",
+                        "unixVer": "4.75"
+                      }
+                    }
+                  },
+                  "properties": {
+                    "weixin": {
+                      "type": "object",
+                      "description": "微信 share 模块",
+                      "uniPlatform": {
+                        "app": {
+                          "harmony": {
+                            "osVer": "5.0",
+                            "uniVer": "4.75",
+                            "unixVer": "4.75"
+                          }
+                        }
+                      },
+                      "properties": {
+                        "appid": {
+                          "type": "string",
+                          "description": "微信开放平台申请的应用ID（AppID）"
+                        }
+                      }
+                    }
+                  }
+                },
+                "uni-payment-alipay": {
+                  "type": "object",
+                  "description": "支付宝支付模块",
+                  "uniPlatform": {
+                    "app": {
+                      "harmony": {
+                        "osVer": "5.0",
+                        "uniVer": "4.23",
+                        "unixVer": "4.61"
+                      }
+                    }
+                  }
+                },
+                "uni-payment-wxpay": {
+                  "type": "object",
+                  "description": "微信支付模块",
+                  "uniPlatform": {
+                    "app": {
+                      "harmony": {
+                        "osVer": "5.0",
+                        "uniVer": "4.23",
+                        "unixVer": "4.61"
+                      }
+                    }
+                  }
+                },
+                "uni-push": {
+                  "type": "object",
+                  "description": "统一推送模块",
+                  "uniPlatform": {
+                    "app": {
+                      "harmony": {
+                        "osVer": "5.0",
+                        "uniVer": "4.23",
+                        "unixVer": "4.61"
+                      }
+                    }
+                  }
+                },
+                "uni-verify": {
+                  "type": "object",
+                  "description": "一键登录模块",
+                  "uniPlatform": {
+                    "app": {
+                      "harmony": {
+                        "osVer": "5.0",
+                        "uniVer": "4.23",
+                        "unixVer": "4.61"
+                      }
+                    }
+                  }
+                },
+                "uni-facialVerify": {
+                  "type": "object",
+                  "description": "uni实人认证模块",
+                  "uniPlatform": {
+                    "app": {
+                      "harmony": {
+                        "osVer": "5.0",
+                        "uniVer": "4.61",
+                        "unixVer": "4.61"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "web": {
+      "type": "object",
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "ios": {
+            "osVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        },
+        "web": {
+          "uniVer": "√",
+          "unixVer": "4.0"
+        }
+      },
+      "title": "Web配置",
+      "description": "Web平台配置",
+      "properties": {
+        "title": {
+          "type": "string",
+          "title": "页面标题",
+          "description": "默认为应用名称"
+        },
+        "template": {
+          "type": "string",
+          "title": "index.html模板路径",
+          "description": "默认为空可定制生成的html代码，参考：https://uniapp.dcloud.net.cn/collocation/manifest.html#h5-template"
+        },
+        "router": {
+          "type": "object",
+          "properties": {
+            "mode": {
+              "type": "string",
+              "title": "路由模式",
+              "description": "hash|history，二选一",
+              "enum": [
+                "hash",
+                "history"
+              ],
+              "enumMetadatas": {
+                "hash": {
+                  "description": "hash模式"
+                },
+                "history": {
+                  "description": "history模式"
+                }
+              }
+            },
+            "base": {
+              "type": "string",
+              "title": "运行的基础路径",
+              "description": "例：/web/，代表在域名的/web/目录下部署运行。如设为./，则代表相对路径，支持file协议打开，此时路由模式强制为hash模式。"
+            }
+          }
+        },
+        "devServer": {
+          "type": "object",
+          "properties": {
+            "port": {
+              "type": "integer",
+              "title": "前端开发服务端口",
+              "description": "参考：https://uniapp.dcloud.net.cn/collocation/manifest.html#devserver"
+            },
+            "https": {
+              "type": "boolean",
+              "title": "启用https协议",
+              "description": ""
+            }
+          }
+        },
+        "optimization": {
+          "type": "object",
+          "properties": {
+            "treeShaking": {
+              "type": "object",
+              "properties": {
+                "enable": {
+                  "type": "boolean",
+                  "title": "启用摇树优化",
+                  "description": ""
+                }
+              }
+            }
+          }
+        },
+        "unipush": {
+          "type": "object",
+          "properties": {
+            "enable": {
+              "type": "boolean",
+              "title": "启用uni-push 2.0",
+              "description": ""
+            }
+          }
+        },
+        "sdkConfigs": {
+          "type": "object",
+          "properties": {
+            "maps": {
+              "type": "object",
+              "title": "定位和地图（只能选一个）",
+              "description": "",
+              "properties": {
+                "tencent": {
+                  "type": "object",
+                  "title": "腾讯地图，旧配置项为qqmap",
+                  "description": "",
+                  "properties": {
+                    "key": {
+                      "type": "string",
+                      "title": "腾讯地图key",
+                      "description": ""
+                    }
+                  }
+                },
+                "google": {
+                  "type": "object",
+                  "title": "谷歌地图",
+                  "description": "",
+                  "properties": {
+                    "key": {
+                      "type": "string",
+                      "title": "谷歌地图应用key",
+                      "description": ""
+                    }
+                  }
+                },
+                "amap": {
+                  "type": "object",
+                  "properties": {
+                    "key": {
+                      "type": "string",
+                      "title": "高德地图应用key",
+                      "description": ""
+                    },
+                    "securityJsCode": {
+                      "type": "string",
+                      "title": "高德地图应用安全密钥",
+                      "description": ""
+                    },
+                    "serviceHost": {
+                      "type": "string",
+                      "title": "高德地图应用安全密钥代理地址",
+                      "description": ""
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "darkmode": {
+          "type": "boolean",
+          "title": "暗黑模式",
+          "description": "是否开启暗黑模式"
+        }
+      }
+    },
+    "mp-weixin": {
+      "type": "object",
+      "properties": {
+        "appid": {
+          "type": "string",
+          "description": "微信小程序的AppID，登录 https://mp.weixin.qq.com 申请"
+        },
+        "setting": {
+          "type": "object",
+          "description": "微信小程序项目设置，参考 https://uniapp.dcloud.net.cn/collocation/manifest?id=setting"
+        },
+        "functionalPages": {
+          "type": "boolean",
+          "description": "微信小程序是否启用插件功能页，默认关闭"
+        },
+        "requiredBackgroundModes": {
+          "type": "array",
+          "description": "微信小程序需要在后台使用的能力,详见 https://developers.weixin.qq.com/miniprogram/dev/framework/config.html#requiredbackgroundmodes"
+        },
+        "plugins": {
+          "type": "object",
+          "description": "使用到的插件，详见 https://developers.weixin.qq.com/miniprogram/dev/framework/plugin/using.html"
+        },
+        "resizable": {
+          "type": "boolean",
+          "description": "在iPad上小程序是否支持屏幕旋转，默认关闭"
+        },
+        "navigateToMiniProgramAppIdList": {
+          "type": "array",
+          "description": "需要跳转的小程序列表，详见 https://developers.weixin.qq.com/minigame/dev/reference/configuration/app.html#navigateToMiniProgramAppIdList"
+        },
+        "permission": {
+          "type": "object",
+          "description": "微信小程序接口权限相关设置，比如申请位置权限必须填此处详见 https://developers.weixin.qq.com/miniprogram/dev/framework/config.html"
+        },
+        "workers": {
+          "type": "string",
+          "description": "Worker 代码放置的目录。 详见 https://developers.weixin.qq.com/miniprogram/dev/framework/workers.html"
+        },
+        "optimization": {
+          "type": "object",
+          "description": "对微信小程序的优化配置"
+        },
+        "cloudfunctionRoot": {
+          "type": "string",
+          "description": "配置云开发目录，参考 https://uniapp.dcloud.net.cn/collocation/manifest?id=cloudfunctionRoot"
+        },
+        "scopedSlotsCompiler": {
+          "type": "string",
+          "description": "Vue2 作用域插槽编译模式，uni-app 3.1.19+ 开始支持，可选：legacy、auto、augmented，默认：auto"
+        },
+        "mergeVirtualHostAttributes": {
+          "type": "boolean",
+          "description": "合并由 Vue 组件编译而成的小程序组件虚拟节点外层属性，目前仅支持 id（v4.42+）、style（v3.5.1+）、class（v3.5.1+）以及 v-show 指令生成的 hidden（v4.41+） 属性"
+        },
+        "slotMultipleInstance": {
+          "type": "boolean",
+          "description": "模拟单个作用域插槽渲染为多个实例，此配置仅限 Vue2 环境 3.7.12+，Vue3 环境已默认支持"
+        },
+        "embeddedAppIdList": {
+          "type": "array",
+          "description": "要半屏跳转的小程序appid。详见 https://developers.weixin.qq.com/miniprogram/dev/framework/open-ability/openEmbeddedMiniProgram.html"
+        },
+        "requiredPrivateInfos": {
+          "type": "array",
+          "description": "地理位置相关接口。详见 https://developers.weixin.qq.com/miniprogram/dev/reference/configuration/app.html#requiredPrivateInfos"
+        },
+        "lazyCodeLoading": {
+          "type": "string",
+          "description": "目前仅支持值 requiredComponents，代表开启小程序按需注入特性，详见 https://developers.weixin.qq.com/miniprogram/dev/reference/configuration/app.html#lazyCodeLoading"
+        },
+        "enableVirtualHost": {
+          "type": "boolean",
+          "description": "是否为组件启用virtualHost，默认启用"
+        },
+        "darkmode": {
+          "type": "boolean",
+          "title": "暗黑模式",
+          "description": "是否开启暗黑模式"
+        }
+      }
+    },
+    "__hbuilderx": {
+      "type": "object",
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "5.0",
+            "uniVer": "x",
+            "unixVer": "4.31"
+          },
+          "ios": {
+            "osVer": "12.0",
+            "uniVer": "x",
+            "unixVer": "4.31"
+          }
+        },
+        "web": {
+          "uniVer": "x",
+          "unixVer": "x"
+        }
+      },
+      "title": "HBuilderX配置",
+      "description": "用于HBuilderX可视化界面相关操作配置",
+      "properties": {
+        "channel_list": {
+          "type": "array",
+          "uniPlatform": {
+            "app": {
+              "android": {
+                "osVer": "5.0",
+                "uniVer": "√",
+                "unixVer": "4.31"
+              },
+              "ios": {
+                "osVer": "12.0",
+                "uniVer": "x",
+                "unixVer": "x"
+              }
+            }
+          },
+          "title": "自定义渠道信息",
+          "description": "云端打包时配置的自定义渠道信息",
+          "items": {
+            "$ref": "#/definitions/ChannelListItem"
+          }
+        }
+      }
+    }
+  }
+}

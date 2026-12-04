@@ -1,0 +1,36 @@
+import Bundle from '../../../../android/os/Bundle';
+import Message from '../../../../androidx/core/app/NotificationCompat/MessagingStyle/Message';
+import CharSequence from '../../../../java/lang/CharSequence';
+import Style from '../../../../androidx/core/app/NotificationCompat/Style';
+import Person from '../../../../androidx/core/app/Person';
+import List from '../../../../java/util/List';
+import NotificationBuilderWithBuilderAccessor from '../../../../androidx/core/app/NotificationBuilderWithBuilderAccessor';
+import Notification from '../../../../android/app/Notification';
+import Boolean from '../../../../java/lang/Boolean';
+import Class from '../../../../java/lang/Class';
+import TextAppearanceSpan from '../../../../android/text/style/TextAppearanceSpan';
+export default class MessagingStyle extends Style {
+    public static class: Class<MessagingStyle>;
+    public static MAXIMUM_RETAINED_MESSAGES: number;
+    static Message: typeof Message;
+    public constructor(param0: CharSequence);
+    public constructor(param0: Person);
+    public getConversationTitle(): CharSequence;
+    public getMessages(): List<any>;
+    public getUserDisplayName(): CharSequence;
+    public getHistoricMessages(): List<any>;
+    public addMessage(param0: CharSequence, param1: number, param2: CharSequence): MessagingStyle;
+    protected restoreFromCompatExtras(param0: Bundle): void;
+    public addHistoricMessage(param0: Message): MessagingStyle;
+    public isGroupConversation(): boolean;
+    public setConversationTitle(param0: CharSequence): MessagingStyle;
+    public getUser(): Person;
+    public addMessage(param0: Message): MessagingStyle;
+    public apply(param0: NotificationBuilderWithBuilderAccessor): void;
+    public setGroupConversation(param0: boolean): MessagingStyle;
+    public addMessage(param0: CharSequence, param1: number, param2: Person): MessagingStyle;
+    protected clearCompatExtraKeys(param0: Bundle): void;
+    public addCompatExtras(param0: Bundle): void;
+    protected getClassName(): string;
+    public static extractMessagingStyleFromNotification(param0: Notification): MessagingStyle;
+}

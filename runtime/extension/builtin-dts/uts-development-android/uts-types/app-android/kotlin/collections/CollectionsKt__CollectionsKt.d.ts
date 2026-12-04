@@ -1,0 +1,35 @@
+import CollectionsKt__CollectionsJVMKt from '../../kotlin/collections/CollectionsKt__CollectionsJVMKt';
+import Collection from '../../java/util/Collection';
+import Function1 from '../../kotlin/jvm/functions/Function1';
+import Random from '../../java/util/Random';
+import Function0 from '../../kotlin/jvm/functions/Function0';
+import Iterable from '../../java/lang/Iterable';
+import ArrayList from '../../java/util/ArrayList';
+import List from '../../java/util/List';
+import Object from '../../java/lang/Object';
+import Comparable from '../../java/lang/Comparable';
+import Class from '../../java/lang/Class';
+import Comparator from '../../java/util/Comparator';
+import IntRange from '../../kotlin/ranges/IntRange';
+export default class CollectionsKt__CollectionsKt extends CollectionsKt__CollectionsJVMKt {
+    public static class: Class<CollectionsKt__CollectionsKt>;
+    public constructor();
+    public static shuffled<T>(param0: Iterable<any>): List<any>;
+    public static listOf<T>(param0: Object[]): List<any>;
+    public static listOfNotNull<T>(param0: Object | undefined): List<any>;
+    public static getIndices(param0: Collection<any>): IntRange;
+    public static throwIndexOverflow(): void;
+    public static optimizeReadOnlyList<T>(param0: List<any>): List<any>;
+    public static mutableListOf<T>(param0: Object[]): List<any>;
+    public static binarySearch<T>(param0: List<any>, param1: number, param2: number, param3: Function1<any>): number;
+    public static asCollection<T>(param0: Object[]): Collection<any>;
+    public static binarySearch<T>(param0: List<any>, param1: Comparable<any> | undefined, param2: number, param3: number): number;
+    public static throwCountOverflow(): void;
+    public static listOfNotNull<T>(param0: Object[]): List<any>;
+    public static getLastIndex<T>(param0: List<any>): number;
+    public static emptyList<T>(): List<any>;
+    public static shuffled<T>(param0: Iterable<any>, param1: Random): List<any>;
+    public static binarySearch<T>(param0: List<any>, param1: Object, param2: Comparator<any>, param3: number, param4: number): number;
+    public static arrayListOf<T>(param0: Object[]): ArrayList<any>;
+    public static binarySearchBy<T, K>(param0: List<any>, param1: Comparable<any> | undefined, param2: number, param3: number, param4: Function1<any>): number;
+}

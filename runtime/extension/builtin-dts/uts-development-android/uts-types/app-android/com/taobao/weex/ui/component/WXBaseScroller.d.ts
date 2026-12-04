@@ -1,0 +1,34 @@
+import WXSDKInstance from '../../../../../com/taobao/weex/WXSDKInstance';
+import WXScrollView from '../../../../../com/taobao/weex/ui/view/WXScrollView';
+import Scrollable from '../../../../../com/taobao/weex/ui/component/Scrollable';
+import WXVContainer from '../../../../../com/taobao/weex/ui/component/WXVContainer';
+import ViewGroup from '../../../../../android/view/ViewGroup';
+import BasicComponentData from '../../../../../com/taobao/weex/ui/action/BasicComponentData';
+import WXScrollViewListener from '../../../../../com/taobao/weex/ui/view/WXScrollView/WXScrollViewListener';
+import Map from '../../../../../java/util/Map';
+import Class from '../../../../../java/lang/Class';
+import WXComponent from '../../../../../com/taobao/weex/ui/component/WXComponent';
+export default class WXBaseScroller extends WXVContainer implements WXScrollViewListener, Scrollable {
+    public static class: Class<WXBaseScroller>;
+    public constructor(param0: WXSDKInstance, param1: WXVContainer<any>, param2: boolean, param3: BasicComponentData<any>);
+    public constructor(param0: WXSDKInstance, param1: WXVContainer<any>, param2: BasicComponentData<any>);
+    public constructor(param0: WXSDKInstance, param1: WXVContainer<any>, param2: string, param3: boolean, param4: BasicComponentData<any>);
+    public bindStickStyle(param0: WXComponent<any>): void;
+    public isScrollable(): boolean;
+    public onScrollChanged(param0: WXScrollView, param1: number, param2: number, param3: number, param4: number): void;
+    public scrollTo(param0: WXComponent<any>, param1: Map<any, any>): void;
+    public unbindAppearEvent(param0: WXComponent<any>): void;
+    public getStickMap(): Map<any, any>;
+    public onScrollToBottom(param0: WXScrollView, param1: number, param2: number): void;
+    public onScrollStopped(param0: WXScrollView, param1: number, param2: number): void;
+    public unbindDisappearEvent(param0: WXComponent<any>): void;
+    public getScrollY(): number;
+    public getOrientation(): number;
+    public onScroll(param0: WXScrollView, param1: number, param2: number): void;
+    public bindAppearEvent(param0: WXComponent<any>): void;
+    public bindDisappearEvent(param0: WXComponent<any>): void;
+    public getScrollEvent(param0: number, param1: number): Map<any, any>;
+    public unbindStickStyle(param0: WXComponent<any>): void;
+    public getInnerView(): ViewGroup;
+    public getScrollX(): number;
+}

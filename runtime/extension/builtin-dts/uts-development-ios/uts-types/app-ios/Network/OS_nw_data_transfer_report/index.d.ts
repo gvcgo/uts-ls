@@ -1,0 +1,2 @@
+export interface OS_nw_data_transfer_report<OS_nw_data_transfer_report> extends NSObjectProtocol{
+}

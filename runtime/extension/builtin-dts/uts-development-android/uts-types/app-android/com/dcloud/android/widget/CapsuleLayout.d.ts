@@ -1,0 +1,36 @@
+import Context from '../../../../android/content/Context';
+import LinearLayout from '../../../../android/widget/LinearLayout';
+import { ButtonType } from '../../../../com/dcloud/android/widget/CapsuleLayout/ButtonType';
+import Drawable from '../../../../android/graphics/drawable/Drawable';
+import List from '../../../../java/util/List';
+import CapsuleDrawable from '../../../../com/dcloud/android/widget/CapsuleLayout/CapsuleDrawable';
+import View from '../../../../android/view/View';
+import Paint from '../../../../android/graphics/Paint';
+import LayoutParams from '../../../../android/widget/LinearLayout/LayoutParams';
+import Class from '../../../../java/lang/Class';
+import OnClickListener from '../../../../android/view/View/OnClickListener';
+export default class CapsuleLayout extends LinearLayout {
+    public static class: Class<CapsuleLayout>;
+    public mStrokeColor: number;
+    public isDiy: boolean;
+    public mStrokeWidth: number;
+    public mPaint: Paint;
+    public mBackgroundColor: number;
+    public mDrawable: CapsuleDrawable;
+    public mAngle: number;
+    public static STYLE_DARK: number;
+    public static STYLE_LIGHT: number;
+    static ButtonType: typeof ButtonType;
+    public constructor(param0: Context, param1: number);
+    public setButtonSelectColor(param0: View, param1: ButtonType, param2: number): void;
+    public setRoundColor(param0: number, param1: number, param2: number): void;
+    public setBackgroundColor(param0: number): void;
+    public checkColorToStyle(param0: number): number;
+    public setAngle(param0: number): void;
+    public setRoundColor(param0: number): void;
+    public removeAllViews(): void;
+    public addIntervalView(param0: number): void;
+    public setBackgroundResource(param0: number): void;
+    public addButtonView(param0: View, param1: LayoutParams, param2: ButtonType, param3: OnClickListener): void;
+    public setBackground(param0: Drawable): void;
+}

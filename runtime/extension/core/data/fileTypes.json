@@ -1,0 +1,403 @@
+{
+    "audio": [
+        {
+            "name": "3GP",
+            "suffix": [".3gp"]
+        },
+        {
+            "name": "ADTS",
+            "suffix": [".aac"]
+        },
+        {
+            "name": "FLAC",
+            "suffix": [".flac"]
+        },
+        {
+            "name": "MPEG",
+            "suffix": [".mpg", ".mpeg"]
+        },
+        {
+            "name": "MP3",
+            "suffix": [".mp3"]
+        },
+        {
+            "name": "MP4",
+            "suffix": [".mp4", ".m4a"]
+        },
+        {
+            "name": "Ogg",
+            "suffix": [".oga", ".ogg"]
+        },
+        {
+            "name": "WAV",
+            "suffix": [".wav"]
+        },
+        {
+            "name": "WebM",
+            "suffix": [".webm"]
+        }
+    ],
+    "font": [
+        {
+            "name": "OTF",
+            "suffix": [".otf"],
+            "uniPlatform": {
+                "app": {
+                    "android": {
+                        "osVer": "5.0",
+                        "uniVer": "√",
+                        "unixVer": "3.9+"
+                    },
+                    "ios": {
+                        "osVer": "9.0",
+                        "uniVer": "√"
+                    }
+                }
+            }
+        },
+        {
+            "name": "SFF",
+            "suffix": [".sfnt"],
+            "uniPlatform": {
+                "app": {
+                    "android": {
+                        "osVer": "5.0",
+                        "uniVer": "x",
+                        "unixVer": "x"
+                    },
+                    "ios": {
+                        "osVer": "9.0",
+                        "uniVer": "√"
+                    }
+                }
+            }
+        },
+        {
+            "name": "TTF",
+            "suffix": [".ttf"],
+            "uniPlatform": {
+                "app": {
+                    "android": {
+                        "osVer": "5.0",
+                        "uniVer": "√",
+                        "unixVer": "3.9+"
+                    },
+                    "ios": {
+                        "osVer": "9.0",
+                        "uniVer": "√"
+                    }
+                }
+            }
+        },
+        {
+            "name": "WOFF",
+            "suffix": [".woff"],
+            "uniPlatform": {
+                "app": {
+                    "android": {
+                        "osVer": "5.0",
+                        "uniVer": "√",
+                        "unixVer": "x"
+                    },
+                    "ios": {
+                        "osVer": "9.0",
+                        "uniVer": "√"
+                    }
+                }
+            }
+        },
+        {
+            "name": "WOFF2",
+            "suffix": [".woff2"],
+            "uniPlatform": {
+                "app": {
+                    "android": {
+                        "osVer": "5.0",
+                        "uniVer": "√",
+                        "unixVer": "x"
+                    },
+                    "ios": {
+                        "osVer": "9.0",
+                        "uniVer": "√"
+                    }
+                }
+            }
+        }
+    ],
+    "image": [
+        {
+            "name": "APNG",
+            "suffix": [".apng"],
+            "uniPlatform": {
+                "app": {
+                    "android": {
+                        "osVer": "5.0",
+                        "uniVer": "√",
+                        "unixVer": "x"
+                    },
+                    "ios": {
+                        "osVer": "9.0",
+                        "uniVer": "√"
+                    }
+                }
+            }
+        },
+        {
+            "name": "AVIF",
+            "suffix": [".avif"],
+            "uniPlatform": {
+                "app": {
+                    "android": {
+                        "osVer": "5.0",
+                        "uniVer": "√",
+                        "unixVer": "x"
+                    },
+                    "ios": {
+                        "osVer": "9.0",
+                        "uniVer": "√"
+                    }
+                }
+            }
+        },
+        {
+            "name": "BMP",
+            "suffix": [".bmp"],
+            "uniPlatform": {
+                "app": {
+                    "android": {
+                        "osVer": "5.0",
+                        "uniVer": "√",
+                        "unixVer": "3.9+"
+                    },
+                    "ios": {
+                        "osVer": "9.0",
+                        "uniVer": "√"
+                    }
+                }
+            }
+        },
+        {
+            "name": "GIF",
+            "suffix": [".gif"],
+            "uniPlatform": {
+                "app": {
+                    "android": {
+                        "osVer": "5.0",
+                        "uniVer": "√",
+                        "unixVer": "3.9+"
+                    },
+                    "ios": {
+                        "osVer": "9.0",
+                        "uniVer": "√"
+                    }
+                }
+            }
+        },
+        {
+            "name": "ICO",
+            "suffix": [".ico", ".cur"],
+            "uniPlatform": {
+                "app": {
+                    "android": {
+                        "osVer": "5.0",
+                        "uniVer": "√",
+                        "unixVer": "3.9+"
+                    },
+                    "ios": {
+                        "osVer": "9.0",
+                        "uniVer": "√"
+                    }
+                }
+            }
+        },
+        {
+            "name": "JPEG",
+            "suffix": [".jpg", ".jpeg", ".jfif", ".pjpeg", ".pjp"],
+            "uniPlatform": {
+                "app": {
+                    "android": {
+                        "osVer": "5.0",
+                        "uniVer": "√",
+                        "unixVer": "3.9+"
+                    },
+                    "ios": {
+                        "osVer": "9.0",
+                        "uniVer": "√"
+                    }
+                }
+            }
+        },
+        {
+            "name": "PNG",
+            "suffix": [".png"],
+            "uniPlatform": {
+                "app": {
+                    "android": {
+                        "osVer": "5.0",
+                        "uniVer": "√",
+                        "unixVer": "3.9+"
+                    },
+                    "ios": {
+                        "osVer": "9.0",
+                        "uniVer": "√"
+                    }
+                }
+            }
+        },
+        {
+            "name": "SVG",
+            "suffix": [".svg"],
+            "uniPlatform": {
+                "app": {
+                    "android": {
+                        "osVer": "5.0",
+                        "uniVer": "√",
+                        "unixVer": "x"
+                    },
+                    "ios": {
+                        "osVer": "9.0",
+                        "uniVer": "√"
+                    }
+                }
+            }
+        },
+        {
+            "name": "TIFF",
+            "suffix": [".tif", ".tiff"],
+            "uniPlatform": {
+                "app": {
+                    "android": {
+                        "osVer": "5.0",
+                        "uniVer": "x",
+                        "unixVer": "x"
+                    },
+                    "ios": {
+                        "osVer": "9.0",
+                        "uniVer": "√"
+                    }
+                }
+            }
+        },
+        {
+            "name": "WebP",
+            "suffix": [".webp"],
+            "uniPlatform": {
+                "app": {
+                    "android": {
+                        "osVer": "5.0",
+                        "uniVer": "√",
+                        "unixVer": "3.9+"
+                    },
+                    "ios": {
+                        "osVer": "9.0",
+                        "uniVer": "√"
+                    }
+                }
+            }
+        }
+    ],
+    "video": [
+        {
+            "name": "3GP",
+            "suffix": [".3gp"],
+            "uniPlatform": {
+                "app": {
+                    "android": {
+                        "osVer": "5.0",
+                        "uniVer": "√",
+                        "unixVer": "3.9+"
+                    },
+                    "ios": {
+                        "osVer": "9.0",
+                        "uniVer": "√"
+                    }
+                }
+            }
+        },
+        {
+            "name": "MPEG",
+            "suffix": [".mpg", ".mpeg"],
+            "uniPlatform": {
+                "app": {
+                    "android": {
+                        "osVer": "5.0",
+                        "uniVer": "√",
+                        "unixVer": "3.9+"
+                    },
+                    "ios": {
+                        "osVer": "9.0",
+                        "uniVer": "√"
+                    }
+                }
+            }
+        },
+        {
+            "name": "MP4",
+            "suffix": [".mp4", ".m4v", ".m4p"],
+            "uniPlatform": {
+                "app": {
+                    "android": {
+                        "osVer": "5.0",
+                        "uniVer": "√",
+                        "unixVer": "3.9+"
+                    },
+                    "ios": {
+                        "osVer": "9.0",
+                        "uniVer": "√"
+                    }
+                }
+            }
+        },
+        {
+            "name": "Ogg",
+            "suffix": [".ogv", ".ogg"],
+            "uniPlatform": {
+                "app": {
+                    "android": {
+                        "osVer": "5.0",
+                        "uniVer": "x",
+                        "unixVer": "x"
+                    },
+                    "ios": {
+                        "osVer": "9.0",
+                        "uniVer": "√"
+                    }
+                }
+            }
+        },
+        {
+            "name": "MOV",
+            "suffix": [".mov"],
+            "uniPlatform": {
+                "app": {
+                    "android": {
+                        "osVer": "5.0",
+                        "uniVer": "√",
+                        "unixVer": "3.9+"
+                    },
+                    "ios": {
+                        "osVer": "9.0",
+                        "uniVer": "√"
+                    }
+                }
+            }
+        },
+        {
+            "name": "WebP",
+            "suffix": [".webp"],
+            "uniPlatform": {
+                "app": {
+                    "android": {
+                        "osVer": "5.0",
+                        "uniVer": "√",
+                        "unixVer": "3.9+"
+                    },
+                    "ios": {
+                        "osVer": "9.0",
+                        "uniVer": "√"
+                    }
+                }
+            }
+        }
+    ]
+}

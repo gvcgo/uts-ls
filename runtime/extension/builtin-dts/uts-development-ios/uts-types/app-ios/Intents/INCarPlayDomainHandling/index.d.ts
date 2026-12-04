@@ -1,0 +1,2 @@
+export interface INCarPlayDomainHandling<INCarPlayDomainHandling> extends INSaveProfileInCarIntentHandling, NSObjectProtocol, INSetProfileInCarIntentHandling, INSetSeatSettingsInCarIntentHandling, INSetDefrosterSettingsInCarIntentHandling, INSetClimateSettingsInCarIntentHandling, INSetAudioSourceInCarIntentHandling{
+}

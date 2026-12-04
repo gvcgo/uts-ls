@@ -1,0 +1,31 @@
+import Context from '../../../android/content/Context';
+import Bundle from '../../../android/os/Bundle';
+import ComponentName from '../../../android/content/ComponentName';
+import SubscriptionCallback from '../../../android/media/browse/MediaBrowser/SubscriptionCallback';
+import ConnectionCallback from '../../../android/media/browse/MediaBrowser/ConnectionCallback';
+import MediaItem from '../../../android/media/browse/MediaBrowser/MediaItem';
+import ItemCallback from '../../../android/media/browse/MediaBrowser/ItemCallback';
+import Token from '../../../android/media/session/MediaSession/Token';
+import Class from '../../../java/lang/Class';
+export default class MediaBrowser {
+    public static class: Class<MediaBrowser>;
+    public static EXTRA_PAGE: string;
+    public static EXTRA_PAGE_SIZE: string;
+    static ItemCallback: typeof ItemCallback;
+    static SubscriptionCallback: typeof SubscriptionCallback;
+    static MediaItem: typeof MediaItem;
+    static ConnectionCallback: typeof ConnectionCallback;
+    public constructor(param0: Context, param1: ComponentName, param2: ConnectionCallback, param3: Bundle);
+    public getRoot(): string;
+    public getExtras(): Bundle;
+    public getItem(param0: string, param1: ItemCallback): void;
+    public getServiceComponent(): ComponentName;
+    public subscribe(param0: string, param1: SubscriptionCallback): void;
+    public isConnected(): boolean;
+    public getSessionToken(): Token;
+    public unsubscribe(param0: string, param1: SubscriptionCallback): void;
+    public disconnect(): void;
+    public subscribe(param0: string, param1: Bundle, param2: SubscriptionCallback): void;
+    public connect(): void;
+    public unsubscribe(param0: string): void;
+}

@@ -1,0 +1,35 @@
+import Bundle from '../../../android/os/Bundle';
+import Builder from '../../../android/view/textclassifier/TextLinks/Builder';
+import Parcelable from '../../../android/os/Parcelable';
+import CharSequence from '../../../java/lang/CharSequence';
+import Collection from '../../../java/util/Collection';
+import Spannable from '../../../android/text/Spannable';
+import Creator from '../../../android/os/Parcelable/Creator';
+import Function from '../../../java/util/function/Function';
+import Parcel from '../../../android/os/Parcel';
+import TextLink from '../../../android/view/textclassifier/TextLinks/TextLink';
+import TextLinkSpan from '../../../android/view/textclassifier/TextLinks/TextLinkSpan';
+import Class from '../../../java/lang/Class';
+import Request from '../../../android/view/textclassifier/TextLinks/Request';
+export default class TextLinks implements Parcelable {
+    public static class: Class<TextLinks>;
+    public static STATUS_DIFFERENT_TEXT: number;
+    public static CREATOR: Creator<any>;
+    public static STATUS_NO_LINKS_APPLIED: number;
+    public static APPLY_STRATEGY_IGNORE: number;
+    public static STATUS_LINKS_APPLIED: number;
+    public static APPLY_STRATEGY_REPLACE: number;
+    public static STATUS_UNSUPPORTED_CHARACTER: number;
+    public static STATUS_NO_LINKS_FOUND: number;
+    static TextLink: typeof TextLink;
+    static Builder: typeof Builder;
+    static Request: typeof Request;
+    static TextLinkSpan: typeof TextLinkSpan;
+    public toString(): string;
+    public getExtras(): Bundle;
+    public getLinks(): Collection<any>;
+    public apply(param0: Spannable, param1: number, param2: Function<any, any>): number;
+    public describeContents(): number;
+    public getText(): CharSequence;
+    public writeToParcel(param0: Parcel, param1: number): void;
+}

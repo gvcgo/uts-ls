@@ -1,0 +1,30 @@
+import HttpUrl from '../../../dc/squareup/okhttp3/HttpUrl';
+import Builder from '../../../dc/squareup/okhttp3/Request/Builder';
+import CacheControl from '../../../dc/squareup/okhttp3/CacheControl';
+import List from '../../../java/util/List';
+import Headers from '../../../dc/squareup/okhttp3/Headers';
+import RequestBody from '../../../dc/squareup/okhttp3/RequestBody';
+import Map from '../../../java/util/Map';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+export default class Request {
+    public static class: Class<Request>;
+    public method: string;
+    public url: HttpUrl;
+    public tags: Map<any, any>;
+    public headers: Headers;
+    public body: RequestBody;
+    public constructor(param0: Builder);
+    public method(): string;
+    public isHttps(): boolean;
+    public toString(): string;
+    public tag<T>(param0: Class<any>): Object;
+    public cacheControl(): CacheControl;
+    public header(param0: string): string;
+    public headers(param0: string): List<any>;
+    public url(): HttpUrl;
+    public tag(): Object;
+    public headers(): Headers;
+    public body(): RequestBody;
+    public newBuilder(): Builder;
+}

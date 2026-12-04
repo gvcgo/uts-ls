@@ -1,0 +1,14 @@
+import ExperimentalTypeInference from './ExperimentalTypeInference';
+export { ExperimentalTypeInference };
+export function and(param0: number, param1: number): number;
+export function xor(param0: number, param1: number): number;
+export function or(param0: number, param1: number): number;
+export function inv(param0: number): number;
+export function or(param0: number, param1: number): number;
+export function xor(param0: number, param1: number): number;
+export function inv(param0: number): number;
+export function and(param0: number, param1: number): number;
+import ExperimentalObjCName from './ExperimentalObjCName';
+export { ExperimentalObjCName };
+import ExperimentalObjCRefinement from './ExperimentalObjCRefinement';
+export { ExperimentalObjCRefinement };

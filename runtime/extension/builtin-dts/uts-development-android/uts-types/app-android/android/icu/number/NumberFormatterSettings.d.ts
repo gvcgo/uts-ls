@@ -1,0 +1,33 @@
+import Scale from '../../../android/icu/number/Scale';
+import NumberingSystem from '../../../android/icu/text/NumberingSystem';
+import Notation from '../../../android/icu/number/Notation';
+import IntegerWidth from '../../../android/icu/number/IntegerWidth';
+import { DecimalSeparatorDisplay } from '../../../android/icu/number/NumberFormatter/DecimalSeparatorDisplay';
+import { UnitWidth } from '../../../android/icu/number/NumberFormatter/UnitWidth';
+import { SignDisplay } from '../../../android/icu/number/NumberFormatter/SignDisplay';
+import { GroupingStrategy } from '../../../android/icu/number/NumberFormatter/GroupingStrategy';
+import Precision from '../../../android/icu/number/Precision';
+import DecimalFormatSymbols from '../../../android/icu/text/DecimalFormatSymbols';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+import MeasureUnit from '../../../android/icu/util/MeasureUnit';
+import { RoundingMode } from '../../../java/math/RoundingMode';
+export default class NumberFormatterSettings<T> {
+    public static class: Class<NumberFormatterSettings<any>>;
+    public constructor();
+    public scale(param0: Scale): NumberFormatterSettings<any>;
+    public roundingMode(param0: RoundingMode): NumberFormatterSettings<any>;
+    public grouping(param0: GroupingStrategy): NumberFormatterSettings<any>;
+    public equals(param0: Object): boolean;
+    public symbols(param0: DecimalFormatSymbols): NumberFormatterSettings<any>;
+    public unit(param0: MeasureUnit): NumberFormatterSettings<any>;
+    public integerWidth(param0: IntegerWidth): NumberFormatterSettings<any>;
+    public notation(param0: Notation): NumberFormatterSettings<any>;
+    public unitWidth(param0: UnitWidth): NumberFormatterSettings<any>;
+    public perUnit(param0: MeasureUnit): NumberFormatterSettings<any>;
+    public symbols(param0: NumberingSystem): NumberFormatterSettings<any>;
+    public decimal(param0: DecimalSeparatorDisplay): NumberFormatterSettings<any>;
+    public precision(param0: Precision): NumberFormatterSettings<any>;
+    public sign(param0: SignDisplay): NumberFormatterSettings<any>;
+    public hashCode(): number;
+}

@@ -1,0 +1,12 @@
+export enum Mode {
+    TERMINATOR,
+    ALPHANUMERIC,
+    HANZI,
+    NUMERIC,
+    STRUCTURED_APPEND,
+    BYTE,
+    KANJI,
+    FNC1_SECOND_POSITION,
+    ECI,
+    FNC1_FIRST_POSITION,
+}

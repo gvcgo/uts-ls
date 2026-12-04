@@ -1,0 +1,35 @@
+import Context from '../../android/content/Context';
+import Bundle from '../../android/os/Bundle';
+import CharSequence from '../../java/lang/CharSequence';
+import Uri from '../../android/net/Uri';
+import ImageView from '../../android/widget/ImageView';
+import Drawable from '../../android/graphics/drawable/Drawable';
+import AttributeSet from '../../android/util/AttributeSet';
+import View from '../../android/view/View';
+import Canvas from '../../android/graphics/Canvas';
+import Class from '../../java/lang/Class';
+import OnClickListener from '../../android/view/View/OnClickListener';
+export default class QuickContactBadge extends ImageView implements OnClickListener {
+    public static class: Class<QuickContactBadge>;
+    protected mExcludeMimes: string[];
+    public constructor(param0: Context, param1: AttributeSet);
+    public constructor(param0: Context);
+    public constructor(param0: Context, param1: AttributeSet, param2: number);
+    public constructor(param0: Context, param1: AttributeSet, param2: number, param3: number);
+    protected onDraw(param0: Canvas): void;
+    public assignContactFromPhone(param0: string, param1: boolean, param2: Bundle): void;
+    public assignContactFromPhone(param0: string, param1: boolean): void;
+    public setMode(param0: number): void;
+    public onClick(param0: View): void;
+    public assignContactFromEmail(param0: string, param1: boolean, param2: Bundle): void;
+    public setExcludeMimes(param0: string[]): void;
+    public setPrioritizedMimeType(param0: string): void;
+    protected drawableStateChanged(): void;
+    public setOverlay(param0: Drawable): void;
+    public drawableHotspotChanged(param0: number, param1: number): void;
+    public assignContactFromEmail(param0: string, param1: boolean): void;
+    public setImageToDefault(): void;
+    protected onAttachedToWindow(): void;
+    public assignContactUri(param0: Uri): void;
+    public getAccessibilityClassName(): CharSequence;
+}

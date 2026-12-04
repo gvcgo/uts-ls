@@ -1,0 +1,35 @@
+import Bundle from '../../../../android/os/Bundle';
+import ComponentName from '../../../../android/content/ComponentName';
+import NetworkRequest from '../../../../android/net/NetworkRequest';
+import TriggerContentUri from '../../../../android/app/job/JobInfo/TriggerContentUri';
+import ClipData from '../../../../android/content/ClipData';
+import PersistableBundle from '../../../../android/os/PersistableBundle';
+import JobInfo from '../../../../android/app/job/JobInfo';
+import Class from '../../../../java/lang/Class';
+export default class Builder {
+    public static class: Class<Builder>;
+    public constructor(param0: number, param1: ComponentName);
+    public setMinimumLatency(param0: number): Builder;
+    public setExtras(param0: PersistableBundle): Builder;
+    public setPeriodic(param0: number): Builder;
+    public setPersisted(param0: boolean): Builder;
+    public setPrefetch(param0: boolean): Builder;
+    public setRequiresCharging(param0: boolean): Builder;
+    public setRequiresDeviceIdle(param0: boolean): Builder;
+    public setTransientExtras(param0: Bundle): Builder;
+    public setRequiredNetwork(param0: NetworkRequest): Builder;
+    public setRequiredNetworkType(param0: number): Builder;
+    public build(): JobInfo;
+    public setEstimatedNetworkBytes(param0: number, param1: number): Builder;
+    public setClipData(param0: ClipData, param1: number): Builder;
+    public setTriggerContentUpdateDelay(param0: number): Builder;
+    public setOverrideDeadline(param0: number): Builder;
+    public setImportantWhileForeground(param0: boolean): Builder;
+    public setBackoffCriteria(param0: number, param1: number): Builder;
+    public setTriggerContentMaxDelay(param0: number): Builder;
+    public setPeriodic(param0: number, param1: number): Builder;
+    public setRequiresStorageNotLow(param0: boolean): Builder;
+    public setExpedited(param0: boolean): Builder;
+    public setRequiresBatteryNotLow(param0: boolean): Builder;
+    public addTriggerContentUri(param0: TriggerContentUri): Builder;
+}

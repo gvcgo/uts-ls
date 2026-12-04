@@ -1,0 +1,34 @@
+import Class from '../../../java/lang/Class';
+export default class PickerConfig {
+    public static class: Class<PickerConfig>;
+    public static IMAGE_CROP: string;
+    public static FULL_IMAGE: string;
+    public static SINGLE_SELECT: string;
+    public static MAX_SELECT_COUNT: string;
+    public static CODE_PICKER_CROP: number;
+    public static IMAGE_EDITABLE: string;
+    public static GridSpace: number;
+    public static ORIGINAL_PREVIEW_INDEX: string;
+    public static RESULT_CODE: number;
+    public static ORIGINAL_PREVIEW_DATA: string;
+    public static GridSpanCount: number;
+    public static PICKER_VIDEO: number;
+    public static DEFAULT_SELECTED_LIST: string;
+    public static DOC_PATH: string;
+    public static RESULT_UPDATE_CODE: number;
+    public static PICKER_IMAGE_VIDEO: number;
+    public static COMPRESSED: string;
+    public static SELECT_MODE: string;
+    public static DEFAULT_SELECTED_MAX_COUNT: number;
+    public static PRE_RAW_LIST: string;
+    public static LOG_TAG: string;
+    public static PICKER_IMAGE: number;
+    public static EXTRA_RESULT: string;
+    public static EDITED_PREVIEW_DATA: string;
+    public static SELECTED_MAX_CALLBACK_ID: string;
+    public static MAX_SELECT_SIZE: string;
+    public static SIZE_TYPE: string;
+    public static DEFAULT_SELECTED_MAX_SIZE: number;
+    public static DONE_BUTTON_TEXT: string;
+    public constructor();
+}

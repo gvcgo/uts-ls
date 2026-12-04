@@ -1,0 +1,30 @@
+import CharSequence from '../../../java/lang/CharSequence';
+import Predicate from '../../../java/util/function/Predicate';
+import Serializable from '../../../java/io/Serializable';
+import Matcher from '../../../java/util/regex/Matcher';
+import Stream from '../../../java/util/stream/Stream';
+import Class from '../../../java/lang/Class';
+export default class Pattern implements Serializable {
+    public static class: Class<Pattern>;
+    public static MULTILINE: number;
+    public static UNIX_LINES: number;
+    public static CANON_EQ: number;
+    public static COMMENTS: number;
+    public static UNICODE_CASE: number;
+    public static UNICODE_CHARACTER_CLASS: number;
+    public static LITERAL: number;
+    public static CASE_INSENSITIVE: number;
+    public static DOTALL: number;
+    public toString(): string;
+    public asPredicate(): Predicate<any>;
+    public pattern(): string;
+    public flags(): number;
+    public split(param0: CharSequence): string[];
+    public split(param0: CharSequence, param1: number): string[];
+    public matcher(param0: CharSequence): Matcher;
+    public splitAsStream(param0: CharSequence): Stream<any>;
+    public static matches(param0: string, param1: CharSequence): boolean;
+    public static quote(param0: string): string;
+    public static compile(param0: string): Pattern;
+    public static compile(param0: string, param1: number): Pattern;
+}

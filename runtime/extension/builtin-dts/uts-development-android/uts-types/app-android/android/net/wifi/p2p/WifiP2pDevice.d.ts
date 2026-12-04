@@ -1,0 +1,34 @@
+import Parcelable from '../../../../android/os/Parcelable';
+import WifiP2pWfdInfo from '../../../../android/net/wifi/p2p/WifiP2pWfdInfo';
+import Object from '../../../../java/lang/Object';
+import Creator from '../../../../android/os/Parcelable/Creator';
+import Class from '../../../../java/lang/Class';
+import Parcel from '../../../../android/os/Parcel';
+export default class WifiP2pDevice implements Parcelable {
+    public static class: Class<WifiP2pDevice>;
+    public deviceAddress: string;
+    public secondaryDeviceType: string;
+    public primaryDeviceType: string;
+    public status: number;
+    public deviceName: string;
+    public static FAILED: number;
+    public static UNAVAILABLE: number;
+    public static INVITED: number;
+    public static CREATOR: Creator<any>;
+    public static AVAILABLE: number;
+    public static CONNECTED: number;
+    public constructor(param0: WifiP2pDevice);
+    public constructor();
+    public toString(): string;
+    public wpsDisplaySupported(): boolean;
+    public update(param0: WifiP2pDevice): void;
+    public hashCode(): number;
+    public equals(param0: Object): boolean;
+    public getWfdInfo(): WifiP2pWfdInfo;
+    public describeContents(): number;
+    public isServiceDiscoveryCapable(): boolean;
+    public isGroupOwner(): boolean;
+    public writeToParcel(param0: Parcel, param1: number): void;
+    public wpsPbcSupported(): boolean;
+    public wpsKeypadSupported(): boolean;
+}

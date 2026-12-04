@@ -1,0 +1,34 @@
+import Zip4jConfig from '../../../../../net/lingala/zip4j/model/Zip4jConfig';
+import PasswordCallback from '../../../../../net/lingala/zip4j/util/PasswordCallback';
+import HeaderReader from '../../../../../net/lingala/zip4j/headers/HeaderReader';
+import PushbackInputStream from '../../../../../java/io/PushbackInputStream';
+import DecompressedInputStream from '../../../../../net/lingala/zip4j/io/inputstream/DecompressedInputStream';
+import CipherInputStream from '../../../../../net/lingala/zip4j/io/inputstream/CipherInputStream';
+import AESExtraDataRecord from '../../../../../net/lingala/zip4j/model/AESExtraDataRecord';
+import List from '../../../../../java/util/List';
+import LocalFileHeader from '../../../../../net/lingala/zip4j/model/LocalFileHeader';
+import ZipEntryInputStream from '../../../../../net/lingala/zip4j/io/inputstream/ZipEntryInputStream';
+import Charset from '../../../../../java/nio/charset/Charset';
+import CRC32 from '../../../../../java/util/zip/CRC32';
+import Class from '../../../../../java/lang/Class';
+import FileHeader from '../../../../../net/lingala/zip4j/model/FileHeader';
+import InputStream from '../../../../../java/io/InputStream';
+export default class ZipInputStream extends InputStream {
+    public static class: Class<ZipInputStream>;
+    public constructor(param0: InputStream, param1: PasswordCallback, param2: Charset);
+    public constructor(param0: InputStream, param1: string[]);
+    public constructor(param0: InputStream);
+    public constructor(param0: InputStream, param1: Charset);
+    public constructor(param0: InputStream, param1: string[], param2: Zip4jConfig);
+    public constructor(param0: InputStream, param1: PasswordCallback);
+    public constructor(param0: InputStream, param1: PasswordCallback, param2: Zip4jConfig);
+    public constructor(param0: InputStream, param1: string[], param2: Charset);
+    public read(): number;
+    public close(): void;
+    public read(param0: number[], param1: number, param2: number): number;
+    public read(param0: number[]): number;
+    public getNextEntry(param0: FileHeader, param1: boolean): LocalFileHeader;
+    public getNextEntry(): LocalFileHeader;
+    public available(): number;
+    public setPassword(param0: string[]): void;
+}

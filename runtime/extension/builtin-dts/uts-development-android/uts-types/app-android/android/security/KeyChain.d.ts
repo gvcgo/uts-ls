@@ -1,0 +1,35 @@
+import X509Certificate from '../../java/security/cert/X509Certificate';
+import Context from '../../android/content/Context';
+import KeyChainAliasCallback from '../../android/security/KeyChainAliasCallback';
+import Uri from '../../android/net/Uri';
+import AppUriAuthenticationPolicy from '../../android/security/AppUriAuthenticationPolicy';
+import Intent from '../../android/content/Intent';
+import Principal from '../../java/security/Principal';
+import PrivateKey from '../../java/security/PrivateKey';
+import Class from '../../java/lang/Class';
+import Activity from '../../android/app/Activity';
+export default class KeyChain {
+    public static class: Class<KeyChain>;
+    public static ACTION_TRUST_STORE_CHANGED: string;
+    public static EXTRA_CERTIFICATE: string;
+    public static ACTION_KEYCHAIN_CHANGED: string;
+    public static EXTRA_PKCS12: string;
+    public static EXTRA_NAME: string;
+    public static ACTION_KEY_ACCESS_CHANGED: string;
+    public static KEY_ALIAS_SELECTION_DENIED: string;
+    public static ACTION_STORAGE_CHANGED: string;
+    public static EXTRA_KEY_ACCESSIBLE: string;
+    public static EXTRA_KEY_ALIAS: string;
+    public constructor();
+    public static createInstallIntent(): Intent;
+    public static choosePrivateKeyAlias(param0: Activity, param1: KeyChainAliasCallback, param2: string[], param3: Principal[], param4: Uri, param5: string): void;
+    public static createManageCredentialsIntent(param0: AppUriAuthenticationPolicy): Intent;
+    public static isKeyAlgorithmSupported(param0: string): boolean;
+    public static choosePrivateKeyAlias(param0: Activity, param1: KeyChainAliasCallback, param2: string[], param3: Principal[], param4: string, param5: number, param6: string): void;
+    public static isBoundKeyAlgorithm(param0: string): boolean;
+    public static getCredentialManagementAppPolicy(param0: Context): AppUriAuthenticationPolicy;
+    public static removeCredentialManagementApp(param0: Context): boolean;
+    public static getPrivateKey(param0: Context, param1: string): PrivateKey;
+    public static getCertificateChain(param0: Context, param1: string): X509Certificate[];
+    public static isCredentialManagementApp(param0: Context): boolean;
+}

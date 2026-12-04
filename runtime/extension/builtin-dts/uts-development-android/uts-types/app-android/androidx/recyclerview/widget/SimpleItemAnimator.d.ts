@@ -1,0 +1,38 @@
+import List from '../../../java/util/List';
+import ViewHolder from '../../../androidx/recyclerview/widget/RecyclerView/ViewHolder';
+import Class from '../../../java/lang/Class';
+import ItemAnimator from '../../../androidx/recyclerview/widget/RecyclerView/ItemAnimator';
+import ItemHolderInfo from '../../../androidx/recyclerview/widget/RecyclerView/ItemAnimator/ItemHolderInfo';
+export default class SimpleItemAnimator extends ItemAnimator {
+    public static class: Class<SimpleItemAnimator>;
+    public mSupportsChangeAnimations: boolean;
+    public constructor();
+    public onAddStarting(param0: ViewHolder): void;
+    public canReuseUpdatedViewHolder(param0: ViewHolder): boolean;
+    public animateRemove(param0: ViewHolder): boolean;
+    public animateMove(param0: ViewHolder, param1: number, param2: number, param3: number, param4: number): boolean;
+    public onMoveFinished(param0: ViewHolder): void;
+    public dispatchMoveStarting(param0: ViewHolder): void;
+    public dispatchChangeStarting(param0: ViewHolder, param1: boolean): void;
+    public dispatchRemoveFinished(param0: ViewHolder): void;
+    public onAddFinished(param0: ViewHolder): void;
+    public onChangeFinished(param0: ViewHolder, param1: boolean): void;
+    public animateAdd(param0: ViewHolder): boolean;
+    public canReuseUpdatedViewHolder(param0: ViewHolder, param1: List<any>): boolean;
+    public animateDisappearance(param0: ViewHolder, param1: ItemHolderInfo, param2: ItemHolderInfo): boolean;
+    public onMoveStarting(param0: ViewHolder): void;
+    public onChangeStarting(param0: ViewHolder, param1: boolean): void;
+    public dispatchAddStarting(param0: ViewHolder): void;
+    public dispatchRemoveStarting(param0: ViewHolder): void;
+    public dispatchChangeFinished(param0: ViewHolder, param1: boolean): void;
+    public animatePersistence(param0: ViewHolder, param1: ItemHolderInfo, param2: ItemHolderInfo): boolean;
+    public dispatchMoveFinished(param0: ViewHolder): void;
+    public onRemoveStarting(param0: ViewHolder): void;
+    public onRemoveFinished(param0: ViewHolder): void;
+    public getSupportsChangeAnimations(): boolean;
+    public setSupportsChangeAnimations(param0: boolean): void;
+    public dispatchAddFinished(param0: ViewHolder): void;
+    public animateChange(param0: ViewHolder, param1: ViewHolder, param2: ItemHolderInfo, param3: ItemHolderInfo): boolean;
+    public animateAppearance(param0: ViewHolder, param1: ItemHolderInfo, param2: ItemHolderInfo): boolean;
+    public animateChange(param0: ViewHolder, param1: ViewHolder, param2: number, param3: number, param4: number, param5: number): boolean;
+}

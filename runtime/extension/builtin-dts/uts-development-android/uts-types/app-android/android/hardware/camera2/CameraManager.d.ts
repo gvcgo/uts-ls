@@ -1,0 +1,30 @@
+import StateCallback from '../../../android/hardware/camera2/CameraDevice/StateCallback';
+import Executor from '../../../java/util/concurrent/Executor';
+import Set from '../../../java/util/Set';
+import TorchCallback from '../../../android/hardware/camera2/CameraManager/TorchCallback';
+import AvailabilityCallback from '../../../android/hardware/camera2/CameraManager/AvailabilityCallback';
+import Handler from '../../../android/os/Handler';
+import CameraExtensionCharacteristics from '../../../android/hardware/camera2/CameraExtensionCharacteristics';
+import Map from '../../../java/util/Map';
+import CameraCharacteristics from '../../../android/hardware/camera2/CameraCharacteristics';
+import Class from '../../../java/lang/Class';
+export default class CameraManager {
+    public static class: Class<CameraManager>;
+    static TorchCallback: typeof TorchCallback;
+    static AvailabilityCallback: typeof AvailabilityCallback;
+    public constructor();
+    public getConcurrentCameraIds(): Set<any>;
+    public getCameraIdList(): string[];
+    public registerAvailabilityCallback(param0: AvailabilityCallback, param1: Handler): void;
+    public registerAvailabilityCallback(param0: Executor, param1: AvailabilityCallback): void;
+    public getCameraExtensionCharacteristics(param0: string): CameraExtensionCharacteristics;
+    public registerTorchCallback(param0: Executor, param1: TorchCallback): void;
+    public unregisterTorchCallback(param0: TorchCallback): void;
+    public setTorchMode(param0: string, param1: boolean): void;
+    public registerTorchCallback(param0: TorchCallback, param1: Handler): void;
+    public isConcurrentSessionConfigurationSupported(param0: Map<any, any>): boolean;
+    public getCameraCharacteristics(param0: string): CameraCharacteristics;
+    public openCamera(param0: string, param1: StateCallback, param2: Handler): void;
+    public unregisterAvailabilityCallback(param0: AvailabilityCallback): void;
+    public openCamera(param0: string, param1: Executor, param2: StateCallback): void;
+}

@@ -1,0 +1,29 @@
+import * as ObjectiveC from 'ObjectiveC';
+import * as GameController from 'GameController';
+import * as Foundation from 'Foundation';
+
+/**
+ * A recording of all of the values provided by a 
+ object.
+ */
+export class GCMicroGamepadSnapshot extends GameController.GCMicroGamepad{
+    /**
+     * The flattened control input values for the snapshot.
+     */
+    snapshotData: Foundation.Data
+    /**
+     * Initializes a snapshot object with the flattened data representation obtained from another snapshot.
+     * @paramLabel snapshotData
+     */
+    constructor(snapshotData: Foundation.Data);
+    /**
+     * Initializes a snapshot object with the flattened data representation obtained from another snapshot.
+     * @paramLabel controller
+     * @paramLabel snapshotData
+     */
+    constructor(controller: GameController.GCController, snapshotData: Foundation.Data);
+    /**
+     * Initializes a snapshot object with the flattened data representation obtained from another snapshot.
+     */
+    constructor();
+}

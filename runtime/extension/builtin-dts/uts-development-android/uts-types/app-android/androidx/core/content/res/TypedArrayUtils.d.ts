@@ -1,0 +1,34 @@
+import ComplexColorCompat from '../../../../androidx/core/content/res/ComplexColorCompat';
+import Context from '../../../../android/content/Context';
+import CharSequence from '../../../../java/lang/CharSequence';
+import Drawable from '../../../../android/graphics/drawable/Drawable';
+import TypedArray from '../../../../android/content/res/TypedArray';
+import ColorStateList from '../../../../android/content/res/ColorStateList';
+import TypedValue from '../../../../android/util/TypedValue';
+import AttributeSet from '../../../../android/util/AttributeSet';
+import Class from '../../../../java/lang/Class';
+import Theme from '../../../../android/content/res/Resources/Theme';
+import XmlPullParser from '../../../../org/xmlpull/v1/XmlPullParser';
+import Resources from '../../../../android/content/res/Resources';
+export default class TypedArrayUtils {
+    public static class: Class<TypedArrayUtils>;
+    public static getInt(param0: TypedArray, param1: number, param2: number, param3: number): number;
+    public static getNamedComplexColor(param0: TypedArray, param1: XmlPullParser, param2: Theme, param3: string, param4: number, param5: number): ComplexColorCompat;
+    public static hasAttribute(param0: XmlPullParser, param1: string): boolean;
+    public static getBoolean(param0: TypedArray, param1: number, param2: number, param3: boolean): boolean;
+    public static getResourceId(param0: TypedArray, param1: number, param2: number, param3: number): number;
+    public static getDrawable(param0: TypedArray, param1: number, param2: number): Drawable;
+    public static getText(param0: TypedArray, param1: number, param2: number): CharSequence;
+    public static getNamedBoolean(param0: TypedArray, param1: XmlPullParser, param2: string, param3: number, param4: boolean): boolean;
+    public static getTextArray(param0: TypedArray, param1: number, param2: number): CharSequence[];
+    public static getNamedFloat(param0: TypedArray, param1: XmlPullParser, param2: string, param3: number, param4: number): number;
+    public static getNamedString(param0: TypedArray, param1: XmlPullParser, param2: string, param3: number): string;
+    public static getNamedColorStateList(param0: TypedArray, param1: XmlPullParser, param2: Theme, param3: string, param4: number): ColorStateList;
+    public static peekNamedValue(param0: TypedArray, param1: XmlPullParser, param2: string, param3: number): TypedValue;
+    public static obtainAttributes(param0: Resources, param1: Theme, param2: AttributeSet, param3: number[]): TypedArray;
+    public static getNamedResourceId(param0: TypedArray, param1: XmlPullParser, param2: string, param3: number, param4: number): number;
+    public static getAttr(param0: Context, param1: number, param2: number): number;
+    public static getString(param0: TypedArray, param1: number, param2: number): string;
+    public static getNamedInt(param0: TypedArray, param1: XmlPullParser, param2: string, param3: number, param4: number): number;
+    public static getNamedColor(param0: TypedArray, param1: XmlPullParser, param2: string, param3: number, param4: number): number;
+}

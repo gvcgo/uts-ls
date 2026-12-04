@@ -1,0 +1,34 @@
+import Surface from '../../../../android/view/Surface';
+import Range from '../../../../android/util/Range';
+import Set from '../../../../java/util/Set';
+import Class from '../../../../java/lang/Class';
+import Size from '../../../../android/util/Size';
+export default class RecommendedStreamConfigurationMap {
+    public static class: Class<RecommendedStreamConfigurationMap>;
+    public static USECASE_LOW_LATENCY_SNAPSHOT: number;
+    public static USECASE_ZSL: number;
+    public static USECASE_PREVIEW: number;
+    public static USECASE_VIDEO_SNAPSHOT: number;
+    public static USECASE_RECORD: number;
+    public static USECASE_RAW: number;
+    public static USECASE_SNAPSHOT: number;
+    public constructor();
+    public getOutputMinFrameDuration<T>(param0: Class<any>, param1: Size): number;
+    public getHighSpeedVideoSizes(): Set<any>;
+    public getHighSpeedVideoFpsRangesFor(param0: Size): Set<any>;
+    public getOutputSizes<T>(param0: Class<any>): Set<any>;
+    public getOutputSizes(param0: number): Set<any>;
+    public getHighSpeedVideoSizesFor(param0: Range<any>): Set<any>;
+    public getOutputFormats(): Set<any>;
+    public getHighResolutionOutputSizes(param0: number): Set<any>;
+    public isOutputSupportedFor(param0: Surface): boolean;
+    public getRecommendedUseCase(): number;
+    public getOutputStallDuration(param0: number, param1: Size): number;
+    public getInputFormats(): Set<any>;
+    public getOutputStallDuration<T>(param0: Class<any>, param1: Size): number;
+    public getValidOutputFormatsForInput(param0: number): Set<any>;
+    public getInputSizes(param0: number): Set<any>;
+    public getOutputMinFrameDuration(param0: number, param1: Size): number;
+    public getHighSpeedVideoFpsRanges(): Set<any>;
+    public isOutputSupportedFor(param0: number): boolean;
+}

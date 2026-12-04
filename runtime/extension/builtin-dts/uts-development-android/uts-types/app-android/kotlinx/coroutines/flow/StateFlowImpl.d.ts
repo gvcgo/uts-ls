@@ -1,0 +1,31 @@
+import Continuation from '../../../kotlin/coroutines/Continuation';
+import { BufferOverflow } from '../../../kotlinx/coroutines/channels/BufferOverflow';
+import CoroutineContext from '../../../kotlin/coroutines/CoroutineContext';
+import FusibleFlow from '../../../kotlinx/coroutines/flow/internal/FusibleFlow';
+import Flow from '../../../kotlinx/coroutines/flow/Flow';
+import List from '../../../java/util/List';
+import FlowCollector from '../../../kotlinx/coroutines/flow/FlowCollector';
+import AbstractSharedFlowSlot from '../../../kotlinx/coroutines/flow/internal/AbstractSharedFlowSlot';
+import StateFlowSlot from '../../../kotlinx/coroutines/flow/StateFlowSlot';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+import MutableStateFlow from '../../../kotlinx/coroutines/flow/MutableStateFlow';
+import CancellableFlow from '../../../kotlinx/coroutines/flow/CancellableFlow';
+import AbstractSharedFlow from '../../../kotlinx/coroutines/flow/internal/AbstractSharedFlow';
+export default class StateFlowImpl<T> extends AbstractSharedFlow implements MutableStateFlow, CancellableFlow, FusibleFlow {
+    public static class: Class<StateFlowImpl<any>>;
+    public constructor(param0: Object);
+    public getValue(): Object;
+    public getReplayCache(): List<any>;
+    protected createSlotArray(param0: number): StateFlowSlot[];
+    public compareAndSet(param0: Object, param1: Object): boolean;
+    public setValue(param0: Object): void;
+    public collect(param0: FlowCollector<any>, param1: Continuation<any>): Object | undefined;
+    public resetReplayCache(): void;
+    public emit(param0: Object, param1: Continuation<any>): Object | undefined;
+    public fuse(param0: CoroutineContext, param1: number, param2: BufferOverflow): Flow<any>;
+    public createSlotArray(param0: number): AbstractSharedFlowSlot<any>[];
+    public tryEmit(param0: Object): boolean;
+    protected createSlot(): StateFlowSlot;
+    public createSlot(): AbstractSharedFlowSlot<any>;
+}

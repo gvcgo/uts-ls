@@ -1,0 +1,33 @@
+import Context from '../../../android/content/Context';
+import AttributeSet from '../../../android/util/AttributeSet';
+import LayoutAnimationController from '../../../android/view/animation/LayoutAnimationController';
+import AnimationParameters from '../../../android/view/animation/GridLayoutAnimationController/AnimationParameters';
+import View from '../../../android/view/View';
+import Class from '../../../java/lang/Class';
+import Animation from '../../../android/view/animation/Animation';
+export default class GridLayoutAnimationController extends LayoutAnimationController {
+    public static class: Class<GridLayoutAnimationController>;
+    public static DIRECTION_HORIZONTAL_MASK: number;
+    public static PRIORITY_ROW: number;
+    public static PRIORITY_COLUMN: number;
+    public static PRIORITY_NONE: number;
+    public static DIRECTION_LEFT_TO_RIGHT: number;
+    public static DIRECTION_TOP_TO_BOTTOM: number;
+    public static DIRECTION_RIGHT_TO_LEFT: number;
+    public static DIRECTION_VERTICAL_MASK: number;
+    public static DIRECTION_BOTTOM_TO_TOP: number;
+    static AnimationParameters: typeof AnimationParameters;
+    public constructor(param0: Context, param1: AttributeSet);
+    public constructor(param0: Animation, param1: number, param2: number);
+    public constructor(param0: Animation);
+    public setDirection(param0: number): void;
+    public setRowDelay(param0: number): void;
+    public setDirectionPriority(param0: number): void;
+    public willOverlap(): boolean;
+    protected getDelayForView(param0: View): number;
+    public setColumnDelay(param0: number): void;
+    public getDirectionPriority(): number;
+    public getDirection(): number;
+    public getRowDelay(): number;
+    public getColumnDelay(): number;
+}

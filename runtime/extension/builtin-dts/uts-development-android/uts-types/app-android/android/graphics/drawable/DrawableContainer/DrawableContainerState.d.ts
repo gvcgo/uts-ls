@@ -1,0 +1,31 @@
+import Rect from '../../../../android/graphics/Rect';
+import ConstantState from '../../../../android/graphics/drawable/Drawable/ConstantState';
+import Class from '../../../../java/lang/Class';
+import Drawable from '../../../../android/graphics/drawable/Drawable';
+export default class DrawableContainerState extends ConstantState {
+    public static class: Class<DrawableContainerState>;
+    public constructor();
+    public getEnterFadeDuration(): number;
+    public isStateful(): boolean;
+    public isConstantSize(): boolean;
+    public addChild(param0: Drawable): number;
+    public canApplyTheme(): boolean;
+    public getChild(param0: number): Drawable;
+    public getConstantPadding(): Rect;
+    public getConstantHeight(): number;
+    public getConstantMinimumWidth(): number;
+    public setEnterFadeDuration(param0: number): void;
+    public setConstantSize(param0: boolean): void;
+    protected computeConstantSize(): void;
+    public setExitFadeDuration(param0: number): void;
+    public getConstantWidth(): number;
+    public getOpacity(): number;
+    public getChildCount(): number;
+    public getChangingConfigurations(): number;
+    public getExitFadeDuration(): number;
+    public setVariablePadding(param0: boolean): void;
+    public getConstantMinimumHeight(): number;
+    public growArray(param0: number, param1: number): void;
+    public canConstantState(): boolean;
+    public getChildren(): Drawable[];
+}

@@ -1,0 +1,38 @@
+import Context from '../../../android/content/Context';
+import CharSequence from '../../../java/lang/CharSequence';
+import MenuBuilder from '../../../androidx/appcompat/view/menu/MenuBuilder';
+import Callback from '../../../androidx/appcompat/view/menu/MenuBuilder/Callback';
+import Callback from '../../../androidx/appcompat/view/ActionMode/Callback';
+import ActionBarContextView from '../../../androidx/appcompat/widget/ActionBarContextView';
+import MenuItem from '../../../android/view/MenuItem';
+import ActionMode from '../../../androidx/appcompat/view/ActionMode';
+import MenuInflater from '../../../android/view/MenuInflater';
+import Menu from '../../../android/view/Menu';
+import View from '../../../android/view/View';
+import Class from '../../../java/lang/Class';
+import WeakReference from '../../../java/lang/ref/WeakReference';
+import SubMenuBuilder from '../../../androidx/appcompat/view/menu/SubMenuBuilder';
+export default class StandaloneActionMode extends ActionMode implements Callback {
+    public static class: Class<StandaloneActionMode>;
+    public constructor(param0: Context, param1: ActionBarContextView, param2: Callback, param3: boolean);
+    public setSubtitle(param0: CharSequence): void;
+    public onMenuItemSelected(param0: MenuBuilder, param1: MenuItem): boolean;
+    public invalidate(): void;
+    public setTitle(param0: number): void;
+    public setTitleOptionalHint(param0: boolean): void;
+    public setTitle(param0: CharSequence): void;
+    public setCustomView(param0: View): void;
+    public getTitle(): CharSequence;
+    public onCloseMenu(param0: MenuBuilder, param1: boolean): void;
+    public isUiFocusable(): boolean;
+    public onSubMenuSelected(param0: SubMenuBuilder): boolean;
+    public finish(): void;
+    public getMenu(): Menu;
+    public onMenuModeChange(param0: MenuBuilder): void;
+    public getSubtitle(): CharSequence;
+    public getCustomView(): View;
+    public getMenuInflater(): MenuInflater;
+    public onCloseSubMenu(param0: SubMenuBuilder): void;
+    public setSubtitle(param0: number): void;
+    public isTitleOptional(): boolean;
+}

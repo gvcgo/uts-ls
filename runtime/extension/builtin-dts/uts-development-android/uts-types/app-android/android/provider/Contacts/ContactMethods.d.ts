@@ -1,0 +1,36 @@
+import Context from '../../../android/content/Context';
+import CharSequence from '../../../java/lang/CharSequence';
+import BaseColumns from '../../../android/provider/BaseColumns';
+import ContactMethodsColumns from '../../../android/provider/Contacts/ContactMethodsColumns';
+import PeopleColumns from '../../../android/provider/Contacts/PeopleColumns';
+import Uri from '../../../android/net/Uri';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+export default class ContactMethods implements BaseColumns, ContactMethodsColumns, PeopleColumns {
+    public static class: Class<ContactMethods>;
+    public static PROTOCOL_ICQ: number;
+    public static CONTENT_IM_ITEM_TYPE: string;
+    public static PROTOCOL_JABBER: number;
+    public static PROTOCOL_QQ: number;
+    public static CONTENT_EMAIL_URI: Uri;
+    public static CONTENT_TYPE: string;
+    public static CONTENT_POSTAL_ITEM_TYPE: string;
+    public static CONTENT_URI: Uri;
+    public static PROTOCOL_YAHOO: number;
+    public static PERSON_ID: string;
+    public static POSTAL_LOCATION_LONGITUDE: string;
+    public static PROTOCOL_AIM: number;
+    public static CONTENT_EMAIL_TYPE: string;
+    public static PROTOCOL_GOOGLE_TALK: number;
+    public static CONTENT_POSTAL_TYPE: string;
+    public static DEFAULT_SORT_ORDER: string;
+    public static PROTOCOL_MSN: number;
+    public static CONTENT_EMAIL_ITEM_TYPE: string;
+    public static PROTOCOL_SKYPE: number;
+    public static POSTAL_LOCATION_LATITUDE: string;
+    public addPostalLocation(param0: Context, param1: number, param2: number, param3: number): void;
+    public static encodePredefinedImProtocol(param0: number): string;
+    public static getDisplayLabel(param0: Context, param1: number, param2: number, param3: CharSequence): CharSequence;
+    public static decodeImProtocol(param0: string): Object;
+    public static encodeCustomImProtocol(param0: string): string;
+}

@@ -1,0 +1,33 @@
+import Builder from '../../../android/app/appsearch/GenericDocument/Builder';
+import Set from '../../../java/util/Set';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+export default class GenericDocument {
+    public static class: Class<GenericDocument>;
+    static Builder: typeof Builder;
+    protected constructor(param0: GenericDocument);
+    public getId(): string;
+    public toString(): string;
+    public getProperty(param0: string): Object;
+    public getPropertyBooleanArray(param0: string): boolean[];
+    public getPropertyDocument(param0: string): GenericDocument;
+    public getNamespace(): string;
+    public getPropertyString(param0: string): string;
+    public getPropertyLong(param0: string): number;
+    public hashCode(): number;
+    public getPropertyLongArray(param0: string): number[];
+    public equals(param0: Object): boolean;
+    public getPropertyDouble(param0: string): number;
+    public getPropertyDoubleArray(param0: string): number[];
+    public getCreationTimestampMillis(): number;
+    public getSchemaType(): string;
+    public getTtlMillis(): number;
+    public getPropertyBoolean(param0: string): boolean;
+    public getPropertyNames(): Set<any>;
+    public getScore(): number;
+    public getPropertyDocumentArray(param0: string): GenericDocument[];
+    public getPropertyStringArray(param0: string): string[];
+    public getPropertyBytesArray(param0: string): number[][];
+    public getPropertyBytes(param0: string): number[];
+    public static getMaxIndexedProperties(): number;
+}

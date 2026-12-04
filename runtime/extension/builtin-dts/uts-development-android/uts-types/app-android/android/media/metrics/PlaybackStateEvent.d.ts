@@ -1,0 +1,35 @@
+import Bundle from '../../../android/os/Bundle';
+import Parcelable from '../../../android/os/Parcelable';
+import Builder from '../../../android/media/metrics/PlaybackStateEvent/Builder';
+import Object from '../../../java/lang/Object';
+import Creator from '../../../android/os/Parcelable/Creator';
+import Class from '../../../java/lang/Class';
+import Parcel from '../../../android/os/Parcel';
+import Event from '../../../android/media/metrics/Event';
+export default class PlaybackStateEvent extends Event implements Parcelable {
+    public static class: Class<PlaybackStateEvent>;
+    public static STATE_SUPPRESSED: number;
+    public static STATE_SUPPRESSED_BUFFERING: number;
+    public static STATE_NOT_STARTED: number;
+    public static STATE_SEEKING: number;
+    public static STATE_JOINING_FOREGROUND: number;
+    public static STATE_STOPPED: number;
+    public static STATE_BUFFERING: number;
+    public static STATE_INTERRUPTED_BY_AD: number;
+    public static STATE_FAILED: number;
+    public static CREATOR: Creator<any>;
+    public static STATE_ABANDONED: number;
+    public static STATE_PLAYING: number;
+    public static STATE_PAUSED_BUFFERING: number;
+    public static STATE_ENDED: number;
+    public static STATE_JOINING_BACKGROUND: number;
+    public static STATE_PAUSED: number;
+    static Builder: typeof Builder;
+    public getTimeSinceCreatedMillis(): number;
+    public hashCode(): number;
+    public equals(param0: Object): boolean;
+    public getMetricsBundle(): Bundle;
+    public describeContents(): number;
+    public getState(): number;
+    public writeToParcel(param0: Parcel, param1: number): void;
+}

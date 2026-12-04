@@ -1,0 +1,37 @@
+import Context from '../../../android/content/Context';
+import Interpolator from '../../../android/view/animation/Interpolator';
+import Random from '../../../java/util/Random';
+import AttributeSet from '../../../android/util/AttributeSet';
+import View from '../../../android/view/View';
+import AnimationParameters from '../../../android/view/animation/LayoutAnimationController/AnimationParameters';
+import Class from '../../../java/lang/Class';
+import Animation from '../../../android/view/animation/Animation';
+export default class LayoutAnimationController {
+    public static class: Class<LayoutAnimationController>;
+    protected mInterpolator: Interpolator;
+    protected mRandomizer: Random;
+    protected mAnimation: Animation;
+    public static ORDER_RANDOM: number;
+    public static ORDER_NORMAL: number;
+    public static ORDER_REVERSE: number;
+    static AnimationParameters: typeof AnimationParameters;
+    public constructor(param0: Context, param1: AttributeSet);
+    public constructor(param0: Animation, param1: number);
+    public constructor(param0: Animation);
+    public getDelay(): number;
+    public start(): void;
+    public willOverlap(): boolean;
+    public setInterpolator(param0: Context, param1: number): void;
+    public getInterpolator(): Interpolator;
+    public setOrder(param0: number): void;
+    public getAnimationForView(param0: View): Animation;
+    public setAnimation(param0: Animation): void;
+    protected getTransformedIndex(param0: AnimationParameters): number;
+    public isDone(): boolean;
+    public getAnimation(): Animation;
+    protected getDelayForView(param0: View): number;
+    public setDelay(param0: number): void;
+    public getOrder(): number;
+    public setInterpolator(param0: Interpolator): void;
+    public setAnimation(param0: Context, param1: number): void;
+}

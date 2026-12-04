@@ -1,0 +1,32 @@
+import Continuation from '../../../kotlin/coroutines/Continuation';
+import MutableSharedFlow from '../../../kotlinx/coroutines/flow/MutableSharedFlow';
+import { BufferOverflow } from '../../../kotlinx/coroutines/channels/BufferOverflow';
+import CoroutineContext from '../../../kotlin/coroutines/CoroutineContext';
+import FusibleFlow from '../../../kotlinx/coroutines/flow/internal/FusibleFlow';
+import Flow from '../../../kotlinx/coroutines/flow/Flow';
+import List from '../../../java/util/List';
+import FlowCollector from '../../../kotlinx/coroutines/flow/FlowCollector';
+import AbstractSharedFlowSlot from '../../../kotlinx/coroutines/flow/internal/AbstractSharedFlowSlot';
+import SharedFlowSlot from '../../../kotlinx/coroutines/flow/SharedFlowSlot';
+import Emitter from '../../../kotlinx/coroutines/flow/SharedFlowImpl/Emitter';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+import WhenMappings from '../../../kotlinx/coroutines/flow/SharedFlowImpl/WhenMappings';
+import CancellableFlow from '../../../kotlinx/coroutines/flow/CancellableFlow';
+import AbstractSharedFlow from '../../../kotlinx/coroutines/flow/internal/AbstractSharedFlow';
+export default class SharedFlowImpl<T> extends AbstractSharedFlow implements MutableSharedFlow, CancellableFlow, FusibleFlow {
+    public static class: Class<SharedFlowImpl<any>>;
+    static WhenMappings: typeof WhenMappings;
+    public constructor(param0: number, param1: number, param2: BufferOverflow);
+    public getReplayCache(): List<any>;
+    protected createSlot(): SharedFlowSlot;
+    protected getLastReplayedLocked(): Object;
+    public collect(param0: FlowCollector<any>, param1: Continuation<any>): Object | undefined;
+    public resetReplayCache(): void;
+    public emit(param0: Object, param1: Continuation<any>): Object | undefined;
+    public tryEmit(param0: Object): boolean;
+    public createSlot(): AbstractSharedFlowSlot<any>;
+    protected createSlotArray(param0: number): SharedFlowSlot[];
+    public fuse(param0: CoroutineContext, param1: number, param2: BufferOverflow): Flow<any>;
+    public createSlotArray(param0: number): AbstractSharedFlowSlot<any>[];
+}

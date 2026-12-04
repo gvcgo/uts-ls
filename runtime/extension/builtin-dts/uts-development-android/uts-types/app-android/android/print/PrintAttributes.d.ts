@@ -1,0 +1,33 @@
+import Resolution from '../../android/print/PrintAttributes/Resolution';
+import Parcelable from '../../android/os/Parcelable';
+import Creator from '../../android/os/Parcelable/Creator';
+import Parcel from '../../android/os/Parcel';
+import Builder from '../../android/print/PrintAttributes/Builder';
+import MediaSize from '../../android/print/PrintAttributes/MediaSize';
+import Object from '../../java/lang/Object';
+import Class from '../../java/lang/Class';
+import Margins from '../../android/print/PrintAttributes/Margins';
+export default class PrintAttributes implements Parcelable {
+    public static class: Class<PrintAttributes>;
+    public static CREATOR: Creator<any>;
+    public static DUPLEX_MODE_NONE: number;
+    public static COLOR_MODE_MONOCHROME: number;
+    public static COLOR_MODE_COLOR: number;
+    public static DUPLEX_MODE_LONG_EDGE: number;
+    public static DUPLEX_MODE_SHORT_EDGE: number;
+    static MediaSize: typeof MediaSize;
+    static Builder: typeof Builder;
+    static Margins: typeof Margins;
+    static Resolution: typeof Resolution;
+    public constructor();
+    public getDuplexMode(): number;
+    public toString(): string;
+    public equals(param0: Object): boolean;
+    public getMediaSize(): MediaSize;
+    public getMinMargins(): Margins;
+    public getResolution(): Resolution;
+    public describeContents(): number;
+    public writeToParcel(param0: Parcel, param1: number): void;
+    public getColorMode(): number;
+    public hashCode(): number;
+}

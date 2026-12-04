@@ -1,0 +1,34 @@
+import Context from '../../../../android/content/Context';
+import CharSequence from '../../../../java/lang/CharSequence';
+import Uri from '../../../../android/net/Uri';
+import Intent from '../../../../android/content/Intent';
+import ArrayList from '../../../../java/util/ArrayList';
+import Class from '../../../../java/lang/Class';
+import Activity from '../../../../android/app/Activity';
+export default class IntentBuilder {
+    public static class: Class<IntentBuilder>;
+    public constructor(param0: Context);
+    public setChooserTitle(param0: number): IntentBuilder;
+    public addEmailCc(param0: string[]): IntentBuilder;
+    public setSubject(param0: string): IntentBuilder;
+    public setEmailCc(param0: string[]): IntentBuilder;
+    public addEmailBcc(param0: string[]): IntentBuilder;
+    public setStream(param0: Uri): IntentBuilder;
+    public setEmailTo(param0: string[]): IntentBuilder;
+    public addEmailTo(param0: string): IntentBuilder;
+    public setEmailBcc(param0: string[]): IntentBuilder;
+    public startChooser(): void;
+    public createChooserIntent(): Intent;
+    public addEmailCc(param0: string): IntentBuilder;
+    public setHtmlText(param0: string): IntentBuilder;
+    public getActivity(): Activity;
+    public getIntent(): Intent;
+    public setType(param0: string): IntentBuilder;
+    public addEmailTo(param0: string[]): IntentBuilder;
+    public setChooserTitle(param0: CharSequence): IntentBuilder;
+    public addEmailBcc(param0: string): IntentBuilder;
+    public addStream(param0: Uri): IntentBuilder;
+    public getContext(): Context;
+    public setText(param0: CharSequence): IntentBuilder;
+    public static from(param0: Activity): IntentBuilder;
+}

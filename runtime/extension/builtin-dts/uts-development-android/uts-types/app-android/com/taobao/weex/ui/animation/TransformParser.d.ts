@@ -1,0 +1,30 @@
+import List from '../../../../../java/util/List';
+import PropertyValuesHolder from '../../../../../android/animation/PropertyValuesHolder';
+import Map from '../../../../../java/util/Map';
+import Pair from '../../../../../android/util/Pair';
+import Class from '../../../../../java/lang/Class';
+export default class TransformParser {
+    public static class: Class<TransformParser>;
+    public static WX_ROTATE_Y: string;
+    public static WX_SCALE_Y: string;
+    public static WIDTH: string;
+    public static WX_TRANSLATE_Y: string;
+    public static WX_ROTATE_Z: string;
+    public static WX_ROTATE_X: string;
+    public static WX_TRANSLATE_X: string;
+    public static BOTTOM: string;
+    public static CENTER: string;
+    public static WX_TRANSLATE: string;
+    public static WX_SCALE_X: string;
+    public static WX_ROTATE: string;
+    public static wxToAndroidMap: Map<any, any>;
+    public static BACKGROUND_COLOR: string;
+    public static LEFT: string;
+    public static RIGHT: string;
+    public static TOP: string;
+    public static HEIGHT: string;
+    public static WX_SCALE: string;
+    public constructor();
+    public static toHolders(param0: Map<any, any>): PropertyValuesHolder[];
+    public static parseTransForm(param0: string, param1: string, param2: number, param3: number, param4: number): Map<any, any>;
+}

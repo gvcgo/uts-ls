@@ -1,0 +1,18 @@
+export enum INVocabularyStringType{
+    contactName,
+    contactGroupName,
+    photoTag,
+    photoAlbumName,
+    workoutActivityName,
+    carProfileName,
+    carName,
+    paymentsOrganizationName,
+    paymentsAccountNickname,
+    notebookItemTitle,
+    notebookItemGroupName,
+    mediaPlaylistTitle,
+    mediaMusicArtistName,
+    mediaAudiobookTitle,
+    mediaAudiobookAuthorName,
+    mediaShowTitle,
+}

@@ -1,0 +1,15 @@
+import DefaultConstructorMarker from '../../../../kotlin/jvm/internal/DefaultConstructorMarker';
+import Function1 from '../../../../kotlin/jvm/functions/Function1';
+import Class from '../../../../java/lang/Class';
+export default class OpenAppAuthorizeSettingOptions extends io.dcloud.uts.UTSObject {
+    public static class: Class<OpenAppAuthorizeSettingOptions>;
+    public constructor();
+    public constructor(param0: Function1<any> | undefined, param1: Function1<any> | undefined, param2: Function1<any> | undefined);
+    public constructor(param0: Function1<any>, param1: Function1<any>, param2: Function1<any>, param3: number, param4: DefaultConstructorMarker);
+    public getFail(): Function1<any> | undefined;
+    public getSuccess(): Function1<any> | undefined;
+    public setFail(param0: Function1<any> | undefined): void;
+    public setComplete(param0: Function1<any> | undefined): void;
+    public getComplete(): Function1<any> | undefined;
+    public setSuccess(param0: Function1<any> | undefined): void;
+}

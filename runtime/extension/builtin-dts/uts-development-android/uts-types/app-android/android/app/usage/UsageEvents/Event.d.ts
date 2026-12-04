@@ -1,0 +1,31 @@
+import Configuration from '../../../../android/content/res/Configuration';
+import Class from '../../../../java/lang/Class';
+export default class Event {
+    public static class: Class<Event>;
+    public static DEVICE_SHUTDOWN: number;
+    public static STANDBY_BUCKET_CHANGED: number;
+    public static ACTIVITY_RESUMED: number;
+    public static SCREEN_NON_INTERACTIVE: number;
+    public static FOREGROUND_SERVICE_STOP: number;
+    public static DEVICE_STARTUP: number;
+    public static SCREEN_INTERACTIVE: number;
+    public static KEYGUARD_HIDDEN: number;
+    public static ACTIVITY_PAUSED: number;
+    public static NONE: number;
+    public static CONFIGURATION_CHANGE: number;
+    public static USER_INTERACTION: number;
+    public static FOREGROUND_SERVICE_START: number;
+    public static KEYGUARD_SHOWN: number;
+    public static MOVE_TO_BACKGROUND: number;
+    public static MOVE_TO_FOREGROUND: number;
+    public static SHORTCUT_INVOCATION: number;
+    public static ACTIVITY_STOPPED: number;
+    public constructor();
+    public getConfiguration(): Configuration;
+    public getAppStandbyBucket(): number;
+    public getShortcutId(): string;
+    public getEventType(): number;
+    public getTimeStamp(): number;
+    public getClassName(): string;
+    public getPackageName(): string;
+}

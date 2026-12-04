@@ -1,0 +1,35 @@
+import Cloneable from '../../../java/lang/Cloneable';
+import CharacterIterator from '../../../java/text/CharacterIterator';
+import StringBuffer from '../../../java/lang/StringBuffer';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+import Replaceable from '../../../android/icu/text/Replaceable';
+export default class UCharacterIterator implements Cloneable {
+    public static class: Class<UCharacterIterator>;
+    public static DONE: number;
+    protected constructor();
+    public setIndex(param0: number): void;
+    public previous(): number;
+    public getText(param0: string[]): number;
+    public previousCodePoint(): number;
+    public getIndex(): number;
+    public current(): number;
+    public getLength(): number;
+    public clone(): Object;
+    public next(): number;
+    public currentCodePoint(): number;
+    public setToStart(): void;
+    public getText(): string;
+    public setToLimit(): void;
+    public getText(param0: string[], param1: number): number;
+    public nextCodePoint(): number;
+    public moveCodePointIndex(param0: number): number;
+    public getCharacterIterator(): CharacterIterator;
+    public moveIndex(param0: number): number;
+    public static getInstance(param0: string): UCharacterIterator;
+    public static getInstance(param0: string[], param1: number, param2: number): UCharacterIterator;
+    public static getInstance(param0: CharacterIterator): UCharacterIterator;
+    public static getInstance(param0: StringBuffer): UCharacterIterator;
+    public static getInstance(param0: string[]): UCharacterIterator;
+    public static getInstance(param0: Replaceable): UCharacterIterator;
+}

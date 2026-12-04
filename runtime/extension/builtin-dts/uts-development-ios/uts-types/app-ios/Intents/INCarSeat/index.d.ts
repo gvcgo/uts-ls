@@ -1,0 +1,15 @@
+export enum INCarSeat{
+    unknown,
+    driver,
+    passenger,
+    frontLeft,
+    frontRight,
+    front,
+    rearLeft,
+    rearRight,
+    rear,
+    thirdRowLeft,
+    thirdRowRight,
+    thirdRow,
+    all,
+}

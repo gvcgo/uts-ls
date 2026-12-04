@@ -1,0 +1,31 @@
+import PrintWriter from '../../java/io/PrintWriter';
+import Context from '../../android/content/Context';
+import Fragment from '../../android/app/Fragment';
+import Bundle from '../../android/os/Bundle';
+import LayoutInflater from '../../android/view/LayoutInflater';
+import Intent from '../../android/content/Intent';
+import FragmentContainer from '../../android/app/FragmentContainer';
+import IntentSender from '../../android/content/IntentSender';
+import Handler from '../../android/os/Handler';
+import FileDescriptor from '../../java/io/FileDescriptor';
+import View from '../../android/view/View';
+import Object from '../../java/lang/Object';
+import Class from '../../java/lang/Class';
+export default class FragmentHostCallback<E> extends FragmentContainer {
+    public static class: Class<FragmentHostCallback<any>>;
+    public constructor(param0: Context, param1: Handler, param2: number);
+    public onUseFragmentManagerInflaterFactory(): boolean;
+    public onGetLayoutInflater(): LayoutInflater;
+    public onShouldSaveFragmentState(param0: Fragment): boolean;
+    public onGetWindowAnimations(): number;
+    public onFindViewById<T>(param0: number): View;
+    public onRequestPermissionsFromFragment(param0: Fragment, param1: string[], param2: number): void;
+    public onInvalidateOptionsMenu(): void;
+    public onStartActivityFromFragment(param0: Fragment, param1: Intent, param2: number, param3: Bundle): void;
+    public onGetHost(): Object;
+    public onStartIntentSenderFromFragment(param0: Fragment, param1: IntentSender, param2: number, param3: Intent, param4: number, param5: number, param6: number, param7: Bundle): void;
+    public onAttachFragment(param0: Fragment): void;
+    public onDump(param0: string, param1: FileDescriptor, param2: PrintWriter, param3: string[]): void;
+    public onHasView(): boolean;
+    public onHasWindowAnimations(): boolean;
+}

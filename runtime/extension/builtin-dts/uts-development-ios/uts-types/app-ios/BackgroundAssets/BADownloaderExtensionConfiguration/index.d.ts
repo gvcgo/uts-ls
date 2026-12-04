@@ -1,0 +1,2 @@
+export interface BADownloaderExtensionConfiguration<BADownloaderExtensionConfiguration> extends AppExtensionConfiguration{
+}

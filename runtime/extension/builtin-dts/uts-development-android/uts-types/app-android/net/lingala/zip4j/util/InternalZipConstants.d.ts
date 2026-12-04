@@ -1,0 +1,31 @@
+import Charset from '../../../../java/nio/charset/Charset';
+import Class from '../../../../java/lang/Class';
+export default class InternalZipConstants {
+    public static class: Class<InternalZipConstants>;
+    public static ENDHDR: number;
+    public static AES_EXTRA_DATA_RECORD_SIZE: number;
+    public static AES_AUTH_LENGTH: number;
+    public static UPDATE_LFH_COMP_SIZE: number;
+    public static ZIP_64_NUMBER_OF_ENTRIES_LIMIT: number;
+    public static AES_HASH_ITERATIONS: number;
+    public static BUFF_SIZE: number;
+    public static MAX_ALLOWED_ZIP_COMMENT_LENGTH: number;
+    public static USE_UTF8_FOR_PASSWORD_ENCODING_DECODING: boolean;
+    public static MAX_COMMENT_SIZE: number;
+    public static ZIP_FILE_SEPARATOR: string;
+    public static ZIP_64_SIZE_LIMIT: number;
+    public static ZIP_STANDARD_CHARSET_NAME: string;
+    public static AES_MAC_ALGORITHM: string;
+    public static AES_HASH_CHARSET: string;
+    public static MIN_BUFF_SIZE: number;
+    public static SEVEN_ZIP_SPLIT_FILE_EXTENSION_PATTERN: string;
+    public static AES_BLOCK_SIZE: number;
+    public static ZIP4J_DEFAULT_CHARSET: Charset;
+    public static AES_PASSWORD_VERIFIER_LENGTH: number;
+    public static UPDATE_LFH_UNCOMP_SIZE: number;
+    public static MIN_SPLIT_LENGTH: number;
+    public static CHARSET_UTF_8: Charset;
+    public static FILE_SEPARATOR: string;
+    public static UPDATE_LFH_CRC: number;
+    public static STD_DEC_HDR_SIZE: number;
+}

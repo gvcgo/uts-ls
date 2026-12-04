@@ -1,0 +1,30 @@
+import RectF from '../../android/graphics/RectF';
+import Path from '../../android/graphics/Path';
+import GestureStroke from '../../android/gesture/GestureStroke';
+import Parcelable from '../../android/os/Parcelable';
+import Creator from '../../android/os/Parcelable/Creator';
+import Parcel from '../../android/os/Parcel';
+import ArrayList from '../../java/util/ArrayList';
+import Bitmap from '../../android/graphics/Bitmap';
+import Object from '../../java/lang/Object';
+import Class from '../../java/lang/Class';
+export default class Gesture implements Parcelable {
+    public static class: Class<Gesture>;
+    public static CREATOR: Creator<any>;
+    public constructor();
+    public toPath(param0: number, param1: number, param2: number, param3: number): Path;
+    public addStroke(param0: GestureStroke): void;
+    public getBoundingBox(): RectF;
+    public toPath(param0: Path): Path;
+    public toPath(): Path;
+    public getStrokesCount(): number;
+    public describeContents(): number;
+    public getLength(): number;
+    public toBitmap(param0: number, param1: number, param2: number, param3: number): Bitmap;
+    public clone(): Object;
+    public toPath(param0: Path, param1: number, param2: number, param3: number, param4: number): Path;
+    public writeToParcel(param0: Parcel, param1: number): void;
+    public getStrokes(): ArrayList<any>;
+    public toBitmap(param0: number, param1: number, param2: number, param3: number, param4: number): Bitmap;
+    public getID(): number;
+}

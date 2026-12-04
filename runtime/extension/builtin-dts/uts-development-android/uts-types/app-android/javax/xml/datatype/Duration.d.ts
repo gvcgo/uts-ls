@@ -1,0 +1,38 @@
+import Date from '../../../java/util/Date';
+import BigDecimal from '../../../java/math/BigDecimal';
+import Calendar from '../../../java/util/Calendar';
+import Field from '../../../javax/xml/datatype/DatatypeConstants/Field';
+import Object from '../../../java/lang/Object';
+import Class from '../../../java/lang/Class';
+import QName from '../../../javax/xml/namespace/QName';
+import Number from '../../../java/lang/Number';
+export default class Duration {
+    public static class: Class<Duration>;
+    public constructor();
+    public toString(): string;
+    public getTimeInMillis(param0: Calendar): number;
+    public getSeconds(): number;
+    public getXMLSchemaType(): QName;
+    public negate(): Duration;
+    public isShorterThan(param0: Duration): boolean;
+    public isLongerThan(param0: Duration): boolean;
+    public getField(param0: Field): Number;
+    public getSign(): number;
+    public getDays(): number;
+    public isSet(param0: Field): boolean;
+    public addTo(param0: Calendar): void;
+    public normalizeWith(param0: Calendar): Duration;
+    public getTimeInMillis(param0: Date): number;
+    public addTo(param0: Date): void;
+    public compare(param0: Duration): number;
+    public hashCode(): number;
+    public getMonths(): number;
+    public subtract(param0: Duration): Duration;
+    public equals(param0: Object): boolean;
+    public multiply(param0: number): Duration;
+    public getYears(): number;
+    public multiply(param0: BigDecimal): Duration;
+    public add(param0: Duration): Duration;
+    public getMinutes(): number;
+    public getHours(): number;
+}

@@ -1,0 +1,26 @@
+export namespace ICLegacyReturn{
+    export enum Code{
+        communicationErr,
+        deviceNotFoundErr,
+        deviceNotOpenErr,
+        fileCorruptedErr,
+        ioPendingErr,
+        invalidObjectErr,
+        invalidPropertyErr,
+        indexOutOfRangeErr,
+        propertyTypeNotFoundErr,
+        cannotYieldDevice,
+        dataTypeNotFoundErr,
+        deviceMemoryAllocationErr,
+        deviceInternalErr,
+        deviceInvalidParamErr,
+        deviceAlreadyOpenErr,
+        deviceLocationIDNotFoundErr,
+        deviceGUIDNotFoundErr,
+        deviceIOServicePathNotFoundErr,
+        deviceUnsupportedErr,
+        frameworkInternalErr,
+        extensionInternalErr,
+        invalidSessionErr,
+    }
+}

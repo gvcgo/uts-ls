@@ -1,0 +1,2 @@
+export interface OS_nw_advertise_descriptor<OS_nw_advertise_descriptor> extends NSObjectProtocol{
+}

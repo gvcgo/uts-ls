@@ -1,0 +1,36 @@
+import Context from '../../android/content/Context';
+import Cloneable from '../../java/lang/Cloneable';
+import Parcelable from '../../android/os/Parcelable';
+import Creator from '../../android/os/Parcelable/Creator';
+import Parcel from '../../android/os/Parcel';
+import Class from '../../java/lang/Class';
+import Object from '../../java/lang/Object';
+import Comparable from '../../java/lang/Comparable';
+export default class ComponentName implements Parcelable, Cloneable, Comparable {
+    public static class: Class<ComponentName>;
+    public static CREATOR: Creator<any>;
+    public constructor(param0: Context, param1: Class<any>);
+    public constructor(param0: string, param1: string);
+    public constructor(param0: Parcel);
+    public constructor(param0: Context, param1: string);
+    public toShortString(): string;
+    public toString(): string;
+    public flattenToShortString(): string;
+    public flattenToString(): string;
+    public getShortClassName(): string;
+    public clone(): Object;
+    public hashCode(): number;
+    public equals(param0: Object): boolean;
+    public clone(): ComponentName;
+    public describeContents(): number;
+    public writeToParcel(param0: Parcel, param1: number): void;
+    public compareTo(param0: Object): number;
+    public compareTo(param0: ComponentName): number;
+    public getClassName(): string;
+    public getPackageName(): string;
+    public static unflattenFromString(param0: string): ComponentName;
+    public static createRelative(param0: Context, param1: string): ComponentName;
+    public static writeToParcel(param0: ComponentName, param1: Parcel): void;
+    public static createRelative(param0: string, param1: string): ComponentName;
+    public static readFromParcel(param0: Parcel): ComponentName;
+}

@@ -1,0 +1,36 @@
+import Builder from '../../android/app/AlertDialog/Builder';
+import Context from '../../android/content/Context';
+import Parcelable from '../../android/os/Parcelable';
+import CharSequence from '../../java/lang/CharSequence';
+import DialogPreference from '../../android/preference/DialogPreference';
+import TypedArray from '../../android/content/res/TypedArray';
+import AttributeSet from '../../android/util/AttributeSet';
+import Object from '../../java/lang/Object';
+import Class from '../../java/lang/Class';
+export default class ListPreference extends DialogPreference {
+    public static class: Class<ListPreference>;
+    public constructor(param0: Context, param1: AttributeSet);
+    public constructor(param0: Context);
+    public constructor(param0: Context, param1: AttributeSet, param2: number);
+    public constructor(param0: Context, param1: AttributeSet, param2: number, param3: number);
+    public getEntryValues(): CharSequence[];
+    public setSummary(param0: number): void;
+    public setEntryValues(param0: number): void;
+    public getEntry(): CharSequence;
+    protected onGetDefaultValue(param0: TypedArray, param1: number): Object;
+    protected onDialogClosed(param0: boolean): void;
+    public setEntryValues(param0: CharSequence[]): void;
+    protected onSaveInstanceState(): Parcelable;
+    protected onSetInitialValue(param0: boolean, param1: Object): void;
+    protected onRestoreInstanceState(param0: Parcelable): void;
+    public getEntries(): CharSequence[];
+    public setSummary(param0: CharSequence): void;
+    public getValue(): string;
+    public setValueIndex(param0: number): void;
+    protected onPrepareDialogBuilder(param0: Builder): void;
+    public getSummary(): CharSequence;
+    public setEntries(param0: CharSequence[]): void;
+    public setValue(param0: string): void;
+    public setEntries(param0: number): void;
+    public findIndexOfValue(param0: string): number;
+}

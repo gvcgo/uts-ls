@@ -1,0 +1,12 @@
+import OrientationHelper from '../../../androidx/recyclerview/widget/OrientationHelper';
+import View from '../../../android/view/View';
+import Class from '../../../java/lang/Class';
+import SnapHelper from '../../../androidx/recyclerview/widget/SnapHelper';
+import LayoutManager from '../../../androidx/recyclerview/widget/RecyclerView/LayoutManager';
+export default class LinearSnapHelper extends SnapHelper {
+    public static class: Class<LinearSnapHelper>;
+    public constructor();
+    public findTargetSnapPosition(param0: LayoutManager, param1: number, param2: number): number;
+    public findSnapView(param0: LayoutManager): View;
+    public calculateDistanceToFinalSnap(param0: LayoutManager, param1: View): number[];
+}
