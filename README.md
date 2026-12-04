@@ -1,6 +1,6 @@
 # uts-ls
 
-Neovim 可用的 uni-app x `.uts` 语言服务器。基于
+Neovim 可用的 uni-app x `.uts` / `.uvue` 语言服务器。基于
 `dcloud-ide.hbuilderx-language-services` vsix 中提取的 tsserver 插件，
 不修改原插件源码。
 
@@ -18,17 +18,17 @@ bun install        # 或 npm install
 在 Neovim 0.11+ 的 `init.lua` 中加入：
 
 ```lua
-vim.filetype.add({ extension = { uts = "uts" } })
+vim.filetype.add({ extension = { uts = "uts", uvue = "uvue" } })
 
 vim.lsp.config("uts-ls", {
   cmd = { "/absolute/path/to/uts-ls/bin/uts-ls" },
-  filetypes = { "uts" },
+  filetypes = { "uts", "uvue" },
   root_markers = { "manifest.json", "pages.json", "tsconfig.json" },
 })
 vim.lsp.enable("uts-ls")
 ```
 
-打开 `.uts` 文件，执行 `:checkhealth lsp`，看到 `uts-ls` 即配置成功。
+打开 `.uts` 或 `.uvue` 文件，执行 `:checkhealth lsp`，看到 `uts-ls` 即配置成功。
 
 ## 前置要求
 
@@ -76,11 +76,11 @@ bun add typescript-language-server@6.1.0 typescript@5.2.2
 ### Neovim 0.11+
 
 ```lua
-vim.filetype.add({ extension = { uts = "uts" } })
+vim.filetype.add({ extension = { uts = "uts", uvue = "uvue" } })
 
 vim.lsp.config("uts-ls", {
   cmd = { "/absolute/path/to/uts-ls/bin/uts-ls" },
-  filetypes = { "uts" },
+  filetypes = { "uts", "uvue" },
   root_markers = { "manifest.json", "pages.json", "tsconfig.json" },
 })
 vim.lsp.enable("uts-ls")
@@ -89,11 +89,13 @@ vim.lsp.enable("uts-ls")
 说明：
 
 - `cmd` 必须是 `uts-ls/bin/uts-ls` 的绝对路径。
+- `filetypes` 必须同时包含 `uts` 和 `uvue`，否则 `.uvue` 不会 attach。
 - `root_markers` 用于识别 uni-app x 工程根目录；至少要包含 `manifest.json`。
 - 不需要配置 `init_options`。`server.js` 会自动注入：
   - `tsserver.path`：`runtime-ts/lib/tsserver.js`
   - `plugins`：`dcloudio`，位置 `runtime/extension/jsservice/out/tsplugins/node_modules`
   - `hostInfo: "neovim"`
+  - 启动独立的 `indexservice`，并注入 `pipeName` 和索引处理器。
 
 ### 使用自带配置
 
@@ -115,10 +117,10 @@ export UTS_LS_ROOT=/home/you/path/to/uts-ls
 ### 旧版 Neovim（< 0.11）
 
 ```lua
-vim.filetype.add({ extension = { uts = "uts" } })
+vim.filetype.add({ extension = { uts = "uts", uvue = "uvue" } })
 
 vim.api.nvim_create_autocmd("FileType", {
-  pattern = "uts",
+  pattern = { "uts", "uvue" },
   callback = function()
     vim.lsp.start({
       name = "uts-ls",
@@ -134,7 +136,7 @@ vim.api.nvim_create_autocmd("FileType", {
 `uts-ls/bin/uts-ls` 是一个通过 stdio 通信的 LSP 服务器，由 Neovim 自动启动，
 不需要手动常驻。
 
-打开一个 uni-app x 工程的 `.uts` 文件后：
+打开一个 uni-app x 工程的 `.uts` 或 `.uvue` 文件后：
 
 ```vim
 :checkhealth lsp
@@ -147,13 +149,16 @@ vim.api.nvim_create_autocmd("FileType", {
 
 - 光标放在 `uni` 上执行 `K`，应显示 `const uni: Uni`；
 - 输入 `uni.` 应出现 API 补全；
-- 类型/语法错误会有诊断提示（例如 `2322`、`2304`）。
+- 类型/语法错误会有诊断提示（例如 `2322`、`2304`）；
+- `.uvue` 中模板、`<script>`、样式的诊断/跳转会映射回原文件位置；
+- 多文件工程首次打开后会异步建立索引，跨文件能力随后可用。
 
 ## 故障排查
 
 1. **没有 attach**
    - 确认 `cmd` 是绝对路径，且文件可执行：`ls -l uts-ls/bin/uts-ls`。
    - 确认依赖已安装：`ls uts-ls/node_modules/.bin/typescript-language-server`。
+   - `.uvue` 需要 `filetype=uvue`，且 `filetypes` 中包含 `uvue`。
    - 查看 Neovim 日志：`:messages`、`:checkhealth lsp`。
 
 2. **`runtime` 不存在**
@@ -168,11 +173,16 @@ vim.api.nvim_create_autocmd("FileType", {
 
 4. **语义诊断与预期不符**
    - 确认 `runtime-ts/lib/tsserver.js` 未被覆盖；语义诊断依赖其中的
-     `setDocument` 与 `uniappx.validate.settings` 补丁。
+     `setDocument`、索引参数与 `uniappx.validate.settings` 补丁。
 
-## `.uvue` 现状（结论）
+5. **跨文件索引不工作**
+   - `server.js` 会为每个 LSP 实例启动一个 `indexservice`，socket 位于
+     `.data/index-<pid>.sock`；进程退出后自动清理。
+   - 用 `UTS_LS_DEBUG=1` 启动可在 stderr 看到索引服务的初始化与查询日志。
 
-原始插件本身已经实现了 SFC 拆分，不在 Neovim 侧做：
+## `.uvue` 支持方式
+
+原始插件本身已经实现了 SFC 拆分，Neovim 侧不重复实现：
 
 - `vueservice/out/TsServerVuePlugin.js` 根据 `.uvue` 生成虚拟文件：
   `App.uvue.ts`、`App.uvue.__VLS_template.tsx`、`App.uvue.html`、
@@ -183,33 +193,40 @@ vim.api.nvim_create_autocmd("FileType", {
 - 模板由 `htmlservice` 处理，样式由 `styleservice` 处理，脚本由 DCloud 定制 TypeScript
   处理；没有独立的 Vue/HTML/CSS server 进程，全部在同一个 tsserver 进程内。
 
-当前 Neovim/TLS 路径能 attach `.uvue`，但诊断和部分位置映射不通。原因不是缺少 SFC 拆分，
-而是 tsserver 集成层没有把虚拟文件完整注册成 `ScriptInfo`、纳入 project 生命周期，
-导致 `geterr`、`quickinfo` 等请求命中不到嵌入文件。
+客户端把 `.uvue` 以 `languageId=uvue` 打开后，TLS 会把这些虚拟文件纳入 tsserver
+的 project，`geterr`、`quickinfo`、`definition` 等请求命中嵌入文件，结果再映射回
+源文件。因此 `.uvue` 的诊断、悬浮、跳转和补全与 `.uts` 一样可用。客户端需要把
+`.uvue` 纳入 LSP 的 `filetypes`（示例配置已包含）；即使客户端发送的 languageId 是
+`uts`、`vue` 或 `typescript`，`server.js` 也会归一化为 `uvue`。
 
-后续两条路线：
+## 索引服务
 
-1. **推荐**：复用插件现有拆分，只补 tsserver 侧虚拟文件集成
-   （`ScriptInfo` 注册、内容/版本同步、`setDocument` 兼容、诊断触发）。工作量较小。
-2. **不推荐**：在 Neovim 客户端自己拆分 SFC、生成虚拟 TS 并做全部位置映射。
-   等于重写 `vueservice`，工作量大。
+`server.js` 会为每个 LSP 实例启动一个 `indexservice`：
+
+- 每个实例使用独立的 `.data/index-<pid>.sock`，避免多个 Neovim 窗口互相抢占。
+- `runtime-ts/lib/tsserver.js` 通过 `--indexServerPipeName` 注入同一路径；
+  syntax server 标记为 `syntax`（走磁盘回退），semantic server 标记为 `main`
+  并连接索引服务。
+- 工程根目录来自 `initialize` 的 `workspaceFolders` / `rootUri`；启动后扫描工程，
+  并同步 `didOpen`、`didChange`、`didClose` 和工作区变更。
+- 索引数据先保存在内存，按上游逻辑定期落盘到
+  `.data/hx/HBuilder X/newIndexDb`。
 
 ## 已知限制
 
-1. **`.uvue` 诊断/位置映射未完成**。拆分已由插件完成，缺 tsserver 侧虚拟文件集成，
-   见上节。
-2. **indexservice 未启动**。跨文件索引相关能力可能退化；补全/悬浮不受影响。
-3. **需要 Node 或 Bun 运行时**。
+1. **需要 Node 或 Bun 运行时**。
+2. **首次索引是异步的**。大型工程刚打开时，跨文件能力可能短暂缺失，索引完成后恢复。
+3. **索引进程随 LSP 实例生命周期结束**。下次启动会重新扫描；已落盘的数据会被复用。
 
 ## 目录结构
 
 ```
 uts-ls/
 ├── bin/uts-ls              # 启动脚本（Neovim 指向它）
-├── server.js               # LSP 代理：注入初始化参数后转发给 typescript-language-server
+├── server.js               # LSP 代理：注入参数、启动 indexservice 并转发消息
 ├── runtime-ts/
 │   ├── package.json        # 让 typescript-language-server 接受 tsserver.path
-│   └── lib/tsserver.js     # 包装 tsserver：补启动参数、修复语义诊断
+│   └── lib/tsserver.js     # 包装 tsserver：补索引参数、修复语义诊断
 ├── runtime/extension/      # 从 vsix 解出的 DCloud 语言服务（含 builtin-dts）
 ├── nvim/uts-ls.lua         # Neovim 0.11+ 配置示例
 ├── scripts/extract.sh      # 重新解包 vsix
@@ -222,6 +239,7 @@ uts-ls/
 Neovim -> uts-ls/server.js -> typescript-language-server -> tsserver
                                                         -> dcloudio 插件
                                                         -> builtin-dts
+                     \-> indexservice <--- unix socket --- tsserver
 ```
 
 ## 重新解包
