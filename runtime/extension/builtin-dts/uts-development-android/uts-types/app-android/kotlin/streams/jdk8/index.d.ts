@@ -1,9 +1,0 @@
-export function asSequence(param0: IntStream): Sequence<any>;
-export function asStream<T>(param0: Sequence<any>): Stream<any>;
-export function asSequence<T>(param0: Stream<any>): Sequence<any>;
-export function toList(param0: DoubleStream): List<any>;
-export function toList(param0: IntStream): List<any>;
-export function asSequence(param0: LongStream): Sequence<any>;
-export function asSequence(param0: DoubleStream): Sequence<any>;
-export function toList(param0: LongStream): List<any>;
-export function toList<T>(param0: Stream<any>): List<any>;

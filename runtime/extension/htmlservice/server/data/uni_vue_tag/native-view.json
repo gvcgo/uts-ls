@@ -15,19 +15,18 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "x",
             "unixVer": "4.31"
           },
           "ios": {
-            "osVer": "12.0",
             "uniVer": "x",
-            "unixVer": "4.31"
+            "unixVer": "4.31",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
-            "osVer": "3.0",
             "uniVer": "x",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "web": {
@@ -83,19 +82,18 @@
   "uniPlatform": {
     "app": {
       "android": {
-        "osVer": "5.0",
         "uniVer": "x",
         "unixVer": "4.31"
       },
       "ios": {
-        "osVer": "12.0",
         "uniVer": "x",
-        "unixVer": "4.31"
+        "unixVer": "4.31",
+        "unixVaporVer": "5.11"
       },
       "harmony": {
-        "osVer": "3.0",
         "uniVer": "x",
-        "unixVer": "4.61"
+        "unixVer": "4.61",
+        "unixVaporVer": "5.0"
       }
     },
     "web": {
@@ -109,7 +107,7 @@
         "unixVer": "x"
       },
       "alipay": {
-        "hostVer": "√",
+        "hostVer": "x",
         "uniVer": "x",
         "unixVer": "x"
       },
@@ -149,12 +147,12 @@
     {
       "name": "native-view",
       "description": "展示使用 native-view 封装的原生view的UTS插件-标准模式组件",
-      "url": "https://gitcode.net/dcloud/hello-uni-app-x/-/blob/alpha/pages/component/native-view/native-view.uvue"
+      "url": "https://gitcode.com/dcloud/hello-uni-app-x/blob/prod_alpha/pages/component/native-view/native-view.uvue"
     },
     {
       "name": "native-button",
       "description": "通过 native-view 绑定原生 button 实现的UTS插件-标准模式组件",
-      "url": "https://gitcode.net/dcloud/hello-uni-app-x/-/blob/alpha/uni_modules/native-button/components/native-button/native-button.uvue"
+      "url": "https://gitcode.com/dcloud/hello-uni-app-x/blob/prod_alpha/uni_modules/native-button/components/native-button/native-button.uvue"
     }
   ],
   "references": [

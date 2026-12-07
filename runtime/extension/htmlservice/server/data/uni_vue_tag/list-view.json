@@ -29,19 +29,18 @@
           "uniPlatform": {
             "app": {
               "android": {
-                "osVer": "5.0",
                 "uniVer": "x",
                 "unixVer": "4.0"
               },
               "ios": {
-                "osVer": "12.0",
                 "uniVer": "x",
-                "unixVer": "4.11"
+                "unixVer": "4.11",
+                "unixVaporVer": "5.11"
               },
               "harmony": {
-                "osVer": "3.0",
                 "uniVer": "x",
-                "unixVer": "4.61"
+                "unixVer": "4.61",
+                "unixVaporVer": "5.0"
               }
             },
             "mp": {
@@ -98,19 +97,19 @@
           "uniPlatform": {
             "app": {
               "android": {
-                "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "4.0"
+                "unixVer": "4.0",
+                "unixVaporVer": "x"
               },
               "ios": {
-                "osVer": "x",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
-                "osVer": "x",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "web": {
@@ -132,19 +131,18 @@
           "uniPlatform": {
             "app": {
               "android": {
-                "osVer": "5.0",
                 "uniVer": "x",
                 "unixVer": "4.0"
               },
               "ios": {
-                "osVer": "12.0",
                 "uniVer": "x",
-                "unixVer": "4.11"
+                "unixVer": "4.11",
+                "unixVaporVer": "5.11"
               },
               "harmony": {
-                "osVer": "3.0",
                 "uniVer": "x",
-                "unixVer": "4.61"
+                "unixVer": "4.61",
+                "unixVaporVer": "5.0"
               }
             },
             "web": {
@@ -164,24 +162,23 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "x",
             "unixVer": "4.0"
           },
           "ios": {
-            "osVer": "12.0",
             "uniVer": "x",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
-            "osVer": "x",
             "uniVer": "x",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "web": {
           "uniVer": "x",
-          "unixVer": "x"
+          "unixVer": "4.02"
         },
         "mp": {
           "weixin": {
@@ -239,17 +236,14 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "x",
             "unixVer": "3.9+"
           },
           "ios": {
-            "osVer": "x",
             "uniVer": "x",
             "unixVer": "x"
           },
           "harmony": {
-            "osVer": "x",
             "uniVer": "x",
             "unixVer": "x"
           }
@@ -314,17 +308,14 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "x",
             "unixVer": "3.9+"
           },
           "ios": {
-            "osVer": "12.0",
             "uniVer": "x",
             "unixVer": "4.11"
           },
           "harmony": {
-            "osVer": "x",
             "uniVer": "x",
             "unixVer": "x"
           }
@@ -389,19 +380,18 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "x",
             "unixVer": "3.9+"
           },
           "ios": {
-            "osVer": "12.0",
             "uniVer": "x",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "x"
           },
           "harmony": {
-            "osVer": "3.0",
             "uniVer": "x",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "x"
           }
         },
         "web": {
@@ -455,6 +445,302 @@
       "defaultValue": true
     },
     {
+      "name": "bounces",
+      "description": {
+        "value": "控制是否回弹效果 优先级高于rebound",
+        "kind": "markdown"
+      },
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "uniVer": "x",
+            "unixVer": "4.0"
+          },
+          "ios": {
+            "uniVer": "x",
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
+          },
+          "harmony": {
+            "uniVer": "x",
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
+          }
+        },
+        "web": {
+          "uniVer": "x",
+          "unixVer": "x"
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "√",
+            "uniVer": "x",
+            "unixVer": "4.41"
+          },
+          "alipay": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        }
+      },
+      "type": "boolean | string",
+      "defaultValue": true
+    },
+    {
+      "name": "android-overscroll",
+      "description": {
+        "value": "Android平台是否开启弹簧回弹效果，开启后默认下拉刷新使用圆弧loading样式（推动页面内容），否则默认下拉刷新使用Android系统悬浮圆环样式（不推动页面内容）",
+        "kind": "markdown"
+      },
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "uniVer": "x",
+            "unixVer": "x",
+            "unixVaporVer": "5.21"
+          },
+          "ios": {
+            "uniVer": "x",
+            "unixVer": "x",
+            "unixVaporVer": "x"
+          },
+          "harmony": {
+            "uniVer": "x",
+            "unixVer": "x",
+            "unixVaporVer": "x"
+          }
+        },
+        "web": {
+          "uniVer": "x",
+          "unixVer": "x"
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "alipay": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        }
+      },
+      "type": "boolean | string",
+      "defaultValue": false
+    },
+    {
+      "name": "android-scrollbar-draggable",
+      "description": {
+        "value": "Android 平台是否允许拖动滚动条以快速定位滚动内容，默认值为 false，当前暂仅支持竖向滚动 ",
+        "kind": "markdown"
+      },
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "uniVer": "x",
+            "unixVer": "x",
+            "unixVaporVer": "5.26"
+          },
+          "ios": {
+            "uniVer": "x",
+            "unixVer": "x",
+            "unixVaporVer": "x"
+          },
+          "harmony": {
+            "uniVer": "x",
+            "unixVer": "x",
+            "unixVaporVer": "x"
+          }
+        },
+        "web": {
+          "uniVer": "x",
+          "unixVer": "x"
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "alipay": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        }
+      },
+      "type": "boolean | string",
+      "defaultValue": false,
+      "autodoc": false
+    },
+    {
+      "name": "android-refresher-color",
+      "description": {
+        "value": "设置 Android 平台 scroll-view 默认下拉刷新样式的前景颜色，优先级高于 refresher-default-style ",
+        "kind": "markdown"
+      },
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "uniVer": "x",
+            "unixVer": "x",
+            "unixVaporVer": "5.33"
+          },
+          "ios": {
+            "uniVer": "x",
+            "unixVer": "x",
+            "unixVaporVer": "x"
+          },
+          "harmony": {
+            "uniVer": "x",
+            "unixVer": "x",
+            "unixVaporVer": "x"
+          }
+        },
+        "web": {
+          "uniVer": "x",
+          "unixVer": "x"
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "alipay": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        }
+      },
+      "type": "string",
+      "valueSet": "string.ColorString"
+    },
+    {
       "name": "associative-container",
       "description": {
         "value": "关联的滚动容器",
@@ -467,19 +753,18 @@
           "uniPlatform": {
             "app": {
               "android": {
-                "osVer": "5.0",
                 "uniVer": "x",
                 "unixVer": "4.11"
               },
               "ios": {
-                "osVer": "12.0",
                 "uniVer": "x",
-                "unixVer": "4.11"
+                "unixVer": "4.11",
+                "unixVaporVer": "x"
               },
               "harmony": {
-                "osVer": "3.0",
                 "uniVer": "x",
-                "unixVer": "4.61"
+                "unixVer": "4.61",
+                "unixVaporVer": "x"
               }
             },
             "web": {
@@ -492,19 +777,18 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "x",
             "unixVer": "4.11"
           },
           "ios": {
-            "osVer": "12.0",
             "uniVer": "x",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "x"
           },
           "harmony": {
-            "osVer": "3.0",
             "uniVer": "x",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "x"
           }
         },
         "web": {
@@ -558,80 +842,6 @@
       "defaultValue": ""
     },
     {
-      "name": "bounces",
-      "description": {
-        "value": "控制是否回弹效果 优先级高于rebound",
-        "kind": "markdown"
-      },
-      "uniPlatform": {
-        "app": {
-          "android": {
-            "osVer": "5.0",
-            "uniVer": "x",
-            "unixVer": "4.0"
-          },
-          "ios": {
-            "osVer": "12.0",
-            "uniVer": "x",
-            "unixVer": "4.11"
-          },
-          "harmony": {
-            "osVer": "3.0",
-            "uniVer": "x",
-            "unixVer": "4.61"
-          }
-        },
-        "web": {
-          "uniVer": "x",
-          "unixVer": "x"
-        },
-        "mp": {
-          "weixin": {
-            "hostVer": "√",
-            "uniVer": "x",
-            "unixVer": "4.41"
-          },
-          "alipay": {
-            "hostVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
-          },
-          "baidu": {
-            "hostVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
-          },
-          "toutiao": {
-            "hostVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
-          },
-          "lark": {
-            "hostVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
-          },
-          "qq": {
-            "hostVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
-          },
-          "kuaishou": {
-            "hostVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
-          },
-          "jd": {
-            "hostVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
-          }
-        }
-      },
-      "type": "boolean",
-      "defaultValue": true
-    },
-    {
       "name": "upper-threshold",
       "description": {
         "value": "距顶部/左边多远时（单位px），触发 scrolltoupper 事件",
@@ -640,19 +850,18 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "x",
             "unixVer": "3.9+"
           },
           "ios": {
-            "osVer": "12.0",
             "uniVer": "x",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
-            "osVer": "3.0",
             "uniVer": "x",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "web": {
@@ -714,19 +923,18 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "x",
             "unixVer": "3.9+"
           },
           "ios": {
-            "osVer": "12.0",
             "uniVer": "x",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
-            "osVer": "3.0",
             "uniVer": "x",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "web": {
@@ -788,98 +996,23 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "x",
             "unixVer": "3.9+"
           },
           "ios": {
-            "osVer": "12.0",
             "uniVer": "x",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
-            "osVer": "3.0",
             "uniVer": "x",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "web": {
           "uniVer": "x",
           "unixVer": "4.02"
-        },
-        "mp": {
-          "weixin": {
-            "hostVer": "√",
-            "uniVer": "x",
-            "unixVer": "4.41"
-          },
-          "alipay": {
-            "hostVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
-          },
-          "baidu": {
-            "hostVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
-          },
-          "toutiao": {
-            "hostVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
-          },
-          "lark": {
-            "hostVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
-          },
-          "qq": {
-            "hostVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
-          },
-          "kuaishou": {
-            "hostVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
-          },
-          "jd": {
-            "hostVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
-          }
-        }
-      },
-      "type": "number",
-      "defaultValue": 0
-    },
-    {
-      "name": "scroll-left",
-      "description": {
-        "value": "设置横向滚动条位置",
-        "kind": "markdown"
-      },
-      "uniPlatform": {
-        "app": {
-          "android": {
-            "osVer": "5.0",
-            "uniVer": "x",
-            "unixVer": "3.9+"
-          },
-          "ios": {
-            "osVer": "12.0",
-            "uniVer": "x",
-            "unixVer": "4.11"
-          },
-          "harmony": {
-            "osVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
-          }
-        },
-        "web": {
-          "uniVer": "x",
-          "unixVer": "x"
         },
         "mp": {
           "weixin": {
@@ -936,19 +1069,18 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "x",
             "unixVer": "3.9+"
           },
           "ios": {
-            "osVer": "12.0",
             "uniVer": "x",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
-            "osVer": "3.0",
             "uniVer": "x",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "web": {
@@ -998,7 +1130,7 @@
           }
         }
       },
-      "type": "boolean",
+      "type": "boolean | string",
       "defaultValue": true
     },
     {
@@ -1010,24 +1142,24 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "x",
-            "unixVer": "3.9+"
+            "unixVer": "3.9+",
+            "unixVaporVer": "5.25"
           },
           "ios": {
-            "osVer": "12.0",
             "uniVer": "x",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.25"
           },
           "harmony": {
-            "osVer": "3.0",
             "uniVer": "x",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.25"
           }
         },
         "web": {
           "uniVer": "x",
-          "unixVer": "x"
+          "unixVer": "5.08"
         },
         "mp": {
           "weixin": {
@@ -1084,19 +1216,18 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "x",
             "unixVer": "3.9+"
           },
           "ios": {
-            "osVer": "12.0",
             "uniVer": "x",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
-            "osVer": "3.0",
             "uniVer": "x",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.08"
           }
         },
         "web": {
@@ -1146,7 +1277,7 @@
           }
         }
       },
-      "type": "boolean",
+      "type": "boolean | string",
       "defaultValue": false
     },
     {
@@ -1158,19 +1289,18 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "x",
             "unixVer": "3.9+"
           },
           "ios": {
-            "osVer": "12.0",
             "uniVer": "x",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
-            "osVer": "3.0",
             "uniVer": "x",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "web": {
@@ -1220,7 +1350,7 @@
           }
         }
       },
-      "type": "boolean",
+      "type": "boolean | string",
       "defaultValue": false
     },
     {
@@ -1232,19 +1362,18 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "x",
             "unixVer": "3.9+"
           },
           "ios": {
-            "osVer": "12.0",
             "uniVer": "x",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
-            "osVer": "3.0",
             "uniVer": "x",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "web": {
@@ -1306,19 +1435,18 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "x",
             "unixVer": "3.9+"
           },
           "ios": {
-            "osVer": "12.0",
             "uniVer": "x",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
-            "osVer": "3.0",
             "uniVer": "x",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "web": {
@@ -1383,19 +1511,18 @@
           "uniPlatform": {
             "app": {
               "android": {
-                "osVer": "5.0",
                 "uniVer": "x",
                 "unixVer": "3.9+"
               },
               "ios": {
-                "osVer": "12.0",
                 "uniVer": "x",
-                "unixVer": "4.11"
+                "unixVer": "4.11",
+                "unixVaporVer": "5.11"
               },
               "harmony": {
-                "osVer": "3.0",
                 "uniVer": "x",
-                "unixVer": "4.61"
+                "unixVer": "4.61",
+                "unixVaporVer": "5.0"
               }
             },
             "mp": {
@@ -1413,19 +1540,18 @@
           "uniPlatform": {
             "app": {
               "android": {
-                "osVer": "5.0",
                 "uniVer": "x",
                 "unixVer": "3.9+"
               },
               "ios": {
-                "osVer": "12.0",
                 "uniVer": "x",
-                "unixVer": "4.11"
+                "unixVer": "4.11",
+                "unixVaporVer": "5.11"
               },
               "harmony": {
-                "osVer": "3.0",
                 "uniVer": "x",
-                "unixVer": "4.61"
+                "unixVer": "4.61",
+                "unixVaporVer": "5.0"
               }
             },
             "mp": {
@@ -1443,19 +1569,18 @@
           "uniPlatform": {
             "app": {
               "android": {
-                "osVer": "5.0",
                 "uniVer": "x",
                 "unixVer": "3.93"
               },
               "ios": {
-                "osVer": "12.0",
                 "uniVer": "x",
-                "unixVer": "4.11"
+                "unixVer": "4.11",
+                "unixVaporVer": "5.11"
               },
               "harmony": {
-                "osVer": "3.0",
                 "uniVer": "x",
-                "unixVer": "4.61"
+                "unixVer": "4.61",
+                "unixVaporVer": "5.0"
               }
             },
             "web": {
@@ -1475,17 +1600,14 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "x",
             "unixVer": "3.9+"
           },
           "ios": {
-            "osVer": "12.0",
             "uniVer": "x",
             "unixVer": "4.11"
           },
           "harmony": {
-            "osVer": "3.0",
             "uniVer": "x",
             "unixVer": "4.61"
           }
@@ -1543,25 +1665,24 @@
     {
       "name": "refresher-background",
       "description": {
-        "value": "设置下拉刷新区域背景颜色，默认透明",
+        "value": "设置下拉刷新区域背景颜色，默认透明。Android 平台下，当 android-overscroll=false 时，默认下拉刷新使用悬浮圆环样式，此时背景默认不再透明，而是由 refresher-default-style 决定",
         "kind": "markdown"
       },
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "x",
             "unixVer": "3.9+"
           },
           "ios": {
-            "osVer": "12.0",
             "uniVer": "x",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
-            "osVer": "3.0",
             "uniVer": "x",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "web": {
@@ -1624,19 +1745,18 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "x",
             "unixVer": "3.9+"
           },
           "ios": {
-            "osVer": "12.0",
             "uniVer": "x",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
-            "osVer": "3.0",
             "uniVer": "x",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "web": {
@@ -1686,7 +1806,7 @@
           }
         }
       },
-      "type": "boolean",
+      "type": "boolean | string",
       "defaultValue": false
     },
     {
@@ -1698,17 +1818,15 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "x",
             "unixVer": "x"
           },
           "ios": {
-            "osVer": "12.0",
             "uniVer": "√",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
-            "osVer": "x",
             "uniVer": "x",
             "unixVer": "x"
           }
@@ -1760,7 +1878,7 @@
           }
         }
       },
-      "type": "boolean",
+      "type": "boolean | string",
       "defaultValue": false
     },
     {
@@ -1772,17 +1890,14 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "x",
             "unixVer": "3.9+"
           },
           "ios": {
-            "osVer": "12.0",
             "uniVer": "x",
             "unixVer": "x"
           },
           "harmony": {
-            "osVer": "x",
             "uniVer": "x",
             "unixVer": "x"
           }
@@ -1835,7 +1950,7 @@
         }
       },
       "defaultValue": false,
-      "type": "boolean"
+      "type": "boolean | string"
     },
     {
       "name": "[event]refresherpulling",
@@ -1846,19 +1961,18 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "x",
             "unixVer": "3.9+"
           },
           "ios": {
-            "osVer": "12.0",
             "uniVer": "x",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
-            "osVer": "3.0",
             "uniVer": "x",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "web": {
@@ -1919,19 +2033,18 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "x",
             "unixVer": "3.9+"
           },
           "ios": {
-            "osVer": "12.0",
             "uniVer": "x",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
-            "osVer": "3.0",
             "uniVer": "x",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "web": {
@@ -1992,19 +2105,18 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "x",
             "unixVer": "3.9+"
           },
           "ios": {
-            "osVer": "12.0",
             "uniVer": "x",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
-            "osVer": "3.0",
             "uniVer": "x",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "web": {
@@ -2065,19 +2177,18 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "x",
             "unixVer": "3.9+"
           },
           "ios": {
-            "osVer": "12.0",
             "uniVer": "x",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
-            "osVer": "3.0",
             "uniVer": "x",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "web": {
@@ -2138,19 +2249,18 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "x",
             "unixVer": "3.9+"
           },
           "ios": {
-            "osVer": "12.0",
             "uniVer": "x",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
-            "osVer": "3.0",
             "uniVer": "x",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "web": {
@@ -2211,19 +2321,18 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "x",
             "unixVer": "3.9+"
           },
           "ios": {
-            "osVer": "12.0",
             "uniVer": "x",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
-            "osVer": "3.0",
             "uniVer": "x",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "web": {
@@ -2284,19 +2393,18 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "x",
             "unixVer": "3.9+"
           },
           "ios": {
-            "osVer": "12.0",
             "uniVer": "x",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
-            "osVer": "3.0",
             "uniVer": "x",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "web": {
@@ -2357,19 +2465,18 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "x",
             "unixVer": "3.9+"
           },
           "ios": {
-            "osVer": "12.0",
             "uniVer": "x",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
-            "osVer": "3.0",
             "uniVer": "x",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "web": {
@@ -2428,19 +2535,19 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "x",
             "uniVer": "x",
-            "unixVer": "x"
+            "unixVer": "x",
+            "unixVaporVer": "x"
           },
           "ios": {
-            "osVer": "x",
             "uniVer": "x",
-            "unixVer": "x"
+            "unixVer": "x",
+            "unixVaporVer": "x"
           },
           "harmony": {
-            "osVer": "x",
             "uniVer": "x",
-            "unixVer": "x"
+            "unixVer": "x",
+            "unixVaporVer": "x"
           }
         },
         "mp": {
@@ -2448,7 +2555,7 @@
             "skyline": true,
             "hostVer": "2.29.0+",
             "uniVer": "x",
-            "unixVer": "x"
+            "unixVer": "4.41"
           },
           "alipay": {
             "hostVer": "x",
@@ -2491,27 +2598,83 @@
           "unixVer": "x"
         }
       }
+    },
+    {
+      "name": "scroll-anchoring",
+      "description": "是否启用滚动锚定，默认不启用",
+      "type": "boolean | string",
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "uniVer": "x",
+            "unixVer": "x",
+            "unixVaporVer": "5.25"
+          },
+          "ios": {
+            "uniVer": "x",
+            "unixVer": "x",
+            "unixVaporVer": "5.25"
+          },
+          "harmony": {
+            "uniVer": "x",
+            "unixVer": "x",
+            "unixVaporVer": "5.25"
+          }
+        }
+      }
+    },
+    {
+      "name": "initial-scroll-bottom",
+      "description": "是否在初始化时滚动到底部，默认不启用",
+      "type": "boolean | string",
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "uniVer": "x",
+            "unixVer": "x",
+            "unixVaporVer": "5.25"
+          },
+          "ios": {
+            "uniVer": "x",
+            "unixVer": "x",
+            "unixVaporVer": "5.25"
+          },
+          "harmony": {
+            "uniVer": "x",
+            "unixVer": "x",
+            "unixVaporVer": "5.25"
+          }
+        }
+      }
+    },
+    {
+      "name": "scroll-left",
+      "type": "number",
+      "uniPlatform": {}
     }
   ],
   "childrenTags": [
     {
-      "tagNames": ["list-item","sticky-header","sticky-section"],
+      "tagNames": [
+        "list-item",
+        "sticky-header",
+        "sticky-section"
+      ],
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "x",
             "unixVer": "3.9+"
           },
           "ios": {
-            "osVer": "12.0",
             "uniVer": "x",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
-            "osVer": "x",
             "uniVer": "x",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "web": {
@@ -2566,19 +2729,18 @@
   "uniPlatform": {
     "app": {
       "android": {
-        "osVer": "5.0",
         "uniVer": "x",
         "unixVer": "3.9+"
       },
       "ios": {
-        "osVer": "12.0",
         "uniVer": "x",
-        "unixVer": "4.11"
+        "unixVer": "4.11",
+        "unixVaporVer": "5.11"
       },
       "harmony": {
-        "osVer": "x",
         "uniVer": "x",
-        "unixVer": "4.61"
+        "unixVer": "4.61",
+        "unixVaporVer": "5.0"
       }
     },
     "web": {

@@ -1,0 +1,1347 @@
+{
+    "$schema": "http://json-schema.org/draft-04/schema#",
+    "title": "%title%",
+    "description": "%description%",
+    "properties": {
+        "id": {
+            "type": "string",
+            "title": "%properties.id.title%",
+            "description": "%properties.id.description%"
+        },
+        "name": {
+            "type": "string",
+            "title": "%properties.name.title%",
+            "description": "%properties.name.description%"
+        },
+        "version": {
+            "type": "object",
+            "properties": {
+                "name": {
+                    "type": "string",
+                    "title": "%properties.version.properties.name.title%",
+                    "description": "%properties.version.properties.name.description%"
+                },
+                "code": {
+                    "type": "integer",
+                    "title": "%properties.version.properties.code.title%",
+                    "description": "%properties.version.properties.code.description%"
+                }
+            }
+        },
+        "launch_path": {
+            "type": "string",
+            "title": "%properties.launch_path.title%",
+            "description": "%properties.launch_path.description%",
+            "default": "index.html"
+        },
+        "description": {
+            "type": "string",
+            "title": "%properties.description.title%"
+        },
+        "fullscreen": {
+            "type": "boolean",
+            "title": "%properties.fullscreen.title%",
+            "description": "%properties.fullscreen.description%"
+        },
+        "permissions": {
+            "type": "object",
+            "title": "%properties.permissions.title%",
+            "properties": {
+                "Barcode": {
+                    "type": "object",
+                    "title": "%properties.permissions.properties.Barcode.title%"
+                },
+                "Bluetooth": {
+                    "type": "object",
+                    "title": "%properties.permissions.properties.bluetooth.title%"
+                },
+                "Camera": {
+                    "type": "object",
+                    "title": "%properties.permissions.properties.Camera.title%"
+                },
+                "Contacts": {
+                    "type": "object",
+                    "title": "%properties.permissions.properties.contacts.title%"
+                },
+                "FaceID": {
+                    "type": "object",
+                    "title": "%properties.permissions.properties.faceid.title%"
+                },
+                "Fingerprint": {
+                    "type": "object",
+                    "title": "%properties.permissions.properties.fingerprint.title%"
+                },
+                "Geolocation": {
+                    "type": "object",
+                    "title": "%properties.permissions.properties.geolocation.title%",
+                    "description":"%properties.permissions.properties.geolocation.description%"
+                },
+                "iBeacon": {
+                    "type": "object",
+                    "title": "%properties.permissions.properties.ibeacon.title%"
+                },
+                "LivePusher": {
+                    "type": "object",
+                    "title": "%properties.permissions.properties.livepusher.title%"
+                },
+                "Maps": {
+                    "type": "object",
+                    "title": "%properties.permissions.properties.maps.title%",
+                    "description": "%properties.permissions.properties.maps.description%"
+                },
+                "Messaging": {
+                    "type": "object",
+                    "title": "%properties.permissions.properties.messaging.title%"
+                },
+                "OAuth": {
+                    "type": "object",
+                    "title": "%properties.permissions.properties.oauth.title%",
+                    "description": "%properties.permissions.properties.oauth.description%"
+                },
+                "Payment": {
+                    "type": "object",
+                    "title": "%properties.permissions.properties.payment.title%",
+                    "description": "%properties.permissions.properties.payment.description%"
+                },
+                "Push": {
+                    "type": "object",
+                    "title": "%properties.permissions.properties.push.title%",
+                    "description": "%properties.permissions.properties.push.description%"
+                },
+                "Record": {
+                    "type": "object",
+                    "title": "%properties.permissions.properties.Record.title%"
+                },
+                "Share": {
+                    "type": "object",
+                    "title": "%properties.permissions.properties.share.title%",
+                    "description": "%properties.permissions.properties.share.description%"
+                },
+                "Speech": {
+                    "type": "object",
+                    "title": "%properties.permissions.properties.speech.title%",
+                    "description": "%properties.permissions.properties.speech.description%"
+                },
+                "Statistic": {
+                    "type": "object",
+                    "title": "%properties.permissions.properties.statistic.title%",
+                    "description": "%properties.permissions.properties.statistic.description%"
+                },
+                "SQLite": {
+                    "type": "object",
+                    "title": "%properties.permissions.properties.sqlite.title%"
+                },
+                "VideoPlayer": {
+                    "type": "object",
+                    "title": "%properties.permissions.properties.videoplayer.title%"
+                },
+                "Webview-x5": {
+                    "type": "object",
+                    "title": "%properties.permissions.properties.webview-x5.title%",
+                    "description": "%properties.permissions.properties.webview-x5.description%"
+                },
+                "UIWebview": {
+                    "type": "object",
+                    "title": "%properties.permissions.properties.uiwebview.title%",
+                    "description": "%properties.permissions.properties.uiwebview.description%"
+                }
+            }
+        },
+        "screenOrientation": {
+            "type": "array",
+            "title": "%properties.screenorientation.title%",
+            "description": "%properties.screenorientation.description%",
+            "items": {
+                "type": "string",
+                "enum": [
+                    "portrait-primary",
+                    "portrait-secondary",
+                    "landscape-primary",
+                    "landscape-secondary"
+                ]
+            }
+        },
+        "plus": {
+            "type": "object",
+            "properties": {
+                "error": {
+                    "type": "object",
+                    "description": "%properties.plus.properties.error.description%",
+                    "properties": {
+                        "url": {
+                            "type": "string",
+                            "title": "%properties.plus.properties.error.properties.url.title%",
+                            "description": "%properties.plus.properties.error.properties.url.description%"
+                        }
+                    }
+                },
+                "splashscreen": {
+                    "type": "object",
+                    "title": "%properties.plus.properties.splashscreen.title%",
+                    "properties": {
+                        "waiting": {
+                            "type": "boolean",
+                            "title": "%properties.plus.properties.splashscreen.properties.waiting.title%",
+                            "default": false
+                        },
+                        "autoclose": {
+                            "type": "boolean",
+                            "title": "%properties.plus.properties.splashscreen.properties.autoclose.title%",
+                            "description": "%properties.plus.properties.splashscreen.properties.autoclose.description%",
+                            "default": true
+                        },
+                        "delay": {
+                            "type": "integer",
+                            "title": "%properties.plus.properties.splashscreen.properties.delay.title%",
+                            "description": "%properties.plus.properties.splashscreen.properties.delay.description%"
+                        }
+                    }
+                },
+                "distribute": {
+                    "type": "object",
+                    "properties": {
+                        "sdkpage": {
+                            "type": "object",
+                            "title": "%properties.plus.properties.distribute.properties.sdkpage.title%",
+                            "description": "%properties.plus.properties.distribute.properties.sdkpage.description%"
+                        },
+                        "icons": {
+                            "type": "object",
+                            "title": "%properties.plus.properties.distribute.properties.icons.title%",
+                            "description": "%properties.plus.properties.distribute.properties.icons.description%",
+                            "properties": {
+                                "android": {
+                                    "type": "object",
+                                    "title": "%properties.plus.properties.distribute.properties.icons.properties.android.title%",
+                                    "properties": {
+                                        "hdpi": {
+                                            "type": "string",
+                                            "title": "%properties.plus.properties.distribute.properties.icons.properties.android.properties.hdpi.title%",
+                                            "description": "%properties.plus.properties.distribute.properties.icons.properties.android.properties.hdpi.description%"
+                                        },
+                                        "xhdpi": {
+                                            "type": "string",
+                                            "title": "%properties.plus.properties.distribute.properties.icons.properties.android.properties.xhdpi.title%",
+                                            "description": "%properties.plus.properties.distribute.properties.icons.properties.android.properties.xhdpi.description%"
+                                        },
+                                        "xxhdpi": {
+                                            "type": "string",
+                                            "title": "%properties.plus.properties.distribute.properties.icons.properties.android.properties.xxhdpi.title%",
+                                            "description": "%properties.plus.properties.distribute.properties.icons.properties.android.properties.xxhdpi.description%"
+                                        },
+                                        "xxxhdpi": {
+                                            "type": "string",
+                                            "title": "%properties.plus.properties.distribute.properties.icons.properties.android.properties.xxxhdpi.title%",
+                                            "description": "%properties.plus.properties.distribute.properties.icons.properties.android.properties.xxxhdpi.description%"
+                                        }
+                                    }
+                                },
+                                "ios": {
+                                    "type": "object",
+                                    "properties": {
+                                        "appstore": {
+                                            "type": "string",
+                                            "title": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.appstore.title%"
+                                        },
+                                        "iphone": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.iphone.title%",
+                                            "properties": {
+                                                "app@2x": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.iphone.properties.app@2x.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.iphone.properties.app@2x.description%"
+                                                },
+                                                "app@3x": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.iphone.properties.app@3x.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.iphone.properties.app@3x.description%"
+                                                },
+                                                "spotlight@2x": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.iphone.properties.spotlight@2x.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.iphone.properties.spotlight@2x.description%"
+                                                },
+                                                "spotlight@3x": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.iphone.properties.spotlight@3x.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.iphone.properties.spotlight@3x.description%"
+                                                },
+                                                "settings@2x": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.iphone.properties.settings@2x.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.iphone.properties.settings@2x.description%"
+                                                },
+                                                "settings@3x": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.iphone.properties.settings@3x.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.iphone.properties.settings@3x.description%"
+                                                },
+                                                "notification@2x": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.iphone.properties.notification@2x.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.iphone.properties.notification@2x.description%"
+                                                },
+                                                "notification@3x": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.iphone.properties.notification@3x.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.iphone.properties.notification@3x.description%"
+                                                }
+                                            }
+                                        },
+                                        "ipad": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.ipad.title%",
+                                            "properties": {
+                                                "app": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.ipad.properties.app.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.ipad.properties.app.description%"
+                                                },
+                                                "app@2x": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.ipad.properties.app@2x.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.ipad.properties.app@2x.description%"
+                                                },
+                                                "proapp@2x": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.ipad.properties.proapp@2x.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.ipad.properties.proapp@2x.description%"
+                                                },
+                                                "spotlight": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.ipad.properties.spotlight.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.ipad.properties.spotlight.description%"
+                                                },
+                                                "spotlight@2x": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.ipad.properties.spotlight@2x.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.ipad.properties.spotlight@2x.description%"
+                                                },
+                                                "settings": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.ipad.properties.settings.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.ipad.properties.settings.description%"
+                                                },
+                                                "settings@2x": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.ipad.properties.settings@2x.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.ipad.properties.settings@2x.description%"
+                                                },
+                                                "notification": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.ipad.properties.notification.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.ipad.properties.notification.description%"
+                                                },
+                                                "notification@2x": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.ipad.properties.notification@2x.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.icons.properties.ios.properties.ipad.properties.notification@2x.description%"
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        "splashscreen": {
+                            "type": "object",
+                            "properties": {
+                                "androidStyle": {
+                                    "type": "string",
+                                    "default": "common",
+                                    "title": "%properties.plus.properties.distribute.properties.splashscreen.properties.androidstyle.title%",
+                                    "enum": [
+                                        "common",
+                                        "default",
+                                        "@title/通用启动界面",
+                                        "@description/<a style='color:#298bdb' href='https://uniapp.dcloud.io/tutorial/app-splashscreen?id=common'>详情</a>",
+                                        "@title/自定义启动图",
+                                        "@description/"
+                                    ]
+                                },                    
+                                "android": {
+                                    "type": "object",
+                                    "title": "%properties.plus.properties.distribute.properties.splashscreen.properties.android.title%",
+                                    "description": "%properties.plus.properties.distribute.properties.splashscreen.properties.android.description%",
+                                    "properties": {
+                                        "hdpi": {
+                                            "type": "string",
+                                            "title": "%properties.plus.properties.distribute.properties.splashscreen.properties.android.properties.hdpi.title%",
+                                            "description": "%properties.plus.properties.distribute.properties.splashscreen.properties.android.properties.hdpi.description%"
+                                        },
+                                        "xhdpi": {
+                                            "type": "string",
+                                            "title": "%properties.plus.properties.distribute.properties.splashscreen.properties.android.properties.xhdpi.title%",
+                                            "description": "%properties.plus.properties.distribute.properties.splashscreen.properties.android.properties.xhdpi.description%"
+                                        },
+                                        "xxhdpi": {
+                                            "type": "string",
+                                            "title": "%properties.plus.properties.distribute.properties.splashscreen.properties.android.properties.xxhdpi.title%",
+                                            "description": "%properties.plus.properties.distribute.properties.splashscreen.properties.android.properties.xxhdpi.description%"
+                                        }
+                                    }
+                                },
+                                "useOriginalMsgbox":{
+                                    "type":"boolean",
+                                    "title":"%properties.plus.properties.distribute.properties.splashscreen.properties.useOriginalMsgbox.title%",
+                                    "description":"%properties.plus.properties.distribute.properties.splashscreen.properties.useOriginalMsgbox.description%"
+                                },
+                                "iosStyle": {
+                                    "type": "string",
+                                    "title": "%properties.plus.properties.distribute.properties.splashscreen.properties.iosstyle.title%",
+                                    "default": "common",
+                                    "enum": [
+                                        "common",
+                                        "default",
+                                        "storyboard",
+                                        "@title/通用启动界面",
+                                        "@description/<a style='color:#298bdb' href='https://uniapp.dcloud.io/tutorial/app-splashscreen?id=common'>详情</a>",
+                                        "@title/自定义启动图（无法过AppStore审核）",
+                                        "@description/",
+                                        "@title/自定义storyboard启动界面",
+                                        "@description/<a style='color:#298bdb' href='https://uniapp.dcloud.io/tutorial/app-splashscreen?id=storyboard'>详情</a>"
+                                    ]
+                                },
+                                "ios": {
+                                    "type": "object",
+                                    "title": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.title%",
+                                    "properties": {
+                                        "storyboard": {
+                                            "type": "string",
+                                            "title": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.storyboard.title%"
+                                        },
+                                        "iphone": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.iphone.title%",
+                                            "properties": {
+                                                "portrait-896h@3x": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.iphone.properties.portrait-896h@3x.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.iphone.properties.portrait-896h@3x.description%"
+                                                },
+                                                "landscape-896h@3x": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.iphone.properties.landscape-896h@3x.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.iphone.properties.landscape-896h@3x.description%"
+                                                },
+                                                "portrait-896h@2x": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.iphone.properties.portrait-896h@2x.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.iphone.properties.portrait-896h@2x.description%"
+                                                },
+                                                "landscape-896h@2x": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.iphone.properties.landscape-896h@2x.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.iphone.properties.landscape-896h@2x.description%"
+                                                },
+                                                "iphonex": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.iphone.properties.iphonex.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.iphone.properties.iphonex.description%"
+                                                },
+                                                "iphonexl": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.iphone.properties.iphonexl.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.iphone.properties.iphonexl.description%"
+                                                },
+                                                "retina55": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.iphone.properties.retina55.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.iphone.properties.retina55.description%"
+                                                },
+                                                "retina55l": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.iphone.properties.retina55l.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.iphone.properties.retina55l.description%"
+                                                },
+                                                "retina47": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.iphone.properties.retina47.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.iphone.properties.retina47.description%"
+                                                },
+                                                "retina47l": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.iphone.properties.retina47l.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.iphone.properties.retina47l.description%"
+                                                },
+                                                "retina40": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.iphone.properties.retina40.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.iphone.properties.retina40.description%"
+                                                },
+                                                "retina40l": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.iphone.properties.retina40l.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.iphone.properties.retina40l.description%"
+                                                },
+                                                "retina35": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.iphone.properties.retina35.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.iphone.properties.retina35.description%"
+                                                }
+                                            }
+                                        },
+                                        "ipad": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.ipad.title%",
+                                            "properties": {
+                                                "portrait-1366h@2x": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.ipad.properties.portrait-1366h@2x.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.ipad.properties.portrait-1366h@2x.description%"
+                                                },
+                                                "landscape-1366h@2x": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.ipad.properties.landscape-1366h@2x.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.ipad.properties.landscape-1366h@2x.description%"
+                                                },
+                                                "portrait-1194h@2x": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.ipad.properties.portrait-1194h@2x.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.ipad.properties.portrait-1194h@2x.description%"
+                                                },
+                                                "landscape-1194h@2x": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.ipad.properties.landscape-1194h@2x.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.ipad.properties.landscape-1194h@2x.description%"
+                                                },
+                                                "portrait-1112h@2x": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.ipad.properties.portrait-1112h@2x.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.ipad.properties.portrait-1112h@2x.description%"
+                                                },
+                                                "landscape-1112h@2x": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.ipad.properties.landscape-1112h@2x.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.ipad.properties.landscape-1112h@2x.description%"
+                                                },
+                                                "portrait-retina7": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.ipad.properties.portrait-retina7.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.ipad.properties.portrait-retina7.description%"
+                                                },
+                                                "landscape-retina7": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.ipad.properties.landscape-retina7.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.ipad.properties.landscape-retina7.description%"
+                                                },
+                                                "portrait7": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.ipad.properties.portrait7.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.ipad.properties.portrait7.description%"
+                                                },
+                                                "landscape7": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.ipad.properties.landscape7.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.splashscreen.properties.ios.properties.ipad.properties.landscape7.description%"
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        "google": {
+                            "type": "object",
+                            "properties": {
+                                "permissions": {
+                                    "type": "array",
+                                    "title": "%properties.plus.properties.distribute.properties.google.properties.permissions.title%"
+                                },
+                                "excludePermissions": {
+                                    "type": "array",
+                                    "title": "%properties.plus.properties.distribute.properties.google.properties.excludepermissions.title%"
+                                },
+                                "schemes": {
+                                    "type": "string",
+                                    "title": "%properties.plus.properties.distribute.properties.google.properties.schemes.title%",
+                                    "description": "%properties.plus.properties.distribute.properties.google.properties.schemes.description%"
+                                },
+                                "minSdkVersion": {
+                                    "type": "integer",
+                                    "title": "%properties.plus.properties.distribute.properties.google.properties.minsdkversion.title%",
+                                    "description": "%properties.plus.properties.distribute.properties.google.properties.minsdkversion.description%"
+                                },
+                                "targetSdkVersion": {
+                                    "type": "integer",
+                                    "title": "%properties.plus.properties.distribute.properties.google.properties.targetsdkversion.title%",
+                                    "description": "%properties.plus.properties.distribute.properties.google.properties.targetsdkversion.description%"
+                                },
+                                "abiFilters": {
+                                    "type": "array",
+                                    "title": "%properties.plus.properties.distribute.properties.google.properties.abifilters.title%",
+                                    "description": "%properties.plus.properties.distribute.properties.google.properties.abifilters.description%",
+                                    "default": "arm64-v8a",
+                                    "items": {
+                                        "type": "string",
+                                        "enum": [
+                                            "armeabi-v7a",
+                                            "arm64-v8a",
+                                            "x86"
+                                        ]
+                                    }
+                                }
+                            }
+                        },
+                        "plugins": {
+                            "type": "object",
+                            "title": "%properties.plus.properties.distribute.properties.plugins.title%",
+                            "description": "%properties.plus.properties.distribute.properties.plugins.description%",
+                            "properties": {
+                                "ad": {
+                                    "type": "object",
+                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.ad.title%",
+                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.ad.description%",
+                                    "properties": {
+                                        "gm":{
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.ad.properties.gm.title%"
+                                        },
+                                        "gdt": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.ad.properties.gdt.title%"
+                                        },
+                                        "ks": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.ad.properties.ks.title%"
+                                        },
+                                        "ks-content": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.ad.properties.ks-content.title%"
+                                        },
+                                        "sigmob": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.ad.properties.sigmob.title%"
+                                        },
+                                        "hw": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.ad.properties.hw.title%"
+                                        },
+                                        "bd": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.ad.properties.bd.title%"
+                                        },
+                                        "zy": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.ad.properties.zy.title%"
+                                        },
+                                        "bz": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.ad.properties.bz.title%"
+                                        },
+                                        "fl": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.ad.properties.fl.title%"
+                                        },
+                                        "jl": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.ad.properties.jl.title%"
+                                        },
+                                        "yt": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.ad.properties.yt.title%"
+                                        },
+                                        "gg": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.ad.properties.gg.title%"
+                                        },
+                                        "pg": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.ad.properties.pg.title%"
+                                        },  
+                                        "unity": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.ad.properties.unity.title%"
+                                        },
+                                        "liftoff": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.ad.properties.liftoff.title%"
+                                        },
+                                        "inmobi": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.ad.properties.inmobi.title%"
+                                        },
+                                        "meta": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.ad.properties.meta.title%"
+                                        },
+                                        "ironsource": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.ad.properties.ironsource.title%"
+                                        },
+                                        "mintegral": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.ad.properties.mintegral.title%"
+                                        }
+                                    }
+                                },
+                                "maps": {
+                                    "type": "object",
+                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.maps.title%",
+                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.maps.description%",
+                                    "properties": {
+                                        "baidu": {
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.maps.properties.baidu.title%",
+                                            "description": "%properties.plus.properties.distribute.properties.plugins.properties.maps.properties.baidu.description%",
+                                            "type": "object",
+                                            "properties": {
+                                                "appkey_ios": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.maps.properties.baidu.properties.appkey_ios.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.maps.properties.baidu.properties.appkey_ios.description%"
+                                                },
+                                                "appkey_android": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.maps.properties.baidu.properties.appkey_android.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.maps.properties.baidu.properties.appkey_android.description%"
+                                                }
+                                            }
+                                        },
+                                        "amap": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.maps.properties.amap.title%",
+                                            "description": "%properties.plus.properties.distribute.properties.plugins.properties.maps.properties.amap.description%",
+                                            "properties": {
+                                                "name": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.sdkconfigs.properties.maps.properties.amap.properties.name.title%"
+                                                },
+                                                "appkey_ios": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.maps.properties.amap.properties.appkey_ios.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.maps.properties.amap.properties.appkey_ios.description%"
+                                                },
+                                                "appkey_android": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.maps.properties.amap.properties.appkey_android.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.maps.properties.amap.properties.appkey_android.description%"
+                                                }
+                                            }
+                                        }
+                                    }
+                                },
+                                "geolocation": {
+                                    "type": "object",
+                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.geolocation.title%",
+                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.geolocation.description%",
+                                    "properties": {
+                                        "system":{
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.geolocation.properties.system.title%",
+                                            "type": "object",
+                                            "description": "%properties.plus.properties.distribute.properties.plugins.properties.geolocation.properties.system.description%",
+                                            "properties": {
+                                                "__platform__": {
+                                                    "type": "array",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.geolocation.properties.system.properties.__platform__.title%",
+                                                    "description": "%properties.plus.properties.distribute.plugins.sdkconfigs.properties.geolocation.properties.system.properties.__platform__.description%",
+                                                    "default": "ios,android",
+                                                    "items": {
+                                                        "type": "string",
+                                                        "enum": [
+                                                            "ios",
+                                                            "android"
+                                                        ]
+                                                    }
+                                                }
+                                            }
+                                        },
+                                        "amap": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.geolocation.properties.amap.title%",
+                                            "description": "%properties.plus.properties.distribute.properties.plugins.properties.geolocation.properties.amap.description%",
+                                            "properties": {
+                                                "name": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.sdkconfigs.properties.maps.properties.amap.properties.name.title%"
+                                                },
+                                                "__platform__": {
+                                                    "type": "array",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.geolocation.properties.amap.properties.__platform__.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.geolocation.properties.amap.properties.__platform__.description%",
+                                                    "default": "ios,android",
+                                                    "items": {
+                                                        "type": "string",
+                                                        "enum": [
+                                                            "ios",
+                                                            "android"
+                                                        ]
+                                                    }
+                                                },
+                                                "appkey_ios": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.geolocation.properties.amap.properties.appkey_ios.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.geolocation.properties.amap.properties.appkey_ios.description%"
+                                                },
+                                                "appkey_android": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.geolocation.properties.amap.properties.appkey_android.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.geolocation.properties.amap.properties.appkey_android.description%"
+                                                }
+                                            }
+                                        },
+                                        "baidu": {
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.geolocation.properties.baidu.title%",
+                                            "description": "%properties.plus.properties.distribute.properties.plugins.properties.geolocation.properties.baidu.description%",
+                                            "type": "object",
+                                            "properties": {
+                                                "__platform__": {
+                                                    "type": "array",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.geolocation.properties.baidu.properties.__platform__.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.geolocation.properties.baidu.properties.__platform__.description%",
+                                                    "default": "ios,android",
+                                                    "items": {
+                                                        "type": "string",
+                                                        "enum": [
+                                                            "ios",
+                                                            "android"
+                                                        ]
+                                                    }
+                                                },
+                                                "appkey_ios": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.geolocation.properties.baidu.properties.appkey_ios.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.geolocation.properties.baidu.properties.appkey_ios.description%"
+                                                },
+                                                "appkey_android": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.geolocation.properties.baidu.properties.appkey_android.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.geolocation.properties.baidu.properties.appkey_android.description%"
+                                                }
+                                            }
+                                        }
+
+                                    }
+                                },
+                                "oauth": {
+                                    "type": "object",
+                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.title%",
+                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.description%",
+                                    "properties": {
+                                        "univerify": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.univerify.title%",
+                                            "description": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.univerify.description%"
+                                        },
+                                        "apple": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.apple.title%",
+                                            "description": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.apple.description%"
+                                        },
+                                        "weixin": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.weixin.title%",
+                                            "description": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.weixin.description%",
+                                            "properties": {
+                                                "appid": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.weixin.properties.appid.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.weixin.properties.appid.description%"
+                                                },
+                                                "appsecret": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.weixin.properties.appsecret.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.weixin.properties.appsecret.description%"
+                                                },
+                                                "UniversalLinks": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.weixin.properties.universallinks.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.weixin.properties.universallinks.description%"
+                                                }
+                                            }
+                                        },
+                                        "qq": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.qq.title%",
+                                            "description": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.qq.description%",
+                                            "properties": {
+                                                "appid": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.qq.properties.appid.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.qq.properties.appid.description%"
+                                                },
+                                                "UniversalLinks": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.qq.properties.universallinks.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.qq.properties.universallinks.description%"
+                                                }
+                                            }
+                                        },
+                                        "sina": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.sina.title%",
+                                            "description": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.sina.description%",
+                                            "properties": {
+                                                "appkey": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.sina.properties.appkey.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.sina.properties.appkey.description%"
+                                                },
+                                                "redirect_uri": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.sina.properties.redirect_uri.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.sina.properties.redirect_uri.description%"
+                                                },
+                                                "UniversalLinks": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.sina.properties.universallinks.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.sina.properties.universallinks.description%"
+                                                }
+                                            }
+                                        },
+                                        "google":{
+                                            "type":"object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.google.title%",
+                                            "description": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.google.description%",
+                                            "properties": {
+                                                "clientid": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.google.properties.clientid.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.google.properties.clientid.description%"
+                                                }
+                                            }
+                                        },
+                                        "facebook":{
+                                            "type":"object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.facebook.title%",
+                                            "description": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.facebook.description%",
+                                            "properties": {
+                                                "appid": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.facebook.properties.appid.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.facebook.properties.appid.description%"
+                                                },
+                                                "client_token": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.facebook.properties.clienttoken.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.oauth.properties.facebook.properties.clienttoken.description%"
+                                                }
+                                            }
+                                        }
+                                    }
+                                },
+                                "payment": {
+                                    "type": "object",
+                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.payment.title%",
+                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.payment.description%",
+                                    "properties": {
+                                        "appleiap": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.payment.properties.appleiap.title%",
+                                            "description": "%properties.plus.properties.distribute.properties.plugins.properties.payment.properties.appleiap.description%"
+                                        },
+                                        "alipay": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.payment.properties.alipay.title%",
+                                            "properties": {
+                                                "__platform__": {
+                                                    "type": "array",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.payment.properties.alipay.properties.__platform__.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.payment.properties.alipay.properties.__platform__.description%",
+                                                    "default": "ios,android",
+                                                    "items": {
+                                                        "type": "string",
+                                                        "enum": [
+                                                            "ios",
+                                                            "android"
+                                                        ]
+                                                    }
+                                                }
+                                            }
+                                        },
+                                        "weixin": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.payment.properties.weixin.title%",
+                                            "description": "%properties.plus.properties.distribute.properties.plugins.properties.payment.properties.weixin.description%",
+                                            "properties": {
+                                                "__platform__": {
+                                                    "type": "array",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.payment.properties.weixin.properties.__platform__.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.payment.properties.weixin.properties.__platform__.description%",
+                                                    "default": "ios,android",
+                                                    "items": {
+                                                        "type": "string",
+                                                        "enum": [
+                                                            "ios",
+                                                            "android"
+                                                        ]
+                                                    }
+                                                },
+                                                "appid": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.payment.properties.weixin.properties.appid.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.payment.properties.weixin.properties.appid.description%"
+                                                },
+                                                "UniversalLinks": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.payment.properties.weixin.properties.universallinks.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.payment.properties.weixin.properties.universallinks.description%"
+                                                }
+                                            }
+                                        },
+                                        "paypal": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.payment.properties.paypal.title%",
+                                            "properties": {
+                                                "__platform__": {
+                                                    "type": "array",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.payment.properties.paypal.properties.__platform__.title%",
+                                                    "default": "ios,android",
+                                                    "items": {
+                                                        "type": "string",
+                                                        "enum": [
+                                                            "ios",
+                                                            "android"
+                                                        ]
+                                                    }
+                                                },
+                                                "returnURL_ios": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.payment.properties.paypal.properties.returnURL_ios.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.payment.properties.paypal.properties.returnURL_ios.description%"
+                                                },
+                                                "returnURL_android": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.payment.properties.paypal.properties.returnURL_android.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.payment.properties.paypal.properties.returnURL_android.description%"
+                                                }
+                                            }
+                                        },
+                                        "stripe": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.payment.properties.stripe.title%",
+                                            "properties": {
+                                                "__platform__": {
+                                                    "type": "array",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.payment.properties.stripe.properties.__platform__.title%",
+                                                    "default": "ios,android",
+                                                    "items": {
+                                                        "type": "string",
+                                                        "enum": [
+                                                            "ios",
+                                                            "android"
+                                                        ]
+                                                    }
+                                                },
+                                                "returnURL_ios": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.payment.properties.stripe.properties.returnURL_ios.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.payment.properties.stripe.properties.returnURL_ios.description%"
+                                                }
+                                            }
+                                        },
+                                        "google": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.payment.properties.google.title%",
+                                            "description": "%properties.plus.properties.distribute.properties.plugins.properties.payment.properties.google.description%"
+                                        }
+                                    }
+                                },
+                                "push": {
+                                    "type": "object",
+                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.push.title%",
+                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.push.description%",
+                                    "properties": {
+                                        "unipush": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.push.properties.unipush.title%",
+                                            "description": "%properties.plus.properties.distribute.properties.plugins.properties.push.properties.unipush.description%"
+                                        }
+                                    }
+                                },
+                                "share": {
+                                    "type": "object",
+                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.share.title%",
+                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.share.description%",
+                                    "properties": {
+                                        "weixin": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.share.properties.weixin.title%",
+                                            "description": "%properties.plus.properties.distribute.properties.plugins.properties.share.properties.weixin.description%",
+                                            "properties": {
+                                                "appid": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.share.properties.weixin.properties.appid.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.share.properties.weixin.properties.appid.description%"
+                                                },
+                                                "UniversalLinks": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.share.properties.weixin.properties.universallinks.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.share.properties.weixin.properties.universallinks.description%"
+                                                }
+                                            }
+                                        },
+                                        "sina": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.share.properties.sina.title%",
+                                            "description": "%properties.plus.properties.distribute.properties.plugins.properties.share.properties.sina.description%",
+                                            "properties": {
+                                                "appkey": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.share.properties.sina.properties.appkey.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.share.properties.sina.properties.appkey.description%"
+                                                },
+                                                "redirect_uri": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.share.properties.sina.properties.redirect_uri.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.share.properties.sina.properties.redirect_uri.description%"
+                                                },
+                                                "UniversalLinks": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.share.properties.sina.properties.universallinks.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.share.properties.sina.properties.universallinks.description%"
+                                                }
+                                            }
+                                        },
+                                        "qq": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.share.properties.qq.title%",
+                                            "description": "%properties.plus.properties.distribute.properties.plugins.properties.share.properties.qq.description%",
+                                            "properties": {
+                                                "appid": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.share.properties.qq.properties.appid.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.share.properties.qq.properties.appid.description%"
+                                                },
+                                                "UniversalLinks": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.share.properties.qq.properties.universallinks.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.share.properties.qq.properties.universallinks.description%"
+                                                }
+                                            }
+                                        }
+                                    }
+                                },
+                                "speech": {
+                                    "type": "object",
+                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.speech.title%",
+                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.speech.description%",
+                                    "properties": {
+                                        "baidu": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.speech.properties.baidu.title%",
+                                            "properties": {
+                                                "appid": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.speech.properties.baidu.properties.appid.title%"
+                                                },
+                                                "apikey": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.speech.properties.baidu.properties.apikey.title%"
+                                                },
+                                                "secretkey": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.speech.properties.baidu.properties.secretkey.title%"
+                                                }
+                                            }
+                                        }
+                                    }
+                                },
+                                "statics": {
+                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.statics.title%",
+                                    "type": "object",
+                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.statics.description%",
+                                    "properties": {
+                                        "umeng": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.statics.properties.umeng.title%",
+                                            "properties": {
+                                                "appkey_ios": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.statics.properties.umeng.properties.appkey_ios.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.statics.properties.umeng.properties.appkey_ios.description%"
+                                                },
+                                                "channelid_ios": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.statics.properties.umeng.properties.channelid_ios.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.statics.properties.umeng.properties.channelid_ios.description%"
+                                                },
+                                                "appkey_android": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.statics.properties.umeng.properties.appkey_android.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.statics.properties.umeng.properties.appkey_android.description%"
+                                                },
+                                                "channelid_android": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.statics.properties.umeng.properties.channelid_android.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.statics.properties.umeng.properties.channelid_android.description%"
+                                                }
+                                            }
+                                        },
+                                        "google": {
+                                            "type": "object",
+                                            "title": "%properties.plus.properties.distribute.properties.plugins.properties.statics.properties.google.title%",
+                                            "properties": {
+                                                "config_ios": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.statics.properties.google.properties.config_ios.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.statics.properties.google.properties.config_ios.description%"
+                                                },
+                                                "config_android": {
+                                                    "type": "string",
+                                                    "title": "%properties.plus.properties.distribute.properties.plugins.properties.statics.properties.google.properties.config_android.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.plugins.properties.statics.properties.google.properties.config_android.description%"
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        "apple": {
+                            "type": "object",
+                            "properties": {
+                                "privacyDescription": {
+                                    "type": "object",
+                                    "title": "%properties.plus.properties.distribute.properties.apple.properties.privacydescription.title%",
+                                    "description": "%properties.plus.properties.distribute.properties.apple.properties.privacydescription.description%",
+                                    "properties": {
+                                        "NSPhotoLibraryUsageDescription": {
+                                            "type": "string",
+                                            "title": "%properties.plus.properties.distribute.properties.apple.properties.privacydescription.properties.nsphotolibraryusagedescription.title%"
+                                        },
+                                        "NSPhotoLibraryAddUsageDescription": {
+                                            "type": "string",
+                                            "title": "%properties.plus.properties.distribute.properties.apple.properties.privacydescription.properties.nsphotolibraryaddusagedescription.title%"
+                                        },
+                                        "NSCameraUsageDescription": {
+                                            "type": "string",
+                                            "title": "%properties.plus.properties.distribute.properties.apple.properties.privacydescription.properties.nscamerausagedescription.title%"
+                                        },
+                                        "NSMicrophoneUsageDescription": {
+                                            "type": "string",
+                                            "title": "%properties.plus.properties.distribute.properties.apple.properties.privacydescription.properties.nsmicrophoneusagedescription.title%"
+                                        },
+                                        "NSLocationWhenInUseUsageDescription": {
+                                            "type": "string",
+                                            "title": "%properties.plus.properties.distribute.properties.apple.properties.privacydescription.properties.nslocationwheninuseusagedescription.title%"
+                                        },
+                                        "NSLocationAlwaysUsageDescription": {
+                                            "type": "string",
+                                            "title": "%properties.plus.properties.distribute.properties.apple.properties.privacydescription.properties.nslocationalwaysusagedescription.title%"
+                                        },
+                                        "NSLocationAlwaysAndWhenInUseUsageDescription": {
+                                            "type": "string",
+                                            "title": "%properties.plus.properties.distribute.properties.apple.properties.privacydescription.properties.nslocationalwaysandwheninuseusagedescription.title%",
+                                            "description": "%properties.plus.properties.distribute.properties.apple.properties.privacydescription.properties.nslocationalwaysandwheninuseusagedescription.description%"
+                                        },
+                                        "NSCalendarsUsageDescription": {
+                                            "type": "string",
+                                            "title": "%properties.plus.properties.distribute.properties.apple.properties.privacydescription.properties.nscalendarsusagedescription.title%"
+                                        },
+                                        "NSContactsUsageDescription": {
+                                            "type": "string",
+                                            "title": "%properties.plus.properties.distribute.properties.apple.properties.privacydescription.properties.nscontactsusagedescription.title%"
+                                        },
+                                        "NSBluetoothPeripheralUsageDescription": {
+                                            "type": "string",
+                                            "title": "%properties.plus.properties.distribute.properties.apple.properties.privacydescription.properties.nsbluetoothperipheralusagedescription.title%"
+                                        },
+                                        "NSBluetoothAlwaysUsageDescription": {
+                                            "type": "string",
+                                            "title": "%properties.plus.properties.distribute.properties.apple.properties.privacydescription.properties.nsbluetoothalwaysusagedescription.title%",
+                                            "description": "%properties.plus.properties.distribute.properties.apple.properties.privacydescription.properties.nsbluetoothalwaysusagedescription.description%"
+                                        },
+                                        "NSSpeechRecognitionUsageDescription": {
+                                            "type": "string",
+                                            "title": "%properties.plus.properties.distribute.properties.apple.properties.privacydescription.properties.nsspeechrecognitionusagedescription.title%",
+                                            "description": "%properties.plus.properties.distribute.properties.apple.properties.privacydescription.properties.nsspeechrecognitionusagedescription.description%"
+                                        },
+                                        "NSRemindersUsageDescription": {
+                                            "type": "string",
+                                            "title": "%properties.plus.properties.distribute.properties.apple.properties.privacydescription.properties.nsremindersusagedescription.title%"
+                                        },
+                                        "NSMotionUsageDescription": {
+                                            "type": "string",
+                                            "title": "%properties.plus.properties.distribute.properties.apple.properties.privacydescription.properties.nsmotionusagedescription.title%"
+                                        },
+                                        "NSHealthUpdateUsageDescription": {
+                                            "type": "string",
+                                            "title": "%properties.plus.properties.distribute.properties.apple.properties.privacydescription.properties.nshealthupdateusagedescription.title%"
+                                        },
+                                        "NSHealthShareUsageDescription": {
+                                            "type": "string",
+                                            "title": "%properties.plus.properties.distribute.properties.apple.properties.privacydescription.properties.nshealthshareusagedescription.title%"
+                                        },
+                                        "NSAppleMusicUsageDescription": {
+                                            "type": "string",
+                                            "title": "%properties.plus.properties.distribute.properties.apple.properties.privacydescription.properties.nsapplemusicusagedescription.title%"
+                                        },
+                                        "NFCReaderUsageDescription": {
+                                            "type": "string",
+                                            "title": "%properties.plus.properties.distribute.properties.apple.properties.privacydescription.properties.nfcreaderusagedescription.title%"
+                                        },
+                                        "NSHealthClinicalHealthRecordsShareUsageDescription": {
+                                            "type": "string",
+                                            "title": "%properties.plus.properties.distribute.properties.apple.properties.privacydescription.properties.nshealthclinicalhealthrecordsshareusagedescription.title%"
+                                        },
+                                        "NSHomeKitUsageDescription": {
+                                            "type": "string",
+                                            "title": "%properties.plus.properties.distribute.properties.apple.properties.privacydescription.properties.nshomekitusagedescription.title%"
+                                        },
+                                        "NSSiriUsageDescription": {
+                                            "type": "string",
+                                            "title": "%properties.plus.properties.distribute.properties.apple.properties.privacydescription.properties.nssiriusagedescription.title%"
+                                        },
+                                        "NSFaceIDUsageDescription": {
+                                            "type": "string",
+                                            "title": "%properties.plus.properties.distribute.properties.apple.properties.privacydescription.properties.nsfaceidusagedescription.title%"
+                                        },
+                                        "NSLocalNetworkUsageDescription": {
+                                            "type": "string",
+                                            "title": "%properties.plus.properties.distribute.properties.apple.properties.privacydescription.properties.nslocalnetworkusagedescription.title%"
+                                        },
+                                        "NSUserTrackingUsageDescription": {
+                                            "type": "string",
+                                            "title": "%properties.plus.properties.distribute.properties.apple.properties.privacydescription.properties.nsusertrackingusagedescription.title%",
+                                            "description": "%properties.plus.properties.distribute.properties.apple.properties.privacydescription.properties.nsusertrackingusagedescription.description%"
+                                        }
+                                    }
+                                },
+                                "urltypes": {
+                                    "type": "string",
+                                    "title": "%properties.plus.properties.distribute.properties.apple.properties.urltypes.title%",
+                                    "description": "%properties.plus.properties.distribute.properties.apple.properties.urltypes.description%"
+                                },
+                                "capabilities": {
+                                    "type": "object",
+                                    "properties": {
+                                        "entitlements": {
+                                            "type": "object",
+                                            "properties": {
+                                                "com.apple.developer.associated-domains": {
+                                                    "type": "array",
+                                                    "title": "%properties.plus.properties.distribute.properties.apple.properties.capabilities.properties.entitlements.properties.com.apple.developer.associated-domains.title%",
+                                                    "description": "%properties.plus.properties.distribute.properties.apple.properties.capabilities.properties.entitlements.properties.com.apple.developer.associated-domains.description%",
+                                                    "items": {
+                                                        "type": "string"
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                },
+                                "urlschemewhitelist": {
+                                    "type": "string",
+                                    "title": "%properties.plus.properties.distribute.properties.apple.properties.urlschemewhitelist.title%",
+                                    "description": "%properties.plus.properties.distribute.properties.apple.properties.urlschemewhitelist.description%"
+                                },
+                                "UIBackgroundModes": {
+                                    "type": "string",
+                                    "title": "%properties.plus.properties.distribute.properties.apple.properties.uibackgroundmodes.title%",
+                                    "description": "%properties.plus.properties.distribute.properties.apple.properties.uibackgroundmodes.description%"
+                                },
+                                "idfa": {
+                                    "type": "boolean",
+                                    "default": true,
+                                    "title": "%properties.plus.properties.distribute.properties.apple.properties.idfa.title%",
+                                    "description": "%properties.plus.properties.distribute.properties.apple.properties.idfa.description%"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,90 @@
+{
+  "name": "previewImage",
+  "description": "previewImage图片预览",
+  "attributes": [
+    {
+      "name": "src",
+      "type": "string",
+      "uniPlatform": {}
+    },
+    {
+      "name": "index",
+      "type": "number",
+      "uniPlatform": {}
+    },
+    {
+      "name": "longPressAction",
+      "type": "Object as PropType<LongPressActionsOptions | null>"
+    },
+    {
+      "name": "tips",
+      "type": "Object as PropType<UTSJSONObject | null>",
+      "uniPlatform": {}
+    },
+    {
+      "name": "reset",
+      "type": "boolean",
+      "uniPlatform": {}
+    },
+    {
+      "name": "long-press-action",
+      "type": "Object as PropType<LongPressActionsOptions | null>",
+      "uniPlatform": {}
+    },
+    {
+      "name": "urls",
+      "type": "Array as PropType<Array<string> | null>",
+      "uniPlatform": {}
+    },
+    {
+      "name": "current",
+      "type": "number",
+      "uniPlatform": {}
+    },
+    {
+      "name": "reset-current",
+      "type": "number",
+      "uniPlatform": {}
+    },
+    {
+      "name": "loop",
+      "type": "boolean",
+      "uniPlatform": {}
+    },
+    {
+      "name": "disable-touch",
+      "type": "boolean",
+      "uniPlatform": {}
+    },
+    {
+      "name": "number-indicator",
+      "type": "string",
+      "uniPlatform": {}
+    },
+    {
+      "name": "indicator-index",
+      "type": "number",
+      "uniPlatform": {}
+    },
+    {
+      "name": "indicator",
+      "type": "string",
+      "uniPlatform": {}
+    },
+    {
+      "name": "[event]previewImageChanged",
+      "type": "Event",
+      "uniPlatform": {}
+    },
+    {
+      "name": "[event]previewImageFinish",
+      "type": "Event",
+      "uniPlatform": {}
+    },
+    {
+      "name": "reset-on-src-change",
+      "type": "boolean",
+      "uniPlatform": {}
+    }
+  ]
+}

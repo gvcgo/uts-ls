@@ -1,0 +1,1 @@
+const vueEncryptionTools=require("../vueservice/out/vue/vueEncryptionTools.js");vueEncryptionTools.encrypt.cmdDoAll();

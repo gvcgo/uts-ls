@@ -2,25 +2,22 @@
      表示“非数字”（Not-A-Number）。和 NaN 相同。
      在相等比较中，NaN不等于任何值，包括它自己。要测试一个值是否等于NaN，使用isNaN函数。
 
-     @tutorial https://uniapp.dcloud.net.cn/uts/buildin-object-api/global.html#NaN
+     @tutorial https://doc.dcloud.net.cn/uni-app-x/uts/buildin-object-api/global.html#nan
      @uniPlatform {
         "app": {
             "android": {
-               "osVer": "5.0",
                "uniVer": "√",
                "unixVer": "3.9",
                "uniUtsPlugin": "3.9",
                "unixUtsPlugin": "3.9"
             },
             "ios": {
-               "osVer": "x",
                "uniVer": "x",
                "unixVer": "x",
                "uniUtsPlugin": "x",
                "unixUtsPlugin": "x"
             },
             "harmony": {
-               "osVer": "5.0.0",
                "uniVer": "√",
                "unixVer": "4.61",
                "uniUtsPlugin": "√",
@@ -44,25 +41,22 @@ declare var NaN: number;
 /**
      全局属性 Infinity 是一个数值，表示无穷大。
 
-     @tutorial https://uniapp.dcloud.net.cn/uts/buildin-object-api/global.html#Infinity
+     @tutorial https://doc.dcloud.net.cn/uni-app-x/uts/buildin-object-api/global.html#infinity
      @uniPlatform {
         "app": {
             "android": {
-               "osVer": "x",
                "uniVer": "√",
                "unixVer": "x",
                "uniUtsPlugin": "x",
                "unixUtsPlugin": "x"
             },
             "ios": {
-               "osVer": "x",
                "uniVer": "x",
                "unixVer": "x",
                "uniUtsPlugin": "x",
                "unixUtsPlugin": "x"
             },
             "harmony": {
-               "osVer": "5.0.0",
                "uniVer": "√",
                "unixVer": "4.61",
                "uniUtsPlugin": "√",
@@ -84,32 +78,29 @@ declare var NaN: number;
    */
 declare var Infinity: number;
 
-declare type RequestAnimationFrameCallback = (task: number) => void
+declare type RequestAnimationFrameCallback = (timestamp: number) => void
 
 
 /**
   eval() 函数会将传入的字符串当做 JavaScript 代码进行执行。
   @param x 一个表示 JavaScript 表达式、语句或一系列语句的字符串。表达式可以包含变量与已存在对象的属性。
-  @tutorial https://uniapp.dcloud.net.cn/uts/buildin-object-api/eval.html
+  @tutorial https://doc.dcloud.net.cn/uni-app-x/uts/buildin-object-api/global.html#eval
   @uniPlatform
   {
     "app": {
       "android": {
-        "osVer": "5.0",
         "uniVer": "√",
         "uniUtsPlugin": "x",
         "unixVer": "x",
         "unixUtsPlugin": "x"
       },
       "ios": {
-        "osVer": "x",
         "uniVer": "x",
         "unixVer": "x",
         "uniUtsPlugin": "x",
         "unixUtsPlugin": "x"
       },
       "harmony": {
-          "osVer": "5.0.0",
           "uniVer": "√",
           "unixVer": "x",
           "uniUtsPlugin": "√",
@@ -142,21 +133,18 @@ declare function eval(x: string): any;
   {
     "app": {
       "android": {
-        "osVer": "5.0",
         "uniVer": "√",
         "uniUtsPlugin": "3.91",
         "unixVer": "3.91",
         "unixUtsPlugin": "3.91"
       },
       "ios": {
-        "osVer": "12.0",
         "uniVer": "√",
         "uniUtsPlugin": "4.11",
         "unixVer": "4.11",
         "unixUtsPlugin": "4.11"
       },
       "harmony": {
-          "osVer": "5.0.0",
           "uniVer": "√",
           "unixVer": "4.61",
           "uniUtsPlugin": "√",
@@ -188,21 +176,18 @@ declare function parseInt(string: string, radix?: number): number;
   {
     "app": {
       "android": {
-        "osVer": "5.0",
         "uniVer": "√",
         "uniUtsPlugin": "3.91",
         "unixVer": "3.91",
         "unixUtsPlugin": "3.91"
       },
       "ios": {
-        "osVer": "12.0",
         "uniVer": "√",
         "uniUtsPlugin": "4.11",
         "unixVer": "4.11",
         "unixUtsPlugin": "4.11"
       },
       "harmony": {
-          "osVer": "5.0.0",
           "uniVer": "√",
           "unixVer": "4.61",
           "uniUtsPlugin": "√",
@@ -234,21 +219,18 @@ declare function parseFloat(string: string): number;
   {
     "app": {
       "android": {
-        "osVer": "5.0",
         "uniVer": "√",
         "uniUtsPlugin": "3.91",
         "unixVer": "3.91",
         "unixUtsPlugin": "3.91"
       },
       "ios": {
-        "osVer": "12.0",
         "uniVer": "√",
         "uniUtsPlugin": "4.11",
         "unixVer": "4.11",
         "unixUtsPlugin": "4.11"
       },
       "harmony": {
-          "osVer": "5.0.0",
           "uniVer": "√",
           "unixVer": "4.61",
           "uniUtsPlugin": "√",
@@ -280,21 +262,18 @@ declare function isNaN(number: number): boolean;
   {
     "app": {
       "android": {
-        "osVer": "5.0",
         "uniVer": "√",
         "uniUtsPlugin": "3.91",
         "unixVer": "3.91",
         "unixUtsPlugin": "3.91"
       },
       "ios": {
-        "osVer": "12.0",
         "uniVer": "√",
         "uniUtsPlugin": "4.11",
         "unixVer": "4.11",
         "unixUtsPlugin": "4.11"
       },
       "harmony": {
-          "osVer": "5.0.0",
           "uniVer": "√",
           "unixVer": "4.61",
           "uniUtsPlugin": "√",
@@ -326,21 +305,18 @@ declare function isFinite(number: number): boolean;
   {
     "app": {
       "android": {
-        "osVer": "5.0",
         "uniVer": "√",
         "uniUtsPlugin": "3.91",
         "unixVer": "3.91",
         "unixUtsPlugin": "3.91"
       },
       "ios": {
-        "osVer": "12.0",
         "uniVer": "√",
         "uniUtsPlugin": "4.11",
         "unixVer": "4.11",
         "unixUtsPlugin": "4.11"
       },
       "harmony": {
-          "osVer": "5.0.0",
           "uniVer": "√",
           "unixVer": "4.61",
           "uniUtsPlugin": "√",
@@ -372,21 +348,18 @@ declare function decodeURI(encodedURI: string): string | null;
   {
     "app": {
       "android": {
-        "osVer": "5.0",
         "uniVer": "√",
         "uniUtsPlugin": "3.91",
         "unixVer": "3.91",
         "unixUtsPlugin": "3.91"
       },
       "ios": {
-        "osVer": "12.0",
         "uniVer": "√",
         "uniUtsPlugin": "4.11",
         "unixVer": "4.11",
         "unixUtsPlugin": "4.11"
       },
       "harmony": {
-          "osVer": "5.0.0",
           "uniVer": "√",
           "unixVer": "4.61",
           "uniUtsPlugin": "√",
@@ -418,21 +391,18 @@ declare function decodeURIComponent(encodedURIComponent: string): string | null;
   {
     "app": {
       "android": {
-        "osVer": "5.0",
         "uniVer": "√",
         "uniUtsPlugin": "3.91",
         "unixVer": "3.91",
         "unixUtsPlugin": "3.91"
       },
       "ios": {
-        "osVer": "12.0",
         "uniVer": "√",
         "uniUtsPlugin": "4.11",
         "unixVer": "4.11",
         "unixUtsPlugin": "4.11"
       },
       "harmony": {
-          "osVer": "5.0.0",
           "uniVer": "√",
           "unixVer": "4.61",
           "uniUtsPlugin": "√",
@@ -464,21 +434,18 @@ declare function encodeURI(uri: string): string | null;
   {
     "app": {
       "android": {
-        "osVer": "5.0",
         "uniVer": "√",
         "uniUtsPlugin": "3.91",
         "unixVer": "3.91",
         "unixUtsPlugin": "3.91"
       },
       "ios": {
-        "osVer": "12.0",
         "uniVer": "√",
         "uniUtsPlugin": "4.11",
         "unixVer": "4.11",
         "unixUtsPlugin": "4.11"
       },
       "harmony": {
-          "osVer": "5.0.0",
           "uniVer": "√",
           "unixVer": "4.61",
           "uniUtsPlugin": "√",
@@ -510,25 +477,24 @@ declare function encodeURIComponent(uriComponent: string): string | null;
   {
     "app": {
       "android": {
-        "osVer": "5.0",
         "uniVer": "√",
         "uniUtsPlugin": "4.25",
         "unixVer": "4.25",
+        "unixVaporVer": "5.21",
         "unixUtsPlugin": "4.25"
       },
       "ios": {
-        "osVer": "12.0",
         "uniVer": "4.61",
         "uniUtsPlugin": "4.61",
         "unixVer": "4.61",
         "unixUtsPlugin": "4.61"
       },
       "harmony": {
-          "osVer": "5.0.0",
           "uniVer": "√",
-          "unixVer": "4.61",
-          "uniUtsPlugin": "√",
-          "unixUtsPlugin": "4.61"
+          "unixVer": "x",
+          "unixVaporVer": "x",
+          "uniUtsPlugin": "x",
+          "unixUtsPlugin": "x"
       }
     },
     "web": {
@@ -549,25 +515,24 @@ declare function atob(encodedData: string): string
   {
     "app": {
       "android": {
-        "osVer": "5.0",
         "uniVer": "√",
         "uniUtsPlugin": "4.25",
         "unixVer": "4.25",
+        "unixVaporVer": "5.21",
         "unixUtsPlugin": "4.25"
       },
       "ios": {
-        "osVer": "12.0",
         "uniVer": "4.61",
         "uniUtsPlugin": "4.61",
         "unixVer": "4.61",
         "unixUtsPlugin": "4.61"
       },
       "harmony": {
-          "osVer": "5.0.0",
           "uniVer": "√",
-          "unixVer": "4.61",
-          "uniUtsPlugin": "√",
-          "unixUtsPlugin": "4.61"
+          "unixVer": "x",
+          "uniUtsPlugin": "x",
+          "unixVaporVer": "x",
+          "unixUtsPlugin": "x"
       }
     },
     "web": {
@@ -585,21 +550,18 @@ declare function btoa(stringToEncode: string): string
   {
     "app": {
       "android": {
-        "osVer": "5.0",
         "uniVer": "x",
         "uniUtsPlugin": "x",
         "unixVer": "4.25",
         "unixUtsPlugin": "4.25"
       },
       "ios": {
-        "osVer": "12.0",
         "uniVer": "x",
         "uniUtsPlugin": "x",
         "unixVer": "4.25",
         "unixUtsPlugin": "x"
       },
       "harmony": {
-        "osVer": "5.0.0",
         "uniVer": "x",
         "unixVer": "4.61"
       }
@@ -626,21 +588,18 @@ declare function requestAnimationFrame(callback: RequestAnimationFrameCallback):
   {
     "app": {
       "android": {
-        "osVer": "5.0",
         "uniVer": "x",
         "uniUtsPlugin": "x",
         "unixVer": "4.25",
         "unixUtsPlugin": "4.25"
       },
       "ios": {
-        "osVer": "12.0",
         "uniVer": "x",
         "uniUtsPlugin": "x",
         "unixVer": "4.25",
         "unixUtsPlugin": "x"
       },
       "harmony": {
-        "osVer": "5.0.0",
         "uniVer": "x",
         "unixVer": "4.61"
       }

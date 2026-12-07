@@ -29,7 +29,11 @@
             "weixin": {
               "hostVer": "√",
               "uniVer": "√",
-              "unixVer": "-"
+              "unixVer": "√"
+            },
+            "alipay": {
+              "uniVer": "√",
+              "unixVer": "5.31"
             }
           },
           "web": {
@@ -40,31 +44,38 @@
       },
       {
         "label": "prevent",
-        "documentation": "提交事件将不再重新加载页面",
+        "documentation": "阻止事件的默认行为（例如阻止链接跳转或表单提交）",
         "i18nKey": "eventModifiers.prevent.documentation",
         "uniPlatform": {
           "app": {
             "android": {
               "osVer": "5.0",
               "uniVer": "x",
-              "unixVer": "x"
+              "unixVer": "4.51",
+              "unixVaporVer": "5.21"
             },
             "ios": {
               "osVer": "10.0",
               "uniVer": "x",
-              "unixVer": "x"
+              "unixVer": "4.51",
+              "unixVaporVer": "5.11"
             },
             "harmony": {
               "osVer": "5.0.0",
               "uniVer": "x",
-              "unixVer": "x"
+              "unixVer": "x",
+              "unixVaporVer": "5.0"
             }
           },
           "mp": {
             "weixin": {
               "hostVer": "√",
               "uniVer": "x",
-              "unixVer": "-"
+              "unixVer": "√"
+            },
+            "alipay": {
+              "uniVer": "x",
+              "unixVer": "5.31"
             }
           },
           "web": {
@@ -99,7 +110,11 @@
             "weixin": {
               "hostVer": "√",
               "uniVer": "x",
-              "unixVer": "-"
+              "unixVer": "x"
+            },
+            "alipay": {
+              "uniVer": "x",
+              "unixVer": "x"
             }
           },
           "web": {
@@ -134,7 +149,11 @@
             "weixin": {
               "hostVer": "√",
               "uniVer": "x",
-              "unixVer": "-"
+              "unixVer": "x"
+            },
+            "alipay": {
+              "uniVer": "x",
+              "unixVer": "x"
             }
           },
           "web": {
@@ -169,7 +188,11 @@
             "weixin": {
               "hostVer": "√",
               "uniVer": "x",
-              "unixVer": "-"
+              "unixVer": "x"
+            },
+            "alipay": {
+              "uniVer": "x",
+              "unixVer": "x"
             }
           },
           "web": {
@@ -204,7 +227,11 @@
             "weixin": {
               "hostVer": "√",
               "uniVer": "x",
-              "unixVer": "-"
+              "unixVer": "x"
+            },
+            "alipay": {
+              "uniVer": "x",
+              "unixVer": "x"
             }
           },
           "web": {
@@ -244,7 +271,11 @@
             "weixin": {
               "hostVer": "√",
               "uniVer": "x",
-              "unixVer": "-"
+              "unixVer": "x"
+            },
+            "alipay": {
+              "uniVer": "x",
+              "unixVer": "x"
             }
           },
           "web": {
@@ -279,7 +310,11 @@
             "weixin": {
               "hostVer": "√",
               "uniVer": "x",
-              "unixVer": "-"
+              "unixVer": "x"
+            },
+            "alipay": {
+              "uniVer": "x",
+              "unixVer": "x"
             }
           },
           "web": {
@@ -314,7 +349,11 @@
             "weixin": {
               "hostVer": "√",
               "uniVer": "x",
-              "unixVer": "-"
+              "unixVer": "x"
+            },
+            "alipay": {
+              "uniVer": "x",
+              "unixVer": "x"
             }
           },
           "web": {
@@ -349,7 +388,11 @@
             "weixin": {
               "hostVer": "√",
               "uniVer": "x",
-              "unixVer": "-"
+              "unixVer": "x"
+            },
+            "alipay": {
+              "uniVer": "x",
+              "unixVer": "x"
             }
           },
           "web": {
@@ -384,7 +427,11 @@
             "weixin": {
               "hostVer": "√",
               "uniVer": "x",
-              "unixVer": "-"
+              "unixVer": "x"
+            },
+            "alipay": {
+              "uniVer": "x",
+              "unixVer": "x"
             }
           },
           "web": {
@@ -419,7 +466,11 @@
             "weixin": {
               "hostVer": "√",
               "uniVer": "x",
-              "unixVer": "-"
+              "unixVer": "x"
+            },
+            "alipay": {
+              "uniVer": "x",
+              "unixVer": "x"
             }
           },
           "web": {
@@ -454,7 +505,11 @@
             "weixin": {
               "hostVer": "√",
               "uniVer": "x",
-              "unixVer": "-"
+              "unixVer": "x"
+            },
+            "alipay": {
+              "uniVer": "x",
+              "unixVer": "x"
             }
           },
           "web": {
@@ -489,7 +544,11 @@
             "weixin": {
               "hostVer": "√",
               "uniVer": "x",
-              "unixVer": "-"
+              "unixVer": "x"
+            },
+            "alipay": {
+              "uniVer": "x",
+              "unixVer": "x"
             }
           },
           "web": {
@@ -524,7 +583,11 @@
             "weixin": {
               "hostVer": "√",
               "uniVer": "x",
-              "unixVer": "-"
+              "unixVer": "x"
+            },
+            "alipay": {
+              "uniVer": "x",
+              "unixVer": "x"
             }
           },
           "web": {
@@ -564,7 +627,11 @@
             "weixin": {
               "hostVer": "√",
               "uniVer": "x",
-              "unixVer": "-"
+              "unixVer": "x"
+            },
+            "alipay": {
+              "uniVer": "x",
+              "unixVer": "x"
             }
           },
           "web": {
@@ -599,7 +666,11 @@
             "weixin": {
               "hostVer": "√",
               "uniVer": "x",
-              "unixVer": "-"
+              "unixVer": "x"
+            },
+            "alipay": {
+              "uniVer": "x",
+              "unixVer": "x"
             }
           },
           "web": {
@@ -634,7 +705,11 @@
             "weixin": {
               "hostVer": "√",
               "uniVer": "x",
-              "unixVer": "-"
+              "unixVer": "x"
+            },
+            "alipay": {
+              "uniVer": "x",
+              "unixVer": "x"
             }
           },
           "web": {
@@ -674,7 +749,11 @@
             "weixin": {
               "hostVer": "√",
               "uniVer": "x",
-              "unixVer": "-"
+              "unixVer": "x"
+            },
+            "alipay": {
+              "uniVer": "x",
+              "unixVer": "x"
             }
           },
           "web": {
@@ -709,7 +788,11 @@
             "weixin": {
               "hostVer": "√",
               "uniVer": "x",
-              "unixVer": "-"
+              "unixVer": "x"
+            },
+            "alipay": {
+              "uniVer": "x",
+              "unixVer": "x"
             }
           },
           "web": {
@@ -744,7 +827,11 @@
             "weixin": {
               "hostVer": "√",
               "uniVer": "x",
-              "unixVer": "-"
+              "unixVer": "x"
+            },
+            "alipay": {
+              "uniVer": "x",
+              "unixVer": "x"
             }
           },
           "web": {
@@ -779,7 +866,11 @@
             "weixin": {
               "hostVer": "√",
               "uniVer": "x",
-              "unixVer": "-"
+              "unixVer": "x"
+            },
+            "alipay": {
+              "uniVer": "x",
+              "unixVer": "x"
             }
           },
           "web": {
@@ -814,7 +905,11 @@
             "weixin": {
               "hostVer": "√",
               "uniVer": "x",
-              "unixVer": "-"
+              "unixVer": "x"
+            },
+            "alipay": {
+              "uniVer": "x",
+              "unixVer": "x"
             }
           },
           "web": {
@@ -845,24 +940,31 @@
             "android": {
               "osVer": "5.0",
               "uniVer": "x",
-              "unixVer": "3.9"
+              "unixVer": "3.9",
+              "unixVaporVer": "5.36"
             },
             "ios": {
               "osVer": "10.0",
               "uniVer": "x",
-              "unixVer": "x"
+              "unixVer": "x",
+              "unixVaporVer": "5.36"
             },
             "harmony": {
               "osVer": "5.0.0",
               "uniVer": "x",
-              "unixVer": "x"
+              "unixVer": "x",
+              "unixVaporVer": "5.36"
             }
           },
           "mp": {
             "weixin": {
               "hostVer": "√",
               "uniVer": "x",
-              "unixVer": "-"
+              "unixVer": "x"
+            },
+            "alipay": {
+              "uniVer": "x",
+              "unixVer": "x"
             }
           },
           "web": {
@@ -879,24 +981,31 @@
             "android": {
               "osVer": "5.0",
               "uniVer": "x",
-              "unixVer": "3.9"
+              "unixVer": "3.9",
+              "unixVaporVer": "5.21"
             },
             "ios": {
               "osVer": "10.0",
               "uniVer": "x",
-              "unixVer": "x"
+              "unixVer": "x",
+              "unixVaporVer": "5.11"
             },
             "harmony": {
               "osVer": "5.0.0",
               "uniVer": "x",
-              "unixVer": "x"
+              "unixVer": "x",
+              "unixVaporVer": "5.0"
             }
           },
           "mp": {
             "weixin": {
               "hostVer": "√",
               "uniVer": "x",
-              "unixVer": "-"
+              "unixVer": "√"
+            },
+            "alipay": {
+              "uniVer": "x",
+              "unixVer": "5.31"
             }
           },
           "web": {
@@ -913,24 +1022,31 @@
             "android": {
               "osVer": "5.0",
               "uniVer": "x",
-              "unixVer": "3.9"
+              "unixVer": "3.9",
+              "unixVaporVer": "5.21"
             },
             "ios": {
               "osVer": "10.0",
               "uniVer": "x",
-              "unixVer": "x"
+              "unixVer": "x",
+              "unixVaporVer": "5.11"
             },
             "harmony": {
               "osVer": "5.0.0",
               "uniVer": "x",
-              "unixVer": "x"
+              "unixVer": "x",
+              "unixVaporVer": "5.0"
             }
           },
           "mp": {
             "weixin": {
               "hostVer": "√",
               "uniVer": "x",
-              "unixVer": "-"
+              "unixVer": "√"
+            },
+            "alipay": {
+              "uniVer": "x",
+              "unixVer": "5.31"
             }
           },
           "web": {

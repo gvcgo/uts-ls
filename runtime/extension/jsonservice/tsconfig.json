@@ -1,0 +1,20 @@
+{
+    "extends": "../shared.tsconfig.json",
+    "compilerOptions": {
+        "outDir": "./out",
+        "sourceMap": true,
+        "composite": true,
+        "declaration": true,
+        "declarationMap": true,
+        "rootDir": "./src"
+    },
+    "include": [
+        "src/extension.ts",
+        "src/server/**/*.ts",
+        "src/jsonHandler/**/*.ts",
+        "src/schemas/**/*.ts",
+        "src/utils/**/*.ts",
+        "../src/vscode-dts/vscode.d.ts",
+        "../src/vscode-dts/vscode.proposed.d.ts"
+    ]
+}

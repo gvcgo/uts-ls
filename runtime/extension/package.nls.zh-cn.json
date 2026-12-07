@@ -1,4 +1,5 @@
 {
+    "menu.uniapp.gotoPagesJson.name": "转到 pages.json",
     "menu.rebuidindex.name": "重新构建项目索引",
     "menu.references.findAllFileReferences.name": "文件查找引用",
     "menu.references.findUnicloudReferences.name": "Unicloud查找引用",
@@ -8,6 +9,5 @@
     "menu.utsJsonToType.toType.name":"json转换成Type",
     "select.target": "语法提示和校验平台选择...",
     "menu.checkFileSync.hxAndPm.name": "[debug] GET TEXT",
-    "menu.checkFileSync.pmAndLs.name": "[debug] 检查pm和ls文档同步",
-    "enable.conditional.compilation.graying.detail":"与当前目标平台不匹配的条件编译代码块将以灰色样式显示"
+    "menu.checkFileSync.pmAndLs.name": "[debug] 检查pm和ls文档同步"
 }

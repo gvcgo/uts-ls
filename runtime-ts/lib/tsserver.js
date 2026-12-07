@@ -39,8 +39,12 @@ projectService.getHostPreferences = function () {
   return preferences;
 };
 
-const indexPipe = process.env.UTS_LS_INDEX_PIPE || path.join(ROOT, ".data", "index.sock");
-fs.mkdirSync(path.dirname(indexPipe), { recursive: true });
+const indexPipe =
+  process.env.UTS_LS_INDEX_PIPE ||
+  (process.platform === "win32"
+    ? `\\\\.\\pipe\\uts-ls-${process.pid}`
+    : path.join(ROOT, ".data", "index.sock"));
+if (process.platform !== "win32") fs.mkdirSync(path.dirname(indexPipe), { recursive: true });
 const argv = process.argv;
 const serverMode = argv.indexOf("--serverMode");
 // The syntax server answers requests before the semantic server exists. It has
@@ -53,7 +57,7 @@ const extraArgs = [
   "--indexServerPipeName", indexPipe,
   "--indexServerType", isSyntaxServer ? "syntax" : "main",
   "--vscodeEnvAppData", process.env.UTS_LS_APPDATA || path.join(ROOT, ".data", "hx"),
-  "--appVersion", "4.87.0",
+  "--appVersion", "5.38.2026113003",
   "--clientProcessId", String(process.ppid)
 ];
 process.argv.push(...extraArgs);

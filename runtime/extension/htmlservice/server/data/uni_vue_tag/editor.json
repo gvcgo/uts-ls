@@ -7,21 +7,24 @@
   "attributes": [
     {
       "name": "read-only",
-      "description": {
-        "value": "设置编辑器为只读。",
-        "kind": "markdown"
-      },
+      "description": "设置编辑器为只读",
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
+            "osVer": "7.1.1",
             "uniVer": "√",
-            "unixVer": "x"
+            "unixVer": "5.08"
           },
           "ios": {
-            "osVer": "9.0",
             "uniVer": "√",
-            "unixVer": "x"
+            "unixVer": "5.08",
+            "unixVaporVer": "5.11"
+          },
+          "harmony": {
+            "osVer": "√",
+            "uniVer": "4.23",
+            "unixVer": "5.08",
+            "unixVaporVer": "5.08"
           }
         },
         "mp": {
@@ -31,8 +34,8 @@
             "unixVer": "4.41"
           },
           "alipay": {
-            "hostVer": "√",
-            "uniVer": "√",
+            "hostVer": "x",
+            "uniVer": "x",
             "unixVer": "x"
           },
           "baidu": {
@@ -71,25 +74,29 @@
           "unixVer": "4.0"
         }
       },
-      "type": "boolean"
+      "type": "boolean",
+      "defaultValue": false
     },
     {
       "name": "placeholder",
-      "description": {
-        "value": "提示信息。",
-        "kind": "markdown"
-      },
+      "description": "提示信息",
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
+            "osVer": "7.1.1",
             "uniVer": "√",
-            "unixVer": "x"
+            "unixVer": "5.08"
           },
           "ios": {
-            "osVer": "9.0",
             "uniVer": "√",
-            "unixVer": "x"
+            "unixVer": "5.08",
+            "unixVaporVer": "5.11"
+          },
+          "harmony": {
+            "osVer": "√",
+            "uniVer": "4.23",
+            "unixVer": "5.08",
+            "unixVaporVer": "5.08"
           }
         },
         "web": {
@@ -99,7 +106,7 @@
         "mp": {
           "weixin": {
             "hostVer": "2.7.0+",
-            "uniVer": "x",
+            "uniVer": "√",
             "unixVer": "4.41"
           },
           "alipay": {
@@ -139,25 +146,29 @@
           }
         }
       },
-      "type": "string"
+      "type": "string",
+      "defaultValue": ""
     },
     {
       "name": "show-img-size",
-      "description": {
-        "value": "点击图片时显示图片大小控件。",
-        "kind": "markdown"
-      },
+      "description": "点击图片时显示图片大小控件",
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
+            "osVer": "7.1.1",
             "uniVer": "√",
-            "unixVer": "x"
+            "unixVer": "5.08"
           },
           "ios": {
-            "osVer": "9.0",
             "uniVer": "√",
-            "unixVer": "x"
+            "unixVer": "5.08",
+            "unixVaporVer": "5.11"
+          },
+          "harmony": {
+            "osVer": "√",
+            "uniVer": "4.23",
+            "unixVer": "5.08",
+            "unixVaporVer": "5.08"
           }
         },
         "web": {
@@ -207,25 +218,29 @@
           }
         }
       },
-      "type": "boolean"
+      "type": "boolean",
+      "defaultValue": false
     },
     {
       "name": "show-img-toolbar",
-      "description": {
-        "value": "点击图片时显示工具栏控件。",
-        "kind": "markdown"
-      },
+      "description": "点击图片时显示工具栏控件",
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
+            "osVer": "7.1.1",
             "uniVer": "√",
-            "unixVer": "x"
+            "unixVer": "5.08"
           },
           "ios": {
-            "osVer": "9.0",
             "uniVer": "√",
-            "unixVer": "x"
+            "unixVer": "5.08",
+            "unixVaporVer": "5.11"
+          },
+          "harmony": {
+            "osVer": "√",
+            "uniVer": "4.23",
+            "unixVer": "5.08",
+            "unixVaporVer": "5.08"
           }
         },
         "web": {
@@ -275,25 +290,29 @@
           }
         }
       },
-      "type": "boolean"
+      "type": "boolean",
+      "defaultValue": false
     },
     {
       "name": "show-img-resize",
-      "description": {
-        "value": "点击图片时显示修改尺寸控件。",
-        "kind": "markdown"
-      },
+      "description": "点击图片时显示修改尺寸控件",
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
+            "osVer": "7.1.1",
             "uniVer": "√",
-            "unixVer": "x"
+            "unixVer": "5.08"
           },
           "ios": {
-            "osVer": "9.0",
             "uniVer": "√",
-            "unixVer": "x"
+            "unixVer": "5.08",
+            "unixVaporVer": "5.11"
+          },
+          "harmony": {
+            "osVer": "√",
+            "uniVer": "4.23",
+            "unixVer": "5.08",
+            "unixVaporVer": "5.08"
           }
         },
         "web": {
@@ -343,7 +362,8 @@
           }
         }
       },
-      "type": "string"
+      "type": "boolean",
+      "defaultValue": false
     },
     {
       "name": "[event]ready",
@@ -354,14 +374,17 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "√",
-            "unixVer": "x"
+            "unixVer": "5.08"
           },
           "ios": {
-            "osVer": "9.0",
             "uniVer": "√",
-            "unixVer": "x"
+            "unixVer": "5.08"
+          },
+          "harmony": {
+            "uniVer": "4.23",
+            "unixVer": "5.08",
+            "unixVaporVer": "5.08"
           }
         },
         "web": {
@@ -416,20 +439,23 @@
     {
       "name": "[event]focus",
       "description": {
-        "value": "编辑器聚焦时触发，event.detail = {html, text, delta}",
+        "value": "编辑器聚焦时触发",
         "kind": "markdown"
       },
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "√",
-            "unixVer": "x"
+            "unixVer": "5.08"
           },
           "ios": {
-            "osVer": "9.0",
             "uniVer": "√",
-            "unixVer": "x"
+            "unixVer": "5.08"
+          },
+          "harmony": {
+            "uniVer": "4.23",
+            "unixVer": "5.08",
+            "unixVaporVer": "5.08"
           }
         },
         "web": {
@@ -484,20 +510,23 @@
     {
       "name": "[event]blur",
       "description": {
-        "value": "编辑器失去焦点时触发，detail = {html, text, delta}",
+        "value": "编辑器失去焦点时触发",
         "kind": "markdown"
       },
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "√",
-            "unixVer": "x"
+            "unixVer": "5.08"
           },
           "ios": {
-            "osVer": "9.0",
             "uniVer": "√",
-            "unixVer": "x"
+            "unixVer": "5.08"
+          },
+          "harmony": {
+            "uniVer": "4.23",
+            "unixVer": "5.08",
+            "unixVaporVer": "5.08"
           }
         },
         "web": {
@@ -552,20 +581,23 @@
     {
       "name": "[event]input",
       "description": {
-        "value": "编辑器内容改变时触发，detail = {html, text, delta}",
+        "value": "编辑器内容改变时触发",
         "kind": "markdown"
       },
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "√",
-            "unixVer": "x"
+            "unixVer": "5.08"
           },
           "ios": {
-            "osVer": "9.0",
             "uniVer": "√",
-            "unixVer": "x"
+            "unixVer": "5.08"
+          },
+          "harmony": {
+            "uniVer": "4.23",
+            "unixVer": "5.08",
+            "unixVaporVer": "5.08"
           }
         },
         "web": {
@@ -626,14 +658,17 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "√",
-            "unixVer": "x"
+            "unixVer": "5.08"
           },
           "ios": {
-            "osVer": "9.0",
             "uniVer": "√",
-            "unixVer": "x"
+            "unixVer": "5.08"
+          },
+          "harmony": {
+            "uniVer": "4.23",
+            "unixVer": "5.08",
+            "unixVaporVer": "5.08"
           }
         },
         "web": {
@@ -692,19 +727,17 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "x",
             "uniVer": "x",
             "unixVer": "x"
           },
           "ios": {
-            "osVer": "x",
             "uniVer": "x",
             "unixVer": "x"
           },
           "harmony": {
-            "osVer": "x",
             "uniVer": "x",
-            "unixVer": "x"
+            "unixVer": "x",
+            "unixVaporVer": "x"
           }
         },
         "mp": {
@@ -754,24 +787,164 @@
           "unixVer": "x"
         }
       }
+    },
+    {
+      "name": "type",
+      "description": "输入类型，暂只支持<br>  \"none\": 聚焦时不弹出键盘",
+      "type": "\"none\"",
+      "defaultValue": null,
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "osVer": "8.0.0",
+            "uniVer": "x",
+            "unixVer": "5.08"
+          },
+          "ios": {
+            "uniVer": "x",
+            "unixVer": "5.08",
+            "unixVaporVer": "5.11"
+          },
+          "harmony": {
+            "osVer": "√",
+            "uniVer": "x",
+            "unixVer": "5.08",
+            "unixVaporVer": "5.08"
+          }
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "alipay": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "lark": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "qq": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "jd": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        },
+        "web": {
+          "uniVer": "x",
+          "unixVer": "4.0"
+        }
+      },
+      "values": [
+        {
+          "name": "none"
+        }
+      ]
+    },
+    {
+      "name": "name",
+      "description": "表单的控件名称，作为键值对的一部分与表单(form组件)一同提交",
+      "type": "string",
+      "uniPlatform": {
+        "app": {
+          "android": {
+            "uniVer": "√",
+            "unixVer": "5.08"
+          },
+          "ios": {
+            "uniVer": "√",
+            "unixVer": "5.08"
+          },
+          "harmony": {
+            "uniVer": "4.23",
+            "unixVer": "5.08",
+            "unixVaporVer": "5.08"
+          }
+        },
+        "web": {
+          "uniVer": "√",
+          "unixVer": "4.0"
+        },
+        "mp": {
+          "weixin": {
+            "hostVer": "2.7.0+",
+            "uniVer": "√",
+            "unixVer": "4.41"
+          },
+          "alipay": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "baidu": {
+            "hostVer": "x",
+            "uniVer": "x"
+          },
+          "toutiao": {
+            "hostVer": "x",
+            "uniVer": "x"
+          },
+          "lark": {
+            "hostVer": "x",
+            "uniVer": "x"
+          },
+          "qq": {
+            "hostVer": "x",
+            "uniVer": "x"
+          },
+          "kuaishou": {
+            "hostVer": "x",
+            "uniVer": "x"
+          },
+          "jd": {
+            "hostVer": "x",
+            "uniVer": "x"
+          }
+        }
+      }
     }
   ],
   "uniPlatform": {
     "app": {
       "android": {
-        "osVer": "5.0",
+        "osVer": "7.1.1",
         "uniVer": "√",
-        "unixVer": "x"
+        "unixVer": "5.08"
       },
       "ios": {
-        "osVer": "9.0",
         "uniVer": "√",
-        "unixVer": "x"
+        "unixVer": "5.08",
+        "unixVaporVer": "5.11"
       },
       "harmony": {
-        "osVer": "3.0",
+        "osVer": "√",
         "uniVer": "4.23",
-        "unixVer": "x"
+        "unixVer": "5.08",
+        "unixVaporVer": "5.08"
       }
     },
     "mp": {
@@ -827,6 +1000,11 @@
       "type": "uni-app",
       "name": "参见uni-app相关文档",
       "url": "https://uniapp.dcloud.io/component/editor.html"
+    },
+    {
+      "type": "uni-app-x",
+      "name": "参见uni-app x相关文档",
+      "url": "https://doc.dcloud.net.cn/uni-app-x/component/editor.html"
     },
     {
       "name": "微信小程序文档",

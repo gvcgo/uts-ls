@@ -37,6 +37,11 @@
                     "hostVer": "√",
                     "uniVer": "√",
                     "unixVer": "4.11"
+                  },
+                  "alipay": {
+                    "hostVer": "√",
+                    "uniVer": "√",
+                    "unixVer": "5.31"
                   }
                 },
                 "web": {
@@ -70,7 +75,12 @@
                   "weixin": {
                     "hostVer": "√",
                     "uniVer": "√",
-                    "unixVer": "-"
+                    "unixVer": "x"
+                  },
+                  "alipay": {
+                    "hostVer": "√",
+                    "uniVer": "√",
+                    "unixVer": "x"
                   }
                 },
                 "web": {
@@ -102,7 +112,12 @@
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "√",
-                "unixVer": "-"
+                "unixVer": "√"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "√",
+                "unixVer": "5.31"
               }
             },
             "web": {
@@ -123,24 +138,32 @@
           "android": {
             "osVer": "5.0",
             "uniVer": "√",
-            "unixVer": "3.9"
+            "unixVer": "3.9",
+            "unixVaporVer": "5.21"
           },
           "ios": {
             "osVer": "10.0",
             "uniVer": "√",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
             "osVer": "5.0.0",
             "uniVer": "4.23",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "mp": {
           "weixin": {
             "hostVer": "√",
             "uniVer": "√",
-            "unixVer": "-"
+            "unixVer": "√"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "5.31"
           }
         },
         "web": {
@@ -168,24 +191,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "√",
-                "unixVer": "3.9"
+                "unixVer": "3.9",
+                "unixVaporVer": "5.21"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "√",
-                "unixVer": "4.11"
+                "unixVer": "4.11",
+                "unixVaporVer": "5.11"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "4.23",
-                "unixVer": "4.61"
+                "unixVer": "4.61",
+                "unixVaporVer": "5.0"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "√",
-                "unixVer": "-"
+                "unixVer": "√"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "√",
+                "unixVer": "5.31"
               }
             },
             "web": {
@@ -207,17 +238,20 @@
           "android": {
             "osVer": "5.0",
             "uniVer": "√",
-            "unixVer": "3.9"
+            "unixVer": "3.9",
+            "unixVaporVer": "5.21"
           },
           "ios": {
             "osVer": "10.0",
             "uniVer": "√",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
             "osVer": "5.0.0",
             "uniVer": "4.23",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "mp": {
@@ -225,6 +259,11 @@
             "hostVer": "√",
             "uniVer": "√",
             "unixVer": "4.11"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "5.31"
           }
         },
         "web": {
@@ -245,24 +284,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "√",
-                "unixVer": "4.0"
+                "unixVer": "4.0",
+                "unixVaporVer": "5.21"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "√",
-                "unixVer": "4.11"
+                "unixVer": "4.11",
+                "unixVaporVer": "5.11"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "4.23",
-                "unixVer": "4.61"
+                "unixVer": "4.61",
+                "unixVaporVer": "5.0"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "√",
-                "unixVer": "-"
+                "unixVer": "√"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "√",
+                "unixVer": "5.31"
               }
             },
             "web": {
@@ -276,30 +323,38 @@
           "values": [
             {
               "name": "ts",
-              "description": "typescript",
+              "description": "TypeScript",
               "uniPlatform": {
                 "app": {
                   "android": {
                     "osVer": "5.0",
                     "uniVer": "√",
-                    "unixVer": "x"
+                    "unixVer": "x",
+                    "unixVaporVer": "5.31"
                   },
                   "ios": {
                     "osVer": "10.0",
                     "uniVer": "√",
-                    "unixVer": "x"
+                    "unixVer": "x",
+                    "unixVaporVer": "5.31"
                   },
                   "harmony": {
                     "osVer": "5.0.0",
                     "uniVer": "4.23",
-                    "unixVer": "x"
+                    "unixVer": "x",
+                    "unixVaporVer": "5.31"
                   }
                 },
                 "mp": {
                   "weixin": {
                     "hostVer": "√",
                     "uniVer": "√",
-                    "unixVer": "-"
+                    "unixVer": "√"
+                  },
+                  "alipay": {
+                    "hostVer": "√",
+                    "uniVer": "√",
+                    "unixVer": "5.31"
                   }
                 },
                 "web": {
@@ -333,12 +388,59 @@
                   "weixin": {
                     "hostVer": "√",
                     "uniVer": "√",
-                    "unixVer": "-"
+                    "unixVer": "√"
+                  },
+                  "alipay": {
+                    "hostVer": "√",
+                    "uniVer": "√",
+                    "unixVer": "5.31"
                   }
                 },
                 "web": {
                   "uniVer": "√",
                   "unixVer": "4.0"
+                }
+              }
+            },
+            {
+              "name": "js",
+              "description": "JavaScript",
+              "uniPlatform": {
+                "app": {
+                  "android": {
+                    "osVer": "5.0",
+                    "uniVer": "√",
+                    "unixVer": "x",
+                    "unixVaporVer": "5.31"
+                  },
+                  "ios": {
+                    "osVer": "10.0",
+                    "uniVer": "√",
+                    "unixVer": "x",
+                    "unixVaporVer": "5.31"
+                  },
+                  "harmony": {
+                    "osVer": "5.0.0",
+                    "uniVer": "4.23",
+                    "unixVer": "x",
+                    "unixVaporVer": "5.31"
+                  }
+                },
+                "mp": {
+                  "weixin": {
+                    "hostVer": "√",
+                    "uniVer": "√",
+                    "unixVer": "x"
+                  },
+                  "alipay": {
+                    "hostVer": "√",
+                    "uniVer": "√",
+                    "unixVer": "x"
+                  }
+                },
+                "web": {
+                  "uniVer": "√",
+                  "unixVer": "x"
                 }
               }
             }
@@ -365,7 +467,12 @@
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "√",
-                "unixVer": "-"
+                "unixVer": "√"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "√",
+                "unixVer": "5.31"
               }
             },
             "web": {
@@ -380,24 +487,32 @@
           "android": {
             "osVer": "5.0",
             "uniVer": "√",
-            "unixVer": "3.9"
+            "unixVer": "3.9",
+            "unixVaporVer": "5.21"
           },
           "ios": {
             "osVer": "10.0",
             "uniVer": "√",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
             "osVer": "5.0.0",
             "uniVer": "4.23",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "mp": {
           "weixin": {
             "hostVer": "√",
             "uniVer": "√",
-            "unixVer": "-"
+            "unixVer": "√"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "5.31"
           }
         },
         "web": {
@@ -437,7 +552,12 @@
                   "weixin": {
                     "hostVer": "√",
                     "uniVer": "√",
-                    "unixVer": "-"
+                    "unixVer": "√"
+                  },
+                  "alipay": {
+                    "hostVer": "√",
+                    "uniVer": "√",
+                    "unixVer": "5.31"
                   }
                 },
                 "web": {
@@ -470,7 +590,12 @@
                   "weixin": {
                     "hostVer": "√",
                     "uniVer": "√",
-                    "unixVer": "-"
+                    "unixVer": "√"
+                  },
+                  "alipay": {
+                    "hostVer": "√",
+                    "uniVer": "√",
+                    "unixVer": "5.31"
                   }
                 },
                 "web": {
@@ -503,7 +628,12 @@
                   "weixin": {
                     "hostVer": "√",
                     "uniVer": "√",
-                    "unixVer": "-"
+                    "unixVer": "√"
+                  },
+                  "alipay": {
+                    "hostVer": "√",
+                    "uniVer": "√",
+                    "unixVer": "5.31"
                   }
                 },
                 "web": {
@@ -535,7 +665,12 @@
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "√",
-                "unixVer": "-"
+                "unixVer": "√"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "√",
+                "unixVer": "5.31"
               }
             },
             "web": {
@@ -568,14 +703,20 @@
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "√",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "√",
+                "unixVer": "x"
               }
             },
             "web": {
               "uniVer": "√",
               "unixVer": "4.0"
             }
-          }
+          },
+          "type": "boolean"
         },
         {
           "name": "module",
@@ -601,7 +742,12 @@
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "√",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "√",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -616,24 +762,32 @@
           "android": {
             "osVer": "5.0",
             "uniVer": "√",
-            "unixVer": "3.9"
+            "unixVer": "3.9",
+            "unixVaporVer": "5.21"
           },
           "ios": {
             "osVer": "10.0",
             "uniVer": "√",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
             "osVer": "5.0.0",
             "uniVer": "4.23",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "mp": {
           "weixin": {
             "hostVer": "√",
             "uniVer": "√",
-            "unixVer": "-"
+            "unixVer": "√"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "5.31"
           }
         },
         "web": {
@@ -660,24 +814,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "4.0"
+                "unixVer": "4.0",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "4.11"
+                "unixVer": "4.11",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "4.61"
+                "unixVer": "4.61",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -698,24 +860,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "4.0"
+                "unixVer": "4.0",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "4.11"
+                "unixVer": "4.11",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "4.61"
+                "unixVer": "4.61",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -736,24 +906,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "4.0"
+                "unixVer": "4.0",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "4.11"
+                "unixVer": "4.11",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "4.61"
+                "unixVer": "4.61",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -775,29 +953,39 @@
           "android": {
             "osVer": "5.0",
             "uniVer": "x",
-            "unixVer": "4.0"
+            "unixVer": "4.0",
+            "unixVaporVer": "x"
           },
           "ios": {
             "osVer": "10.0",
             "uniVer": "x",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "x"
           },
           "harmony": {
             "osVer": "5.0.0",
             "uniVer": "x",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "x"
           }
         },
         "mp": {
           "weixin": {
             "hostVer": "√",
             "uniVer": "x",
-            "unixVer": "-"
+            "unixVer": "x",
+            "unixVaporVer": "x"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "x",
+            "unixVer": "x"
           }
         },
         "web": {
           "uniVer": "√",
-          "unixVer": "4.0"
+          "unixVer": "4.0",
+          "unixVaporVer": "x"
         }
       },
       "type": "string"
@@ -833,7 +1021,12 @@
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -866,14 +1059,20 @@
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
               "uniVer": "√",
               "unixVer": "4.0"
             }
-          }
+          },
+          "type": "boolean"
         }
       ],
       "references": [
@@ -904,7 +1103,12 @@
           "weixin": {
             "hostVer": "√",
             "uniVer": "x",
-            "unixVer": "-"
+            "unixVer": "x"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "x",
+            "unixVer": "x"
           }
         },
         "web": {
@@ -932,24 +1136,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -965,30 +1177,37 @@
             "kind": "markdown",
             "value": "是否在初始渲染时使用过渡。默认为 false。"
           },
-          "valueSet": "b",
           "uniPlatform": {
             "app": {
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -996,7 +1215,7 @@
               "unixVer": "4.0"
             }
           },
-          "type": "string"
+          "type": "boolean"
         },
         {
           "name": "css",
@@ -1004,30 +1223,37 @@
             "kind": "markdown",
             "value": "是否使用 CSS 过渡类。默认为 true。如果设置为 false，将只通过组件事件触发注册的 JavaScript 钩子。"
           },
-          "valueSet": "b",
           "uniPlatform": {
             "app": {
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -1035,7 +1261,7 @@
               "unixVer": "4.0"
             }
           },
-          "type": "string"
+          "type": "boolean"
         },
         {
           "name": "type",
@@ -1056,24 +1282,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -1102,24 +1336,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -1140,24 +1382,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -1174,24 +1424,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -1207,24 +1465,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -1240,24 +1506,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -1273,24 +1547,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -1306,24 +1588,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -1339,24 +1629,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -1372,24 +1670,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -1405,24 +1711,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -1438,24 +1752,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -1471,24 +1793,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -1504,24 +1834,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -1537,24 +1875,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -1570,24 +1916,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -1603,24 +1957,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -1636,24 +1998,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -1669,24 +2039,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -1702,24 +2080,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -1735,24 +2121,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -1768,24 +2162,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -1805,24 +2207,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -1847,19 +2257,32 @@
           "android": {
             "osVer": "5.0",
             "uniVer": "x",
-            "unixVer": "x"
+            "unixVer": "x",
+            "unixVaporVer": "x"
           },
           "ios": {
             "osVer": "10.0",
             "uniVer": "x",
-            "unixVer": "x"
+            "unixVer": "x",
+            "unixVaporVer": "x"
+          },
+          "harmony": {
+            "osVer": "5.0.0",
+            "uniVer": "x",
+            "unixVer": "x",
+            "unixVaporVer": "x"
           }
         },
         "mp": {
           "weixin": {
             "hostVer": "√",
             "uniVer": "x",
-            "unixVer": "-"
+            "unixVer": "x"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "x",
+            "unixVer": "x"
           }
         },
         "web": {
@@ -1887,24 +2310,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -1925,24 +2356,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -1963,24 +2402,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -1996,30 +2443,37 @@
             "kind": "markdown",
             "value": "是否在初始渲染时使用过渡。默认为 false。"
           },
-          "valueSet": "b",
           "uniPlatform": {
             "app": {
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -2027,7 +2481,7 @@
               "unixVer": "4.0"
             }
           },
-          "type": "string"
+          "type": "boolean"
         },
         {
           "name": "css",
@@ -2035,30 +2489,37 @@
             "kind": "markdown",
             "value": "是否使用 CSS 过渡类。默认为 true。如果设置为 false，将只通过组件事件触发注册的 JavaScript 钩子。"
           },
-          "valueSet": "b",
           "uniPlatform": {
             "app": {
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -2066,7 +2527,7 @@
               "unixVer": "4.0"
             }
           },
-          "type": "string"
+          "type": "boolean"
         },
         {
           "name": "type",
@@ -2087,24 +2548,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -2128,24 +2597,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -2162,24 +2639,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -2195,24 +2680,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -2228,24 +2721,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -2261,24 +2762,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -2294,24 +2803,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -2327,24 +2844,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -2360,24 +2885,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -2393,24 +2926,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -2426,24 +2967,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -2459,24 +3008,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -2492,24 +3049,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -2525,24 +3090,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -2558,24 +3131,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -2591,24 +3172,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -2624,24 +3213,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -2657,24 +3254,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -2690,24 +3295,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -2723,24 +3336,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -2756,24 +3377,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -2793,24 +3422,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -2827,24 +3464,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "x"
+                "unixVer": "x",
+                "unixVaporVer": "x"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -2865,19 +3510,32 @@
           "android": {
             "osVer": "5.0",
             "uniVer": "x",
-            "unixVer": "x"
+            "unixVer": "x",
+            "unixVaporVer": "x"
           },
           "ios": {
             "osVer": "10.0",
             "uniVer": "x",
-            "unixVer": "x"
+            "unixVer": "x",
+            "unixVaporVer": "x"
+          },
+          "harmony": {
+            "osVer": "5.0.0",
+            "uniVer": "x",
+            "unixVer": "x",
+            "unixVaporVer": "x"
           }
         },
         "mp": {
           "weixin": {
             "hostVer": "√",
             "uniVer": "x",
-            "unixVer": "-"
+            "unixVer": "x"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "x",
+            "unixVer": "x"
           }
         },
         "web": {
@@ -2905,24 +3563,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "4.0"
+                "unixVer": "4.0",
+                "unixVaporVer": "5.25"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "4.11"
+                "unixVer": "4.11",
+                "unixVaporVer": "5.25"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "4.61"
+                "unixVer": "4.61",
+                "unixVaporVer": "5.25"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
                 "uniVer": "x",
-                "unixVer": "-"
+                "unixVer": "x"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "x",
+                "unixVer": "x"
               }
             },
             "web": {
@@ -2943,24 +3609,32 @@
               "android": {
                 "osVer": "5.0",
                 "uniVer": "x",
-                "unixVer": "4.0"
+                "unixVer": "4.0",
+                "unixVaporVer": "5.25"
               },
               "ios": {
                 "osVer": "10.0",
                 "uniVer": "x",
-                "unixVer": "4.11"
+                "unixVer": "4.11",
+                "unixVaporVer": "5.25"
               },
               "harmony": {
                 "osVer": "5.0.0",
                 "uniVer": "x",
-                "unixVer": "4.61"
+                "unixVer": "4.61",
+                "unixVaporVer": "5.25"
               }
             },
             "mp": {
               "weixin": {
                 "hostVer": "√",
-                "uniVer": "x",
-                "unixVer": "-"
+                "uniVer": "5.14",
+                "unixVer": "5.14"
+              },
+              "alipay": {
+                "hostVer": "√",
+                "uniVer": "5.14",
+                "unixVer": "5.31"
               }
             },
             "web": {
@@ -2982,29 +3656,39 @@
           "android": {
             "osVer": "5.0",
             "uniVer": "x",
-            "unixVer": "4.0"
+            "unixVer": "4.0",
+            "unixVaporVer": "5.25"
           },
           "ios": {
             "osVer": "10.0",
             "uniVer": "x",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.25"
           },
           "harmony": {
             "osVer": "5.0.0",
             "uniVer": "x",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.25"
           }
         },
         "mp": {
           "weixin": {
             "hostVer": "√",
-            "uniVer": "x",
-            "unixVer": "-"
+            "uniVer": "5.14",
+            "unixVer": "5.14",
+            "unixVaporVer": "5.14"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "5.14",
+            "unixVer": "5.31"
           }
         },
         "web": {
           "uniVer": "√",
-          "unixVer": "4.0"
+          "unixVer": "4.0",
+          "unixVaporVer": "x"
         }
       },
       "type": "string"
@@ -3022,24 +3706,32 @@
           "android": {
             "osVer": "5.0",
             "uniVer": "√",
-            "unixVer": "x"
+            "unixVer": "x",
+            "unixVaporVer": "x"
           },
           "ios": {
             "osVer": "12.0",
             "uniVer": "√",
-            "unixVer": "x"
+            "unixVer": "x",
+            "unixVaporVer": "x"
           },
           "harmony": {
             "osVer": "5.0.0",
             "uniVer": "4.23",
-            "unixVer": "x"
+            "unixVer": "x",
+            "unixVaporVer": "x"
           }
         },
         "mp": {
           "weixin": {
             "hostVer": "√",
-            "uniVer": "x",
-            "unixVer": "-"
+            "uniVer": "√",
+            "unixVer": "√"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
           }
         },
         "web": {
@@ -3060,29 +3752,39 @@
           "android": {
             "osVer": "5.0",
             "uniVer": "√",
-            "unixVer": "3.99"
+            "unixVer": "3.99",
+            "unixVaporVer": "x"
           },
           "ios": {
             "osVer": "12.0",
             "uniVer": "√",
-            "unixVer": "x"
+            "unixVer": "x",
+            "unixVaporVer": "x"
           },
           "harmony": {
             "osVer": "5.0.0",
             "uniVer": "4.23",
-            "unixVer": "x"
+            "unixVer": "x",
+            "unixVaporVer": "x"
           }
         },
         "mp": {
           "weixin": {
             "hostVer": "√",
             "uniVer": "√",
-            "unixVer": "-"
+            "unixVer": "x",
+            "unixVaporVer": "x"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "x"
           }
         },
         "web": {
           "uniVer": "√",
-          "unixVer": "4.0"
+          "unixVer": "4.0",
+          "unixVaporVer": "x"
         }
       },
       "type": "string"
@@ -3098,17 +3800,20 @@
           "android": {
             "osVer": "5.0",
             "uniVer": "√",
-            "unixVer": "3.9"
+            "unixVer": "3.9",
+            "unixVaporVer": "5.21"
           },
           "ios": {
             "osVer": "10.0",
             "uniVer": "√",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
             "osVer": "5.0.0",
             "uniVer": "4.23",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "mp": {
@@ -3116,6 +3821,11 @@
             "hostVer": "√",
             "uniVer": "√",
             "unixVer": "4.11"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "5.31"
           }
         },
         "web": {
@@ -3136,17 +3846,20 @@
           "android": {
             "osVer": "5.0",
             "uniVer": "√",
-            "unixVer": "3.9"
+            "unixVer": "3.9",
+            "unixVaporVer": "5.21"
           },
           "ios": {
             "osVer": "10.0",
             "uniVer": "√",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
             "osVer": "5.0.0",
             "uniVer": "4.23",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "mp": {
@@ -3154,6 +3867,11 @@
             "hostVer": "√",
             "uniVer": "√",
             "unixVer": "4.11"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "5.31"
           }
         },
         "web": {
@@ -3175,17 +3893,20 @@
           "android": {
             "osVer": "5.0",
             "uniVer": "√",
-            "unixVer": "3.9"
+            "unixVer": "3.9",
+            "unixVaporVer": "5.21"
           },
           "ios": {
             "osVer": "10.0",
             "uniVer": "√",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
             "osVer": "5.0.0",
             "uniVer": "4.23",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "mp": {
@@ -3193,6 +3914,11 @@
             "hostVer": "√",
             "uniVer": "√",
             "unixVer": "4.11"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "5.31"
           }
         },
         "web": {
@@ -3213,17 +3939,20 @@
           "android": {
             "osVer": "5.0",
             "uniVer": "√",
-            "unixVer": "3.9"
+            "unixVer": "3.9",
+            "unixVaporVer": "5.21"
           },
           "ios": {
             "osVer": "10.0",
             "uniVer": "√",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
             "osVer": "5.0.0",
             "uniVer": "4.23",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "mp": {
@@ -3231,6 +3960,11 @@
             "hostVer": "√",
             "uniVer": "√",
             "unixVer": "4.11"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "5.31"
           }
         },
         "web": {
@@ -3251,17 +3985,20 @@
           "android": {
             "osVer": "5.0",
             "uniVer": "√",
-            "unixVer": "3.9"
+            "unixVer": "3.9",
+            "unixVaporVer": "5.21"
           },
           "ios": {
             "osVer": "10.0",
             "uniVer": "√",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
             "osVer": "5.0.0",
             "uniVer": "4.23",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "mp": {
@@ -3269,6 +4006,11 @@
             "hostVer": "√",
             "uniVer": "√",
             "unixVer": "4.11"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "5.31"
           }
         },
         "web": {
@@ -3289,17 +4031,20 @@
           "android": {
             "osVer": "5.0",
             "uniVer": "√",
-            "unixVer": "3.9"
+            "unixVer": "3.9",
+            "unixVaporVer": "5.21"
           },
           "ios": {
             "osVer": "10.0",
             "uniVer": "√",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
             "osVer": "5.0.0",
             "uniVer": "4.23",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "mp": {
@@ -3307,6 +4052,11 @@
             "hostVer": "√",
             "uniVer": "√",
             "unixVer": "4.11"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "5.31"
           }
         },
         "web": {
@@ -3327,17 +4077,20 @@
           "android": {
             "osVer": "5.0",
             "uniVer": "√",
-            "unixVer": "3.9"
+            "unixVer": "3.9",
+            "unixVaporVer": "5.21"
           },
           "ios": {
             "osVer": "10.0",
             "uniVer": "√",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
             "osVer": "5.0.0",
             "uniVer": "4.23",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "mp": {
@@ -3345,6 +4098,11 @@
             "hostVer": "√",
             "uniVer": "√",
             "unixVer": "4.11"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "5.31"
           }
         },
         "web": {
@@ -3365,17 +4123,20 @@
           "android": {
             "osVer": "5.0",
             "uniVer": "√",
-            "unixVer": "3.9"
+            "unixVer": "3.9",
+            "unixVaporVer": "5.21"
           },
           "ios": {
             "osVer": "10.0",
             "uniVer": "√",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
             "osVer": "5.0.0",
             "uniVer": "4.23",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "mp": {
@@ -3383,6 +4144,11 @@
             "hostVer": "√",
             "uniVer": "√",
             "unixVer": "4.11"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "5.31"
           }
         },
         "web": {
@@ -3403,29 +4169,39 @@
           "android": {
             "osVer": "5.0",
             "uniVer": "√",
-            "unixVer": "3.9"
+            "unixVer": "3.9",
+            "unixVaporVer": "5.21"
           },
           "ios": {
             "osVer": "10.0",
             "uniVer": "√",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
             "osVer": "5.0.0",
             "uniVer": "4.23",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "mp": {
           "weixin": {
             "hostVer": "√",
             "uniVer": "√",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "x"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "5.31"
           }
         },
         "web": {
           "uniVer": "√",
-          "unixVer": "4.0"
+          "unixVer": "4.0",
+          "unixVaporVer": "x"
         }
       },
       "type": "string"
@@ -3442,24 +4218,33 @@
           "android": {
             "osVer": "5.0",
             "uniVer": "√",
-            "unixVer": "3.99"
+            "unixVer": "3.99",
+            "unixVaporVer": "5.21"
           },
           "ios": {
             "osVer": "10.0",
             "uniVer": "√",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
             "osVer": "5.0.0",
             "uniVer": "4.23",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "mp": {
           "weixin": {
             "hostVer": "√",
             "uniVer": "x",
-            "unixVer": "-"
+            "unixVer": "x",
+            "unixVaporVer": "x"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "x",
+            "unixVer": "x"
           }
         },
         "web": {
@@ -3481,29 +4266,37 @@
           "android": {
             "osVer": "5.0",
             "uniVer": "x",
-            "unixVer": "x"
+            "unixVer": "x",
+            "unixVaporVer": "x"
           },
           "ios": {
             "osVer": "10.0",
             "uniVer": "x",
-            "unixVer": "x"
+            "unixVer": "x",
+            "unixVaporVer": "x"
           },
           "harmony": {
             "osVer": "5.0.0",
             "uniVer": "x",
-            "unixVer": "x"
+            "unixVer": "x",
+            "unixVaporVer": "x"
           }
         },
         "mp": {
           "weixin": {
             "hostVer": "√",
             "uniVer": "x",
-            "unixVer": "-"
+            "unixVer": "x"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "x",
+            "unixVer": "x"
           }
         },
         "web": {
           "uniVer": "√",
-          "unixVer": "4.0"
+          "unixVer": "x"
         }
       },
       "type": "string"
@@ -3520,24 +4313,32 @@
           "android": {
             "osVer": "5.0",
             "uniVer": "√",
-            "unixVer": "3.99"
+            "unixVer": "3.99",
+            "unixVaporVer": "5.21"
           },
           "ios": {
             "osVer": "10.0",
             "uniVer": "√",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
             "osVer": "5.0.0",
             "uniVer": "4.23",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "5.0"
           }
         },
         "mp": {
           "weixin": {
             "hostVer": "√",
             "uniVer": "x",
-            "unixVer": "-"
+            "unixVer": "x"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "x",
+            "unixVer": "x"
           }
         },
         "web": {
@@ -3558,29 +4359,39 @@
           "android": {
             "osVer": "5.0",
             "uniVer": "x",
-            "unixVer": "3.99"
+            "unixVer": "3.99",
+            "unixVaporVer": "x"
           },
           "ios": {
             "osVer": "10.0",
             "uniVer": "x",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "x"
           },
           "harmony": {
             "osVer": "5.0.0",
             "uniVer": "x",
-            "unixVer": "4.61"
+            "unixVer": "4.61",
+            "unixVaporVer": "x"
           }
         },
         "mp": {
           "weixin": {
             "hostVer": "√",
             "uniVer": "x",
-            "unixVer": "-"
+            "unixVer": "x",
+            "unixVaporVer": "x"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "x",
+            "unixVer": "x"
           }
         },
         "web": {
           "uniVer": "x",
-          "unixVer": "x"
+          "unixVer": "x",
+          "unixVaporVer": "x"
         }
       },
       "type": "string"
@@ -3608,7 +4419,12 @@
           "weixin": {
             "hostVer": "√",
             "uniVer": "x",
-            "unixVer": "-"
+            "unixVer": "x"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "x",
+            "unixVer": "x"
           }
         },
         "web": {
@@ -3646,7 +4462,12 @@
           "weixin": {
             "hostVer": "√",
             "uniVer": "√",
-            "unixVer": "-"
+            "unixVer": "√"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "5.31"
           }
         },
         "web": {
@@ -3684,7 +4505,12 @@
           "weixin": {
             "hostVer": "√",
             "uniVer": "√",
-            "unixVer": "-"
+            "unixVer": "√"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "5.31"
           }
         },
         "web": {
@@ -3722,7 +4548,12 @@
           "weixin": {
             "hostVer": "√",
             "uniVer": "x",
-            "unixVer": "-"
+            "unixVer": "√"
+          },
+          "alipay": {
+            "hostVer": "√",
+            "uniVer": "x",
+            "unixVer": "5.31"
           }
         },
         "web": {
@@ -3731,19 +4562,6 @@
         }
       },
       "type": "string"
-    }
-  ],
-  "valueSets": [
-    {
-      "name": "b",
-      "values": [
-        {
-          "name": "true"
-        },
-        {
-          "name": "false"
-        }
-      ]
     }
   ]
 }

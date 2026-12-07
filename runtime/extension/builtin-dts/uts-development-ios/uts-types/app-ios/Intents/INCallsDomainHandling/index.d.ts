@@ -1,2 +1,0 @@
-export interface INCallsDomainHandling<INCallsDomainHandling> extends INSearchCallHistoryIntentHandling, NSObjectProtocol, INStartVideoCallIntentHandling, INStartAudioCallIntentHandling{
-}

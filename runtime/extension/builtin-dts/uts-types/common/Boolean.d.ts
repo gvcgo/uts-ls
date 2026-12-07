@@ -5,25 +5,22 @@ interface Boolean {
 
 interface BooleanConstructor {
   /**
-     @tutorial https://uniapp.dcloud.net.cn/uts/buildin-object-api/Boolean.html#constructor
+     @tutorial https://doc.dcloud.net.cn/uni-app-x/uts/buildin-object-api/boolean.html#constructor
      @uniPlatform {
         "app": {
             "android": {
-               "osVer": "x",
                "uniVer": "x",
                "unixVer": "x",
                "uniUtsPlugin": "x",
                "unixUtsPlugin": "x"
             },
             "ios": {
-               "osVer": "x",
                "uniVer": "x",
                "unixVer": "x",
                "uniUtsPlugin": "x",
                "unixUtsPlugin": "x"
             },
            "harmony": {
-              "osVer": "5.0.0",
               "uniVer": "√",
               "unixVer": "4.61",
               "uniUtsPlugin": "√",
@@ -45,25 +42,22 @@ interface BooleanConstructor {
    */
   new(value?: any): Boolean;
   /**
-     @tutorial https://uniapp.dcloud.net.cn/uts/buildin-object-api/Boolean.html#constructor
+     @tutorial https://doc.dcloud.net.cn/uni-app-x/uts/buildin-object-api/boolean.html#constructor
      @uniPlatform {
         "app": {
             "android": {
-               "osVer": "x",
                "uniVer": "x",
                "unixVer": "x",
                "uniUtsPlugin": "x",
                "unixUtsPlugin": "x"
             },
             "ios": {
-               "osVer": "x",
                "uniVer": "x",
                "unixVer": "x",
                "uniUtsPlugin": "x",
                "unixUtsPlugin": "x"
             },
             "harmony": {
-               "osVer": "5.0.0",
                "uniVer": "√",
                "unixVer": "4.61",
                "uniUtsPlugin": "√",

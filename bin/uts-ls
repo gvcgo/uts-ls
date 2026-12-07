@@ -1,7 +1,3 @@
-#!/usr/bin/env bash
-set -euo pipefail
-DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-if command -v bun >/dev/null 2>&1; then
-  exec bun "$DIR/../server.js" "$@"
-fi
-exec node "$DIR/../server.js" "$@"
+#!/usr/bin/env node
+"use strict";
+require("./launch")("server.js");

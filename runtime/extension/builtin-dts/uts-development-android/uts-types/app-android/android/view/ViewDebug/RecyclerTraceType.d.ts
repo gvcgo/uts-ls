@@ -1,8 +1,0 @@
-export enum RecyclerTraceType {
-    RECYCLE_FROM_ACTIVE_HEAP,
-    NEW_VIEW,
-    MOVE_FROM_ACTIVE_TO_SCRAP_HEAP,
-    BIND_VIEW,
-    MOVE_TO_SCRAP_HEAP,
-    RECYCLE_FROM_SCRAP_HEAP,
-}

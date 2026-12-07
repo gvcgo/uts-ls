@@ -1,0 +1,1 @@
+const path=require("path"),execa=require("execa");async function run(){await execa("tsc",["-b","-w","--listEmittedFiles","--verbose"],{stdio:"inherit",cwd:path.dirname(__dirname)})}run();

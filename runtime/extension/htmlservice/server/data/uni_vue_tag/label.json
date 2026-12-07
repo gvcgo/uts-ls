@@ -7,26 +7,23 @@
   "attributes": [
     {
       "name": "disabled",
-      "description": {
-        "value": "是否禁用",
-        "kind": "markdown"
-      },
+      "description": "是否禁用",
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "√",
-            "unixVer": "x"
+            "unixVer": "x",
+            "unixVaporVer": "5.21"
           },
           "ios": {
-            "osVer": "9.0",
             "uniVer": "√",
-            "unixVer": "x"
+            "unixVer": "x",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
-            "osVer": "3.0",
             "uniVer": "4.23",
-            "unixVer": "4.71"
+            "unixVer": "4.71",
+            "unixVaporVer": "5.0"
           }
         },
         "web": {
@@ -76,30 +73,28 @@
           }
         }
       },
-      "type": "boolean"
+      "type": "boolean",
+      "defaultValue": false
     },
     {
       "name": "for",
-      "description": {
-        "value": "绑定控件的 id",
-        "kind": "markdown"
-      },
+      "description": "绑定控件的 id",
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "√",
-            "unixVer": "x"
+            "unixVer": "x",
+            "unixVaporVer": "5.21"
           },
           "ios": {
-            "osVer": "9.0",
             "uniVer": "√",
-            "unixVer": "x"
+            "unixVer": "x",
+            "unixVaporVer": "5.11"
           },
           "harmony": {
-            "osVer": "3.0",
             "uniVer": "4.23",
-            "unixVer": "4.71"
+            "unixVer": "4.71",
+            "unixVaporVer": "5.0"
           }
         },
         "web": {
@@ -113,9 +108,9 @@
             "unixVer": "4.41"
           },
           "alipay": {
-            "hostVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "5.31"
           },
           "baidu": {
             "hostVer": "x",
@@ -157,7 +152,8 @@
       "type": "uni-app",
       "name": "参见uni-app相关文档",
       "url": "https://uniapp.dcloud.io/component/label.html"
-    },{
+    },
+    {
       "type": "uni-app-x",
       "name": "参见uni-app x相关文档",
       "url": "https://doc.dcloud.net.cn/uni-app-x/component/label.html"
@@ -170,19 +166,19 @@
   "uniPlatform": {
     "app": {
       "android": {
-        "osVer": "5.0",
         "uniVer": "√",
-        "unixVer": "x"
+        "unixVer": "x",
+        "unixVaporVer": "5.21"
       },
       "ios": {
-        "osVer": "9.0",
         "uniVer": "√",
-        "unixVer": "x"
+        "unixVer": "x",
+        "unixVaporVer": "5.11"
       },
       "harmony": {
-        "osVer": "3.0",
         "uniVer": "4.23",
-        "unixVer": "4.71"
+        "unixVer": "4.71",
+        "unixVaporVer": "5.0"
       }
     },
     "web": {
@@ -198,7 +194,7 @@
       "alipay": {
         "hostVer": "√",
         "uniVer": "√",
-        "unixVer": "x"
+        "unixVer": "5.31"
       },
       "baidu": {
         "hostVer": "√",

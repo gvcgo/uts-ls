@@ -84,13 +84,13 @@
                         <q-view layout="hbox" id="lintCheckBoxList" style="max-height: 50px; min-height: 50px;">
                             <!-- 第一列 -->
                             <q-view layout="vbox" :layout-spacing="0">
-                                <q-checkbox id="HXCheckBox" ref="type_check_switch" :text="titles[6]" :checked="false"
+                                <q-checkbox id="HXCheckBox" ref="type_check_switch" :text="titles[16]" :checked="false"
                                     typeName="uts_plugin_syntax" :targetName="target.targetName"
                                     @clicked="on_HXCheckBox_clicked($event,'uts_plugin_syntax',target.targetName)" />
                             </q-view>
                             <!-- 第二列 -->
                             <q-view layout="vbox" :layout-spacing="0">
-                                <q-checkbox id="HXCheckBox" ref="type_check_switch" :text="titles[10]" :checked="false"
+                                <q-checkbox id="HXCheckBox" ref="type_check_switch" :text="titles[17]" :checked="false"
                                     typeName="uts_plugin_semantic" :targetName="target.targetName"
                                     @clicked="on_HXCheckBox_clicked($event,'uts_plugin_semantic',target.targetName)" />
                             </q-view>
@@ -130,6 +130,9 @@
                     },
                     {
                         targetName: "MP-WEIXIN"
+                    },
+                    {
+                        targetName: "MP-ALIPAY"
                     },
                 ],
                 // 保存平台校验开关当前标签页索引
@@ -209,6 +212,8 @@
                         return "MP-WEIXIN";
                     case "APP-HARMONY":
                         return "Harmony";
+                    case "MP-ALIPAY":
+                        return "MP-ALIPAY";
                     default:
                         return "-";
                 }

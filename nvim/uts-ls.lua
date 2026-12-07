@@ -10,10 +10,25 @@ vim.filetype.add({
   },
 })
 
+local function launcher(name)
+  local script = UTS_LS_ROOT .. "/bin/" .. name
+  if vim.fn.has("win32") == 1 then
+    return { "node", script }
+  end
+  return { script }
+end
+
 vim.lsp.config("uts-ls", {
-  cmd = { UTS_LS_ROOT .. "/bin/uts-ls" },
+  cmd = launcher("uts-ls"),
   filetypes = { "uts", "uvue" },
   root_markers = { "manifest.json", "pages.json", "tsconfig.json" },
 })
 
-vim.lsp.enable("uts-ls")
+vim.lsp.config("uts-ls-json", {
+  cmd = launcher("uts-ls-json"),
+  filetypes = { "json", "jsonc" },
+  root_markers = { "manifest.json", "pages.json", "tsconfig.json" },
+  workspace_required = true,
+})
+
+vim.lsp.enable({ "uts-ls", "uts-ls-json" })

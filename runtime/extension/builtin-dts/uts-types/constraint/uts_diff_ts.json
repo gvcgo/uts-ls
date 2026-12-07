@@ -263,7 +263,7 @@
 		"title": "不支持 utility 类型",
 		"type": "error",
 		"code": "110111125",
-		"description": "不支持 TypeScript 中的 Utility Types，如 Partial、Required、Readonly 和 Record...",
+		"description": "不支持 TypeScript 中的 Utility Types，如 Partial、Awaited、Required、Readonly、Pick、Omit、Exclude、Extract、NonNullable、Parameters、ConstructorParameters、ReturnType、InstanceType、NoInfer、ThisParameterType、OmitThisParameter、ThisType、Uppercase、Lowercase、Capitalize、Uncapitalize和 Record...",
 		"uniPlatform": {
 			"app": {
 				"android": {
@@ -545,6 +545,32 @@
 			}
 		}
 	},
+	"UTS110111166": {
+		"title": "接口不能出现在局部作用域中",
+		"type": "error",
+		"code": "110111166",
+		"description": "接口不能出现在局部作用域中",
+		"uniPlatform": {
+			"app": {
+				"android": {
+					"unixVer": "4.75",
+					"constraint": true
+				},
+				"ios": {
+					"unixVer": "4.75",
+					"constraint": false
+				},
+				"harmony": {
+					"unixVer": "4.75",
+					"constraint": false
+				}
+			},
+			"ts": {
+				"unixVer": "4.75",
+				"constraint": false
+			}
+		}
+	},
 	"UTS110111134": {
 		"title": "不支持修改对象的方法",
 		"type": "error",
@@ -611,6 +637,58 @@
 				"ios": {
 					"unixVer": "4.75",
 					"constraint": true
+				},
+				"harmony": {
+					"unixVer": "4.75",
+					"constraint": false
+				}
+			},
+			"ts": {
+				"unixVer": "4.75",
+				"constraint": false
+			}
+		}
+	},
+	"UTS120000003": {
+		"title": "Enum成员初始化器仅支持数字或字符串",
+		"type": "error",
+		"code": "120000003",
+		"description": "Enum成员初始化器仅支持数字或字符串。",
+		"uniPlatform": {
+			"app": {
+				"android": {
+					"unixVer": "4.75",
+					"constraint": false
+				},
+				"ios": {
+					"unixVer": "4.75",
+					"constraint": true
+				},
+				"harmony": {
+					"unixVer": "4.75",
+					"constraint": false
+				}
+			},
+			"ts": {
+				"unixVer": "4.75",
+				"constraint": false
+			}
+		}
+	},
+	"UTS120000004": {
+		"title": "Enum声明必须是顶级声明。",
+		"type": "error",
+		"code": "120000004",
+		"description": "Enum声明必须是顶级声明。",
+		"uniPlatform": {
+			"app": {
+				"android": {
+					"unixVer": "4.75",
+					"constraint": true
+				},
+				"ios": {
+					"unixVer": "4.75",
+					"constraint": false
 				},
 				"harmony": {
 					"unixVer": "4.75",
@@ -807,6 +885,58 @@
 			}
 		}
 	],
+	"UTS110111165": {
+		"title": "在函数表达式中不可以访问未声明的变量或函数（包括自身）",
+		"type": "error",
+		"code": "110111165",
+		"description": "UTS 中不存在变量提升，在函数表达式中不可以访问未声明的变量或函数（包括自身）",
+		"uniPlatform": {
+			"app": {
+				"android": {
+					"unixVer": "4.75",
+					"constraint": true
+				},
+				"ios": {
+					"unixVer": "4.75",
+					"constraint": true
+				},
+				"harmony": {
+					"unixVer": "4.75",
+					"constraint": false
+				}
+			},
+			"ts": {
+				"unixVer": "4.75",
+				"constraint": false
+			}
+		}
+	},
+	"UTS120000000": {
+		"title": "不支持函数分配给接口",
+		"type": "error",
+		"code": "120000000",
+		"description": "无法将函数分配给接口。",
+		"uniPlatform": {
+			"app": {
+				"android": {
+					"unixVer": "4.75",
+					"constraint": true
+				},
+				"ios": {
+					"unixVer": "4.75",
+					"constraint": true
+				},
+				"harmony": {
+					"unixVer": "4.75",
+					"constraint": false
+				}
+			},
+			"ts": {
+				"unixVer": "4.75",
+				"constraint": false
+			}
+		}
+	},
 	"UTS110111140": {
 		"title": "不支持命名空间",
 		"type": "error",

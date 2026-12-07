@@ -1,2 +1,0 @@
-export interface StaticDisplayRepresentable<StaticDisplayRepresentable> extends TypeDisplayRepresentable, CaseDisplayRepresentable, Hashable, Equatable, CaseIterable, CustomLocalizedStringResourceConvertible{
-}

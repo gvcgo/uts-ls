@@ -1,2 +1,0 @@
-export interface vDSP_DiscreteFourierTransformable<Self.DiscreteFourierTransformFunctions>{
-}

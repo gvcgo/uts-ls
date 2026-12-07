@@ -1,2 +1,0 @@
-export interface INPhotosDomainHandling<INPhotosDomainHandling> extends INStartPhotoPlaybackIntentHandling, NSObjectProtocol, INSearchForPhotosIntentHandling{
-}
