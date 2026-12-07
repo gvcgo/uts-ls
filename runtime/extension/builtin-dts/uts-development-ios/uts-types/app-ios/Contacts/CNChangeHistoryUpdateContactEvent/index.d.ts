@@ -1,7 +1,0 @@
-import * as ObjectiveC from 'ObjectiveC';
-import * as Contacts from 'Contacts';
-
-export class CNChangeHistoryUpdateContactEvent extends Contacts.CNChangeHistoryEvent{
-    contact: Contacts.CNContact
-    constructor();
-}

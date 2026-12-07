@@ -9,7 +9,6 @@ const { pathToFileURL } = require("url");
 const ROOT = __dirname;
 const RUNTIME = path.join(ROOT, "runtime", "extension");
 const TSSERVER = path.join(ROOT, "runtime-ts", "lib", "tsserver.js");
-const TLS = path.join(ROOT, "node_modules", ".bin", "typescript-language-server");
 const TLS_SCRIPT = path.join(ROOT, "node_modules", "typescript-language-server", "lib", "cli.mjs");
 const PLUGIN_DIR = path.join(RUNTIME, "jsservice", "out", "tsplugins", "node_modules");
 const INDEX_SERVER = path.join(RUNTIME, "indexservice", "out", "server", "server.js");
@@ -24,7 +23,10 @@ if (!fs.existsSync(PLUGIN_DIR)) {
 
 // Per-server pipe keeps multiple Neovim instances from sharing one index socket.
 const APPDATA_DIR = path.join(ROOT, ".data", "hx");
-const INDEX_PIPE = path.join(ROOT, ".data", `index-${process.pid}.sock`);
+const INDEX_PIPE =
+  process.platform === "win32"
+    ? `\\\\.\\pipe\\uts-ls-${process.pid}`
+    : path.join(ROOT, ".data", `index-${process.pid}.sock`);
 
 fs.mkdirSync(path.join(APPDATA_DIR, "HBuilder X", "newIndexDb"), { recursive: true });
 fs.mkdirSync(path.join(APPDATA_DIR, "HBuilder X", "indexdb"), { recursive: true });
@@ -241,13 +243,18 @@ function sendIndexRoots() {
   });
 }
 
-function startIndexService() {
-  if (index.child || !fs.existsSync(INDEX_SERVER)) return;
+function removeIndexPipe() {
+  if (process.platform === "win32") return;
   try {
     fs.rmSync(INDEX_PIPE, { force: true });
   } catch {
     // Stale socket from a previous run.
   }
+}
+
+function startIndexService() {
+  if (index.child || !fs.existsSync(INDEX_SERVER)) return;
+  removeIndexPipe();
 
   let child;
   try {
@@ -349,11 +356,7 @@ function startIndexService() {
 }
 
 function stopIndexService() {
-  try {
-    fs.rmSync(INDEX_PIPE, { force: true });
-  } catch {
-    // Already gone.
-  }
+  removeIndexPipe();
   if (!index.child) return;
   const child = index.child;
   index.child = null;
@@ -374,21 +377,16 @@ function stopIndexService() {
 // Start early so the index socket exists before tsserver asks for index data.
 startIndexService();
 
-const isBun = Boolean(process.versions.bun);
 const childEnv = {
   ...process.env,
   UTS_LS_INDEX_PIPE: INDEX_PIPE,
   UTS_LS_APPDATA: APPDATA_DIR,
 };
-const child = spawn(
-  isBun ? process.execPath : TLS,
-  isBun ? [TLS_SCRIPT, "--stdio", "--log-level", "2"] : ["--stdio", "--log-level", "2"],
-  {
-    cwd: ROOT,
-    env: childEnv,
-    stdio: ["pipe", "pipe", "pipe"],
-  }
-);
+const child = spawn(process.execPath, [TLS_SCRIPT, "--stdio", "--log-level", "2"], {
+  cwd: ROOT,
+  env: childEnv,
+  stdio: ["pipe", "pipe", "pipe"],
+});
 
 child.on("error", (error) => {
   stopIndexService();

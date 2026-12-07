@@ -1,7 +1,0 @@
-import SequenceModel from '../../../../../org/mozilla/universalchardet/prober/sequence/SequenceModel';
-import Class from '../../../../../java/lang/Class';
-export default class HebrewModel extends SequenceModel {
-    public static class: Class<HebrewModel>;
-    public static TYPICAL_POSITIVE_RATIO: number;
-    public constructor();
-}

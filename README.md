@@ -1,8 +1,9 @@
 # uts-ls
 
-Neovim 可用的 uni-app x `.uts` / `.uvue` 语言服务器。基于
-`dcloud-ide.hbuilderx-language-services` vsix 中提取的 tsserver 插件，
-不修改原插件源码。
+Neovim 可用的 uni-app x `.uts` / `.uvue` 语言服务器，并为
+`manifest.json` / `pages.json` / `tsconfig.json` / `package.json`
+提供补全、悬浮和诊断。基于 HBuilderV 内置的
+`hbuilderx-language-services`，不修改原插件源码。
 
 ## 快速开始
 
@@ -12,10 +13,14 @@ cd uts-ls
 bun install          # 或 npm install
 ```
 
-`runtime/` 已随仓库提供，克隆后即可使用。如需更新 DCloud 语言服务：
+`runtime/` 已随仓库提供，克隆后即可使用。当前 `runtime/extension` 取自
+HBuilderV 5.38 内置的 `hbuilderx-language-services`，比 Open VSX 发布的
+4.87.0 新。
+
+如需从 Open VSX 更新 DCloud 语言服务：
 
 ```bash
-scripts/extract.sh   # 自动下载并解包最新版
+scripts/extract.sh   # 下载并解包 Open VSX 版本，可能覆盖为较旧版本
 ```
 
 在 Neovim 0.11+ 的 `init.lua` 中加入：
@@ -28,10 +33,19 @@ vim.lsp.config("uts-ls", {
   filetypes = { "uts", "uvue" },
   root_markers = { "manifest.json", "pages.json", "tsconfig.json" },
 })
-vim.lsp.enable("uts-ls")
+
+vim.lsp.config("uts-ls-json", {
+  cmd = { "/absolute/path/to/uts-ls/bin/uts-ls-json" },
+  filetypes = { "json", "jsonc" },
+  root_markers = { "manifest.json", "pages.json", "tsconfig.json" },
+  workspace_required = true,
+})
+
+vim.lsp.enable({ "uts-ls", "uts-ls-json" })
 ```
 
-打开 `.uts` 或 `.uvue` 文件，执行 `:checkhealth lsp`，看到 `uts-ls` 即配置成功。
+打开 `.uts` / `.uvue` 或工程内的 JSON 文件，执行 `:checkhealth lsp`，看到
+`uts-ls`、`uts-ls-json` 即配置成功。
 
 ## 前置要求
 
@@ -66,13 +80,22 @@ bun add typescript-language-server@6.1.0 typescript@5.2.2
 
 ### 运行环境选择
 
-`bin/uts-ls` 会自动检测：
+`bin/uts-ls` 和 `bin/uts-ls-json` 是 Node 启动器：
 
-- 存在 `bun`：`bun server.js`
-- 不存在 `bun`：`node server.js`
+- `PATH` 中有 `bun`：用 `bun` 启动 `server.js` / `json-server.js`
+- 否则用当前 `node`
 
-`server.js` 内部启动 `typescript-language-server` 时也会沿用当前运行时
-（bun 下用 `bun cli.mjs`，node 下用 node），避免 shebang 又切回 node。
+`server.js` 启动 `typescript-language-server` 时统一使用当前运行时和
+`lib/cli.mjs`，不再依赖 `node_modules/.bin` 的 shell shim。
+
+Windows 下 `bin/uts-ls` 没有扩展名，Neovim 配置应使用：
+
+```lua
+cmd = { "node", [[C:\path\to\uts-ls\bin\uts-ls]] }
+```
+
+`bin/uts-ls-json` 同理。`scripts/extract.sh` 是 bash 脚本，Windows 直接使用
+仓库内置的 `runtime/` 即可。
 
 ## 配置
 
@@ -86,7 +109,15 @@ vim.lsp.config("uts-ls", {
   filetypes = { "uts", "uvue" },
   root_markers = { "manifest.json", "pages.json", "tsconfig.json" },
 })
-vim.lsp.enable("uts-ls")
+
+vim.lsp.config("uts-ls-json", {
+  cmd = { "/absolute/path/to/uts-ls/bin/uts-ls-json" },
+  filetypes = { "json", "jsonc" },
+  root_markers = { "manifest.json", "pages.json", "tsconfig.json" },
+  workspace_required = true,
+})
+
+vim.lsp.enable({ "uts-ls", "uts-ls-json" })
 ```
 
 说明：
@@ -99,6 +130,10 @@ vim.lsp.enable("uts-ls")
   - `plugins`：`dcloudio`，位置 `runtime/extension/jsservice/out/tsplugins/node_modules`
   - `hostInfo: "neovim"`
   - 启动独立的 `indexservice`，并注入 `pipeName` 和索引处理器。
+- `uts-ls-json` 独立启动 `runtime/extension/jsonservice`，为
+  `manifest.json`、`pages.json`、`tsconfig.json`、`package.json` 提供补全、
+  悬浮和诊断；`tsconfig.json` 使用 `schemas/tsconfig.schema.json`。
+  如果同时启用了 `jsonls`，建议只保留一个处理这些文件。
 
 ### 使用自带配置
 
@@ -226,12 +261,16 @@ vim.api.nvim_create_autocmd("FileType", {
 
 ```
 uts-ls/
-├── bin/uts-ls              # 启动脚本（Neovim 指向它）
-├── server.js               # LSP 代理：注入参数、启动 indexservice 并转发消息
+├── bin/uts-ls              # UTS/UVUE 启动脚本（Neovim 指向它）
+├── bin/uts-ls-json         # JSON 启动脚本
+├── server.js               # UTS/UVUE LSP 代理：注入参数、启动 indexservice
+├── json-server.js          # JSON LSP 代理：注入 manifest/pages/tsconfig/package schema
+├── schemas/
+│   └── tsconfig.schema.json
 ├── runtime-ts/
 │   ├── package.json        # 让 typescript-language-server 接受 tsserver.path
 │   └── lib/tsserver.js     # 包装 tsserver：补索引参数、修复语义诊断
-├── runtime/extension/      # 从 vsix 解出的 DCloud 语言服务（含 builtin-dts）
+├── runtime/extension/      # HBuilderV 内置的 DCloud 语言服务（含 jsonservice）
 ├── nvim/uts-ls.lua         # Neovim 0.11+ 配置示例
 ├── scripts/extract.sh      # 重新解包 vsix
 └── README.md
@@ -244,6 +283,8 @@ Neovim -> uts-ls/server.js -> typescript-language-server -> tsserver
                                                         -> dcloudio 插件
                                                         -> builtin-dts
                      \-> indexservice <--- unix socket --- tsserver
+
+Neovim -> uts-ls/json-server.js -> runtime/extension/jsonservice
 ```
 
 ## 重新解包

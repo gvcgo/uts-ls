@@ -1,7 +1,0 @@
-import LinkageError from '../../java/lang/LinkageError';
-import Class from '../../java/lang/Class';
-export default class ClassFormatError extends LinkageError {
-    public static class: Class<ClassFormatError>;
-    public constructor();
-    public constructor(param0: string);
-}

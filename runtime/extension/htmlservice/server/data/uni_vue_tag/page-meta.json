@@ -7,17 +7,14 @@
   "uniPlatform": {
     "app": {
       "android": {
-        "osVer": "5.0",
         "uniVer": "2.6.3",
         "unixVer": "x"
       },
       "ios": {
-        "osVer": "9.0",
         "uniVer": "2.6.3",
         "unixVer": "x"
       },
       "harmony": {
-        "osVer": "x",
         "uniVer": "x",
         "unixVer": "x"
       }
@@ -31,7 +28,7 @@
       "alipay": {
         "hostVer": "√",
         "uniVer": "√",
-        "unixVer": "x"
+        "unixVer": "5.31"
       },
       "baidu": {
         "hostVer": "√",
@@ -79,12 +76,10 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "√",
             "unixVer": "x"
           },
           "ios": {
-            "osVer": "9.0",
             "uniVer": "√",
             "unixVer": "x"
           }
@@ -100,8 +95,8 @@
             "unixVer": "4.41"
           },
           "alipay": {
-            "hostVer": "x",
-            "uniVer": "x",
+            "hostVer": "√",
+            "uniVer": "√",
             "unixVer": "x"
           },
           "baidu": {
@@ -147,12 +142,10 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "√",
             "unixVer": "x"
           },
           "ios": {
-            "osVer": "9.0",
             "uniVer": "√",
             "unixVer": "x"
           }
@@ -168,9 +161,9 @@
             "unixVer": "4.41"
           },
           "alipay": {
-            "hostVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "5.31"
           },
           "baidu": {
             "hostVer": "x",
@@ -209,18 +202,16 @@
     {
       "name": "background-color-top",
       "description": {
-        "value": "顶部窗口的背景色，必须为十六进制颜色值，仅 iOS 支持",
+        "value": "顶部窗口的背景色，必须为十六进制颜色值，仅 iOS(uni-app) 支持",
         "kind": "markdown"
       },
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "√",
             "unixVer": "x"
           },
           "ios": {
-            "osVer": "9.0",
             "uniVer": "√",
             "unixVer": "x"
           }
@@ -236,9 +227,9 @@
             "unixVer": "4.41"
           },
           "alipay": {
-            "hostVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "5.31"
           },
           "baidu": {
             "hostVer": "x",
@@ -277,18 +268,16 @@
     {
       "name": "background-color-bottom",
       "description": {
-        "value": "底部窗口的背景色，必须为十六进制颜色值，仅 iOS 支持",
+        "value": "底部窗口的背景色，必须为十六进制颜色值，仅 iOS(uni-app) 支持",
         "kind": "markdown"
       },
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "√",
             "unixVer": "x"
           },
           "ios": {
-            "osVer": "9.0",
             "uniVer": "√",
             "unixVer": "x"
           }
@@ -304,9 +293,9 @@
             "unixVer": "4.41"
           },
           "alipay": {
-            "hostVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "5.31"
           },
           "baidu": {
             "hostVer": "x",
@@ -345,18 +334,16 @@
     {
       "name": "scroll-top",
       "description": {
-        "value": "滚动位置，可以使用 px 或者 rpx 为单位，在被设置时，页面会滚动到对应位置",
+        "value": "滚动位置，可以使用 px 或者 rpx 为单位，在被设置时，页面会滚动到对应位置（WebView 特有属性）",
         "kind": "markdown"
       },
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "√",
             "unixVer": "x"
           },
           "ios": {
-            "osVer": "9.0",
             "uniVer": "√",
             "unixVer": "x"
           }
@@ -367,14 +354,14 @@
         },
         "mp": {
           "weixin": {
-            "hostVer": "x",
+            "hostVer": "2.9.0+",
             "uniVer": "x",
-            "unixVer": "x"
+            "unixVer": "4.41"
           },
           "alipay": {
-            "hostVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "5.31"
           },
           "baidu": {
             "hostVer": "x",
@@ -413,18 +400,16 @@
     {
       "name": "scroll-duration",
       "description": {
-        "value": "滚动动画时长",
+        "value": "滚动动画时长（WebView 特有属性）",
         "kind": "markdown"
       },
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "√",
             "unixVer": "x"
           },
           "ios": {
-            "osVer": "9.0",
             "uniVer": "√",
             "unixVer": "x"
           }
@@ -435,14 +420,14 @@
         },
         "mp": {
           "weixin": {
-            "hostVer": "x",
+            "hostVer": "2.9.0+",
             "uniVer": "x",
-            "unixVer": "x"
+            "unixVer": "4.41"
           },
           "alipay": {
-            "hostVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "5.31"
           },
           "baidu": {
             "hostVer": "x",
@@ -487,12 +472,10 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "√",
             "unixVer": "x"
           },
           "ios": {
-            "osVer": "9.0",
             "uniVer": "√",
             "unixVer": "x"
           }
@@ -508,9 +491,9 @@
             "unixVer": "4.41"
           },
           "alipay": {
-            "hostVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "5.31"
           },
           "baidu": {
             "hostVer": "x",
@@ -555,12 +538,10 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "√",
             "unixVer": "x"
           },
           "ios": {
-            "osVer": "9.0",
             "uniVer": "√",
             "unixVer": "x"
           }
@@ -576,9 +557,9 @@
             "unixVer": "4.41"
           },
           "alipay": {
-            "hostVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "5.31"
           },
           "baidu": {
             "hostVer": "x",
@@ -615,74 +596,6 @@
       "type": "string"
     },
     {
-      "name": "enable-pull-down-refresh",
-      "description": {
-        "value": "是否开启下拉刷新",
-        "kind": "markdown"
-      },
-      "uniPlatform": {
-        "app": {
-          "android": {
-            "osVer": "5.0",
-            "uniVer": "√",
-            "unixVer": "x"
-          },
-          "ios": {
-            "osVer": "9.0",
-            "uniVer": "√",
-            "unixVer": "x"
-          }
-        },
-        "web": {
-          "uniVer": "√",
-          "unixVer": "x"
-        },
-        "mp": {
-          "weixin": {
-            "hostVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
-          },
-          "alipay": {
-            "hostVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
-          },
-          "baidu": {
-            "hostVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
-          },
-          "toutiao": {
-            "hostVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
-          },
-          "lark": {
-            "hostVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
-          },
-          "qq": {
-            "hostVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
-          },
-          "kuaishou": {
-            "hostVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
-          },
-          "jd": {
-            "hostVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
-          }
-        }
-      },
-      "type": "boolean"
-    },
-    {
       "name": "[event]resize",
       "description": {
         "value": "页面尺寸变化时会触发 resize 事件， event.detail = { size: { windowWidth, windowHeight } }",
@@ -691,12 +604,10 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "√",
             "unixVer": "x"
           },
           "ios": {
-            "osVer": "9.0",
             "uniVer": "√",
             "unixVer": "x"
           }
@@ -712,8 +623,8 @@
             "unixVer": "4.41"
           },
           "alipay": {
-            "hostVer": "x",
-            "uniVer": "x",
+            "hostVer": "√",
+            "uniVer": "√",
             "unixVer": "x"
           },
           "baidu": {
@@ -753,18 +664,16 @@
     {
       "name": "[event]scroll",
       "description": {
-        "value": "页面滚动时会触发 scroll 事件， event.detail = { scrollTop }",
+        "value": "页面滚动时会触发 scroll 事件， event.detail = { scrollTop }（WebView 特有属性）",
         "kind": "markdown"
       },
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "√",
             "unixVer": "x"
           },
           "ios": {
-            "osVer": "9.0",
             "uniVer": "√",
             "unixVer": "x"
           }
@@ -775,14 +684,14 @@
         },
         "mp": {
           "weixin": {
-            "hostVer": "x",
+            "hostVer": "2.9.0+",
             "uniVer": "x",
-            "unixVer": "x"
+            "unixVer": "4.41"
           },
           "alipay": {
-            "hostVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "5.31"
           },
           "baidu": {
             "hostVer": "x",
@@ -821,18 +730,16 @@
     {
       "name": "[event]scrolldone",
       "description": {
-        "value": "如果通过改变 scroll-top 属性来使页面滚动，页面滚动结束后会触发 scrolldone 事件",
+        "value": "如果通过改变 scroll-top 属性来使页面滚动，页面滚动结束后会触发 scrolldone 事件（WebView 特有属性）",
         "kind": "markdown"
       },
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "√",
             "unixVer": "x"
           },
           "ios": {
-            "osVer": "9.0",
             "uniVer": "√",
             "unixVer": "x"
           }
@@ -843,9 +750,9 @@
         },
         "mp": {
           "weixin": {
-            "hostVer": "x",
+            "hostVer": "2.9.0+",
             "uniVer": "x",
-            "unixVer": "x"
+            "unixVer": "4.41"
           },
           "alipay": {
             "hostVer": "x",
@@ -893,17 +800,14 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "x",
             "uniVer": "x",
             "unixVer": "x"
           },
           "ios": {
-            "osVer": "x",
             "uniVer": "x",
             "unixVer": "x"
           },
           "harmony": {
-            "osVer": "x",
             "uniVer": "x",
             "unixVer": "x"
           }
@@ -915,9 +819,9 @@
             "unixVer": "4.41"
           },
           "alipay": {
-            "hostVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "5.31"
           },
           "baidu": {
             "hostVer": "x",
@@ -963,17 +867,14 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "x",
             "uniVer": "x",
             "unixVer": "x"
           },
           "ios": {
-            "osVer": "x",
             "uniVer": "x",
             "unixVer": "x"
           },
           "harmony": {
-            "osVer": "x",
             "uniVer": "x",
             "unixVer": "x"
           }
@@ -985,9 +886,9 @@
             "unixVer": "4.41"
           },
           "alipay": {
-            "hostVer": "x",
-            "uniVer": "x",
-            "unixVer": "x"
+            "hostVer": "√",
+            "uniVer": "√",
+            "unixVer": "5.31"
           },
           "baidu": {
             "hostVer": "x",
@@ -1033,17 +934,14 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "x",
             "uniVer": "x",
             "unixVer": "x"
           },
           "ios": {
-            "osVer": "x",
             "uniVer": "x",
             "unixVer": "x"
           },
           "harmony": {
-            "osVer": "x",
             "uniVer": "x",
             "unixVer": "x"
           }

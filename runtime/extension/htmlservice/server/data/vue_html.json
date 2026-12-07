@@ -78,7 +78,8 @@
           ]
         },
         {
-          "name": "scoped"
+          "name": "scoped",
+          "type": "boolean"
         }
       ]
     },
@@ -134,7 +135,7 @@
         },
         {
           "name": "inline-template",
-          "valueSet": "b"
+          "type": "boolean"
         }
       ],
       "references": [
@@ -166,7 +167,6 @@
             "kind": "markdown",
             "value": "是否在初始渲染时使用过渡。默认为 false。\n\t\t\t\n\t\t\t"
           },
-          "valueSet": "b",
           "type": "boolean"
         },
         {
@@ -175,7 +175,6 @@
             "kind": "markdown",
             "value": "是否使用 CSS 过渡类。默认为 true。如果设置为 false，将只通过组件事件触发注册的 JavaScript 钩子。\n\t\t\t\n\t\t\t"
           },
-          "valueSet": "b",
           "type": "boolean"
         },
         {
@@ -332,7 +331,6 @@
             "kind": "markdown",
             "value": "是否在初始渲染时使用过渡。默认为 false。\n\t\t\t\n\t\t\t"
           },
-          "valueSet": "b",
           "type": "boolean"
         },
         {
@@ -341,7 +339,6 @@
             "kind": "markdown",
             "value": "是否使用 CSS 过渡类。默认为 true。如果设置为 false，将只通过组件事件触发注册的 JavaScript 钩子。\n\t\t\t\n\t\t\t"
           },
-          "valueSet": "b",
           "type": "boolean"
         },
         {
@@ -589,19 +586,6 @@
         "value": "使用动态组件。\n<br /><b>参考：</b><br /><a href=\"https://v2.cn.vuejs.org/v2/api/#is\">https://v2.cn.vuejs.org/v2/api/#is</a>"
       },
       "type": "string"
-    }
-  ],
-  "valueSets": [
-    {
-      "name": "b",
-      "values": [
-        {
-          "name": "true"
-        },
-        {
-          "name": "false"
-        }
-      ]
     }
   ]
 }

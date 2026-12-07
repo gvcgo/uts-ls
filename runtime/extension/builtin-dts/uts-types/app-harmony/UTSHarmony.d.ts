@@ -23,7 +23,7 @@ import common from '@ohos.app.ability.common';
  *       "unixVer": "x"
  *     },
  *    "harmony": {
- *      "osVer": "3.0",
+ *      "osVer": "5.0",
  *      "uniUtsPlugin": "4.31",
  *      "uniVer": "4.31",
  *      "unixVer": "4.61",
@@ -58,7 +58,7 @@ declare function devicePX2px(px: number): number;
  *       "unixVer": "x"
  *     },
  *    "harmony": {
- *      "osVer": "3.0",
+ *      "osVer": "5.0",
  *      "uniUtsPlugin": "4.31",
  *      "uniVer": "4.31",
  *      "unixVer": "4.61",
@@ -87,7 +87,7 @@ declare function requestSystemPermission(permissions: string[], success?: (allRi
  *       "unixVer": "x"
  *     },
  *    "harmony": {
- *      "osVer": "3.0",
+ *      "osVer": "5.0",
  *      "uniUtsPlugin": "4.31",
  *      "uniVer": "4.31",
  *      "unixVer": "x"
@@ -120,7 +120,7 @@ type OnWindowStageCreate = (windowStage: _ohos_window__default.WindowStage) => v
  *       "unixVer": "x"
  *     },
  *    "harmony": {
- *      "osVer": "3.0",
+ *      "osVer": "5.0",
  *      "uniUtsPlugin": "4.31",
  *      "uniVer": "4.31",
  *      "unixVer": "4.61",
@@ -149,7 +149,7 @@ declare function onAppAbilityCreate(callback: OnCreate): void;
  *       "unixVer": "x"
  *     },
  *    "harmony": {
- *      "osVer": "3.0",
+ *      "osVer": "5.0",
  *      "uniUtsPlugin": "4.31",
  *      "uniVer": "4.31",
  *      "unixVer": "4.61",
@@ -178,7 +178,7 @@ declare function onAppAbilityNewWant(callback: OnNewWant): void;
  *       "unixVer": "x"
  *     },
  *    "harmony": {
- *      "osVer": "3.0",
+ *      "osVer": "5.0",
  *      "uniUtsPlugin": "4.31",
  *      "uniVer": "4.31",
  *      "unixVer": "4.61",
@@ -207,7 +207,7 @@ declare function onAppAbilityShare(callback: OnShare): void;
  *       "unixVer": "x"
  *     },
  *    "harmony": {
- *      "osVer": "3.0",
+ *      "osVer": "5.0",
  *      "uniUtsPlugin": "4.31",
  *      "uniVer": "4.31",
  *      "unixVer": "4.61",
@@ -235,7 +235,7 @@ declare function onAppAbilityWindowStageCreate(callback: OnWindowStageCreate): v
  *       "unixVer": "x"
  *     },
  *    "harmony": {
- *      "osVer": "3.0",
+ *      "osVer": "5.0",
  *      "uniUtsPlugin": "4.31",
  *      "uniVer": "4.31",
  *      "unixVer": "4.61",
@@ -263,7 +263,7 @@ declare function getUIAbilityContext(): common.UIAbilityContext;
  *       "unixVer": "x"
  *     },
  *    "harmony": {
- *      "osVer": "3.0",
+ *      "osVer": "5.0",
  *      "uniUtsPlugin": "4.31",
  *      "uniVer": "4.31",
  *      "unixVer": "4.61",
@@ -293,7 +293,7 @@ declare function getCurrentWindow(): _ohos_window.default.Window;
  *       "unixVer": "x"
  *     },
  *    "harmony": {
- *      "osVer": "3.0",
+ *      "osVer": "5.0",
  *      "uniUtsPlugin": "4.61",
  *      "uniVer": "4.61",
  *      "unixVer": "4.61",
@@ -323,7 +323,7 @@ declare function convert2AbsFullPath(filePath: string): string;
  *       "unixVer": "x"
  *     },
  *    "harmony": {
- *      "osVer": "3.0",
+ *      "osVer": "5.0",
  *      "uniUtsPlugin": "4.61",
  *      "uniVer": "4.61",
  *      "unixVer": "4.61",
@@ -338,6 +338,7 @@ type AppTheme = 'dark' | 'light' | 'auto';
 type AppThemeWithoutAuto = 'dark' | 'light';
 /**
  * 设置应用主题
+ * @internal
  *
  * @param {AppTheme} appTheme 应用主题
  * @uniPlatform {
@@ -357,7 +358,7 @@ type AppThemeWithoutAuto = 'dark' | 'light';
  *      "uniUtsPlugin": "4.71",
  *      "uniVer": "x",
  *      "unixVer": "4.71",
- *      "unixUtsPlugin": 4.71"
+ *      "unixUtsPlugin": "4.71"
  *    }
  *   }
  * }
@@ -384,7 +385,7 @@ declare function setAppTheme(appTheme: AppTheme): void;
  *      "uniUtsPlugin": "4.71",
  *      "uniVer": "x",
  *      "unixVer": "4.71",
- *      "unixUtsPlugin": 4.71"
+ *      "unixUtsPlugin": "4.71"
  *    }
  *   }
  * }
@@ -399,6 +400,7 @@ interface OnAppThemeChangeCallbackResult {
 type OnAppThemeChangeCallback = (res: OnAppThemeChangeCallbackResult) => void;
 /**
  * 监听应用主题变化
+ * @internal
  *
  * @param {OnAppThemeChangeCallback} callback 应用主题
  * @returns {number} 监听ID
@@ -419,7 +421,7 @@ type OnAppThemeChangeCallback = (res: OnAppThemeChangeCallbackResult) => void;
  *      "uniUtsPlugin": "4.71",
  *      "uniVer": "x",
  *      "unixVer": "4.71",
- *      "unixUtsPlugin": 4.71"
+ *      "unixUtsPlugin": "4.71"
  *    }
  *   }
  * }
@@ -427,6 +429,7 @@ type OnAppThemeChangeCallback = (res: OnAppThemeChangeCallbackResult) => void;
 declare function onAppThemeChange(callback: OnAppThemeChangeCallback): number;
 /**
  * 取消监听应用主题变化
+ * @internal
  *
  * @param {number} id 应用主题
  * @uniPlatform {
@@ -446,7 +449,7 @@ declare function onAppThemeChange(callback: OnAppThemeChangeCallback): number;
  *      "uniUtsPlugin": "4.71",
  *      "uniVer": "x",
  *      "unixVer": "4.71",
- *      "unixUtsPlugin": 4.71"
+ *      "unixUtsPlugin": "4.71"
  *    }
  *   }
  * }
@@ -476,7 +479,7 @@ type OsTheme = 'dark' | 'light';
  *      "uniUtsPlugin": "4.71",
  *      "uniVer": "x",
  *      "unixVer": "4.71",
- *      "unixUtsPlugin": 4.71"
+ *      "unixUtsPlugin": "4.71"
  *    }
  *   }
  * }
@@ -491,6 +494,7 @@ interface OnOsThemeChangeCallbackResult {
 type OnOsThemeChangeCallback = (res: OnOsThemeChangeCallbackResult) => void;
 /**
  * 坚听系统主题变化
+ * @internal
  *
  * @param {OnOsThemeChangeCallback} callback 系统主题变化回调
  * @returns {number} 监听ID
@@ -511,7 +515,7 @@ type OnOsThemeChangeCallback = (res: OnOsThemeChangeCallbackResult) => void;
  *      "uniUtsPlugin": "4.71",
  *      "uniVer": "x",
  *      "unixVer": "4.71",
- *      "unixUtsPlugin": 4.71"
+ *      "unixUtsPlugin": "4.71"
  *    }
  *   }
  * }
@@ -519,6 +523,7 @@ type OnOsThemeChangeCallback = (res: OnOsThemeChangeCallbackResult) => void;
 declare function onOsThemeChange(callback: OnOsThemeChangeCallback): number;
 /**
  * 取消监听系统主题变化
+ * @internal
  *
  * @param {number} id 监听ID
  * @uniPlatform {
@@ -538,7 +543,7 @@ declare function onOsThemeChange(callback: OnOsThemeChangeCallback): number;
  *      "uniUtsPlugin": "4.71",
  *      "uniVer": "x",
  *      "unixVer": "4.71",
- *      "unixUtsPlugin": 4.71"
+ *      "unixUtsPlugin": "4.71"
  *    }
  *   }
  * }
@@ -569,4 +574,36 @@ declare function onHostThemeChange(callback: OnHostThemeChangeCallback): number;
  */
 declare function offHostThemeChange(id: number): void;
 
-export { convert2AbsFullPath, devicePX2px, exit, getAppTheme, getCurrentWindow, getOsTheme, getResourcePath, getUIAbilityContext, offAppThemeChange, offHostThemeChange, offOsThemeChange, onAppAbilityCreate, onAppAbilityNewWant, onAppAbilityShare, onAppAbilityWindowStageCreate, onAppThemeChange, onHostThemeChange, onOsThemeChange, requestSystemPermission, setAppTheme };
+/**
+ * colorWithString
+ * @description 将颜色字符串转换为鸿蒙平台对应的颜色值
+ * @param {string} colorString
+ * @return {string}
+ * @uniPlatform
+ * {
+ *   "app":{
+ *     "android":{
+ *       "osVer":"x",
+ *       "uniVer":"x",
+ *       "unixVer":"x"
+ *     },
+ *     "ios":{
+ *       "osVer":"x",
+ *       "uniVer":"x",
+ *       "unixVer":"x"
+ *     },
+ *    "harmony":{
+ *      "osVer":"3.0",
+ *      "uniVer":"5.21",
+ *      "uniUtsPlugin":"5.21",
+ *      "unixVer":"5.21",
+ *      "unixUtsPlugin":"5.21",
+ *      "unixVaporVer":"5.21",
+ *      "unixVaporUtsPlugin":"5.21"
+ *    }
+ *   }
+ * }
+ */
+declare function colorWithString(colorString: string): string;
+
+export { type AppTheme, type OnAppThemeChangeCallbackResult, appLifeCycle, appThemeChangeEmitter, colorWithString, convert2AbsFullPath, devicePX2px, exit, getAppId, getAppName, getAppTheme, getAppVersion, getCurrentWindow, getExtensionFromMimeType, getMimeTypeFromExtension, getOsTheme, getResourcePath, getUIAbilityContext, getUniCompilerVersion, getUniRuntimeVersion, getUserAgent, getWindowStage, isUniAppX, isUniMp, offAppThemeChange, offHostThemeChange, offOsThemeChange, onAppAbilityCreate, onAppAbilityNewWant, onAppAbilityShare, onAppAbilityWindowStageCreate, onAppThemeChange, onHostThemeChange, onOsThemeChange, requestSystemPermission, setAppTheme };

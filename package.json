@@ -4,7 +4,8 @@
   "private": true,
   "description": "Neovim-ready LSP server for uni-app x (.uts) based on the DCloud language services",
   "bin": {
-    "uts-ls": "./bin/uts-ls"
+    "uts-ls": "./bin/uts-ls",
+    "uts-ls-json": "./bin/uts-ls-json"
   },
   "scripts": {
     "start": "node server.js"

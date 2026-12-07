@@ -15,17 +15,14 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "x",
             "uniVer": "x",
             "unixVer": "x"
           },
           "ios": {
-            "osVer": "x",
             "uniVer": "x",
             "unixVer": "x"
           },
           "harmony": {
-            "osVer": "x",
             "uniVer": "x",
             "unixVer": "x"
           }
@@ -85,17 +82,14 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "x",
             "uniVer": "x",
             "unixVer": "x"
           },
           "ios": {
-            "osVer": "x",
             "uniVer": "x",
             "unixVer": "x"
           },
           "harmony": {
-            "osVer": "x",
             "uniVer": "x",
             "unixVer": "x"
           }
@@ -152,17 +146,14 @@
   "uniPlatform": {
     "app": {
       "android": {
-        "osVer": "x",
         "uniVer": "x",
         "unixVer": "x"
       },
       "ios": {
-        "osVer": "x",
         "uniVer": "x",
         "unixVer": "x"
       },
       "harmony": {
-        "osVer": "x",
         "uniVer": "x",
         "unixVer": "x"
       }

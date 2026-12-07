@@ -1,18 +1,16 @@
 interface IJSONStringify {
   /**
    * 支持开发者自定义class序列化结果，此函数的返回值就是实现了此接口的class的序列化返回值
-   * @tutorial https://uniapp.dcloud.net.cn/uts/buildin-object-api/JSON.html#parse
+   * @tutorial https://doc.dcloud.net.cn/uni-app-x/uts/buildin-object-api/json.html#parse
      @uniPlatform {
         "app": {
             "android": {
-               "osVer": "5.0",
                "uniVer": "x",
                "unixVer": "4.53",
                "uniUtsPlugin": "4.53",
                "unixUtsPlugin": "4.53"
             },
             "ios": {
-               "osVer": "x",
                "uniVer": "x",
                "uniUtsPlugin": "x",
                "unixVer": "x",
@@ -37,21 +35,18 @@ interface JSON {
      @param_uniPlatform reviver {
        "app": {
          "android": {
-           "osVer": "x",
            "uniVer": "x",
            "unixVer": "x",
            "uniUtsPlugin": "x",
            "unixUtsPlugin": "x"
          },
          "ios": {
-           "osVer": "x",
            "uniVer": "x",
            "uniUtsPlugin": "x",
            "unixVer": "x",
            "unixUtsPlugin": "x"
          },
          "harmony": {
-           "osVer": "x",
            "uniVer": "x",
            "unixVer": "x"
          }
@@ -65,21 +60,18 @@ interface JSON {
      @param_uniPlatform ignoreError {
        "app": {
          "android": {
-           "osVer": "5.0",
            "uniVer": "x",
            "unixVer": "4.41",
            "uniUtsPlugin": "4.41",
            "unixUtsPlugin": "4.41"
          },
          "ios": {
-           "osVer": "x",
            "uniVer": "x",
            "uniUtsPlugin": "x",
            "unixVer": "x",
            "unixUtsPlugin": "x"
          },
          "harmony": {
-           "osVer": "√",
            "uniVer": "√",
            "unixVer": "√"
          }
@@ -90,25 +82,22 @@ interface JSON {
        }
      }
      @return 返回一个any 或者 null
-     @tutorial https://uniapp.dcloud.net.cn/uts/buildin-object-api/JSON.html#parse
+     @tutorial https://doc.dcloud.net.cn/uni-app-x/uts/buildin-object-api/json.html#parse
      @uniPlatform {
         "app": {
             "android": {
-               "osVer": "5.0",
                "uniVer": "√",
                "unixVer": "3.90",
                "uniUtsPlugin": "√",
                "unixUtsPlugin": "3.90"
             },
             "ios": {
-               "osVer": "12.0",
                "uniVer": "√",
                "uniUtsPlugin": "√",
                "unixVer": "4.11",
                "unixUtsPlugin": "4.11"
             },
             "harmony": {
-                "osVer": "5.0.0",
                 "uniVer": "√",
                 "uniUtsPlugin": "√",
                 "unixVer": "4.61"
@@ -138,20 +127,17 @@ interface JSON {
      @param_uniPlatform ignoreError {
        "app": {
          "android": {
-           "osVer": "5.0",
            "uniVer": "x",
            "unixVer": "4.41",
            "uniUtsPlugin": "4.41",
            "unixUtsPlugin": "4.41"
          },
          "ios": {
-           "osVer": "x",
            "uniVer": "x",
            "unixVer": "x",
            "unixUtsPlugin": "x"
          },
         "harmony": {
-            "osVer": "5.0.0",
             "uniVer": "√",
             "uniUtsPlugin": "√",
             "unixVer": "4.61"
@@ -164,27 +150,24 @@ interface JSON {
        }
      }
      @return 返回一个T类型的值或者对象 或者 null
-     @tutorial https://uniapp.dcloud.net.cn/uts/buildin-object-api/JSON.html#parse<T>
+     @tutorial https://doc.dcloud.net.cn/uni-app-x/uts/buildin-object-api/json.html#parse<T>
      @inline
      @reified
      @uniPlatform {
         "app": {
             "android": {
-               "osVer": "5.0",
                "uniVer": "√",
                "unixVer": "3.90",
                "uniUtsPlugin": "3.90",
                "unixUtsPlugin": "3.90"
             },
             "ios": {
-               "osVer": "12.0",
                "uniVer": "3.9+",
                "uniUtsPlugin": "3.9+",
                "unixVer": "4.11",
                "unixUtsPlugin": "4.11"
             },
             "harmony": {
-                "osVer": "5.0.0",
                 "uniVer": "√",
                 "uniUtsPlugin": "√",
                 "unixVer": "4.61"
@@ -211,28 +194,25 @@ interface JSON {
      JSON.parseObject() 方法用来解析 JSON 字符串，构造由字符串描述的对象。
      如果输入的是一个合法的json对象，返回一个对应的UTSJSONObject，如果是json array 或者其他格式的字符串返回null
      @param text 要被解析成 JavaScript 值的字符串
-     @return 返回一个UTSJSONObjet 或者 null
-     @tutorial https://uniapp.dcloud.net.cn/uts/buildin-object-api/JSON.html#parseObject
+     @return 返回一个UTSJSONObject 或者 null
+     @tutorial https://doc.dcloud.net.cn/uni-app-x/uts/buildin-object-api/json.html#parseobject
      @inline
      @reified
      @uniPlatform {
         "app": {
             "android": {
-               "osVer": "5.0",
                "uniVer": "√",
                "unixVer": "3.90",
                "uniUtsPlugin": "3.90",
                "unixUtsPlugin": "3.90"
             },
             "ios": {
-               "osVer": "12.0",
                "uniVer": "√",
                "uniUtsPlugin": "√",
                "unixVer": "4.11",
                "unixUtsPlugin": "4.11"
             },
             "harmony": {
-                "osVer": "5.0.0",
                 "uniVer": "√",
                 "uniUtsPlugin": "√",
                 "unixVer": "4.61"
@@ -255,27 +235,24 @@ interface JSON {
      如果输入的是一个合法的json对象，返回一个对应的T对象，如果是json array 或者其他格式的字符串返回null
      @param text 要被解析成 JavaScript 值的字符串
      @return 返回一个T类型对象 或者 null
-     @tutorial https://uniapp.dcloud.net.cn/uts/buildin-object-api/JSON.html#parseObject<T>
+     @tutorial https://doc.dcloud.net.cn/uni-app-x/uts/buildin-object-api/json.html#parseobject<T>
      @inline
      @reified
      @uniPlatform {
         "app": {
             "android": {
-               "osVer": "5.0",
                "uniVer": "√",
                "unixVer": "3.90",
                "uniUtsPlugin": "3.90",
                "unixUtsPlugin": "3.90"
             },
             "ios": {
-               "osVer": "12.0",
                "uniVer": "3.9+",
                "uniUtsPlugin": "3.9+",
                "unixVer": "4.11",
                "unixUtsPlugin": "4.11"
             },
             "harmony": {
-                "osVer": "5.0.0",
                 "uniVer": "√",
                 "uniUtsPlugin": "√",
                 "unixVer": "4.61"
@@ -296,25 +273,22 @@ interface JSON {
      如果输入的是一个合法的json数组，返回一个对应的Array，如果是json object 或者其他格式的字符串返回null
      @param text 要被解析成 JavaScript 值的字符串
      @return 返回一个Array 或者 null
-     @tutorial https://uniapp.dcloud.net.cn/uts/buildin-object-api/JSON.html#parseArray
+     @tutorial https://doc.dcloud.net.cn/uni-app-x/uts/buildin-object-api/json.html#parsearray
      @uniPlatform {
         "app": {
             "android": {
-               "osVer": "5.0",
                "uniVer": "√",
                "unixVer": "3.90",
                "uniUtsPlugin": "3.90",
                "unixUtsPlugin": "3.90"
             },
             "ios": {
-               "osVer": "12.0",
                "uniVer": "√",
                "uniUtsPlugin": "√",
                "unixVer": "4.11",
                "unixUtsPlugin": "4.11"
             },
             "harmony": {
-                "osVer": "5.0.0",
                 "uniVer": "√",
                 "uniUtsPlugin": "√",
                 "unixVer": "4.61"
@@ -334,27 +308,24 @@ interface JSON {
      如果输入的是一个合法的json数组，返回一个对应的Array，如果是json object 或者其他格式的字符串返回null
      @param text 要被解析成 JavaScript 值的字符串
      @return 返回一个Array 或者 null
-     @tutorial https://uniapp.dcloud.net.cn/uts/buildin-object-api/JSON.html#parseArray<T>
+     @tutorial https://doc.dcloud.net.cn/uni-app-x/uts/buildin-object-api/json.html#parsearray<T>
      @inline
      @reified
      @uniPlatform {
         "app": {
             "android": {
-               "osVer": "5.0",
                "uniVer": "√",
                "unixVer": "3.90",
                "uniUtsPlugin": "3.90",
                "unixUtsPlugin": "3.90"
             },
             "ios": {
-               "osVer": "12.0",
                "uniVer": "√",
                "uniUtsPlugin": "√",
                "unixVer": "4.11",
                "unixUtsPlugin": "4.11"
             },
             "harmony": {
-                "osVer": "5.0.0",
                 "uniVer": "√",
                 "uniUtsPlugin": "√",
                 "unixVer": "4.61"
@@ -377,21 +348,18 @@ interface JSON {
      @param_uniPlatform replacer {
       "app": {
         "android": {
-            "osVer": "5.0",
             "uniVer": "√",
             "unixVer": "4.25",
             "uniUtsPlugin": "√",
             "unixUtsPlugin": "4.25"
          },
         "ios": {
-          "osVer": "12.0",
           "uniVer": "√",
           "unixVer": "4.11",
           "uniUtsPlugin": "x",
           "unixUtsPlugin": "x"
         },
             "harmony": {
-                "osVer": "5.0.0",
                 "uniVer": "√",
                 "uniUtsPlugin": "√",
                 "unixVer": "4.61"
@@ -414,21 +382,18 @@ interface JSON {
      @param_uniPlatform space {
       "app": {
         "android": {
-          "osVer": "5.0",
           "uniVer": "√",
           "unixVer": "4.25",
           "uniUtsPlugin": "√",
           "unixUtsPlugin": "4.25"
          },
         "ios": {
-          "osVer": "12.0",
           "uniVer": "√",
           "unixVer": "4.11",
           "uniUtsPlugin": "x",
           "unixUtsPlugin": "x"
         },
             "harmony": {
-                "osVer": "5.0.0",
                 "uniVer": "√",
                 "uniUtsPlugin": "√",
                 "unixVer": "4.61"
@@ -447,25 +412,22 @@ interface JSON {
         "unixVer": "4.25"
       }
      }
-     @tutorial https://uniapp.dcloud.net.cn/uts/buildin-object-api/JSON.html#stringify
+     @tutorial https://doc.dcloud.net.cn/uni-app-x/uts/buildin-object-api/json.html#stringify
      @uniPlatform {
         "app": {
             "android": {
-               "osVer": "5.0",
                "uniVer": "√",
                "unixVer": "3.90",
                "uniUtsPlugin": "√",
                "unixUtsPlugin": "3.90"
             },
             "ios": {
-               "osVer": "12.0",
                "uniVer": "√",
                "uniUtsPlugin": "√",
                "unixVer": "4.11",
                "unixUtsPlugin": "4.11"
             },
             "harmony": {
-                "osVer": "5.0.0",
                 "uniVer": "√",
                 "uniUtsPlugin": "√",
                 "unixVer": "4.61"

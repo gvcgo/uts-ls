@@ -25,19 +25,19 @@
       "uniPlatform": {
         "app": {
           "android": {
-            "osVer": "5.0",
             "uniVer": "x",
-            "unixVer": "3.98"
+            "unixVer": "3.98",
+            "unixVaporVer": "x"
           },
           "ios": {
-            "osVer": "12.0",
             "uniVer": "x",
-            "unixVer": "4.11"
+            "unixVer": "4.11",
+            "unixVaporVer": "x"
           },
           "harmony": {
-            "osVer": "3.0",
             "uniVer": "x",
-            "unixVer": "x"
+            "unixVer": "x",
+            "unixVaporVer": "x"
           }
         },
         "mp": {
@@ -95,6 +95,25 @@
         0,
         0
       ]
+    },
+    {
+      "name": "offset-top",
+      "description": "*(number)*\n吸顶时与顶部的距(px)",
+      "type": "number",
+      "uniPlatform": {
+        "mp": {
+          "weixin": {
+            "hostVer": "2.29.0+",
+            "uniVer": "x",
+            "unixVer": "x"
+          },
+          "alipay": {
+            "hostVer": "x",
+            "uniVer": "x",
+            "unixVer": "x"
+          }
+        }
+      }
     }
   ],
   "parentTags": [
@@ -107,19 +126,18 @@
   "uniPlatform": {
     "app": {
       "android": {
-        "osVer": "5.0",
         "uniVer": "x",
         "unixVer": "3.93"
       },
       "ios": {
-        "osVer": "12.0",
         "uniVer": "x",
-        "unixVer": "4.11"
+        "unixVer": "4.11",
+        "unixVaporVer": "5.11"
       },
       "harmony": {
-        "osVer": "5.0.5",
         "uniVer": "x",
-        "unixVer": "4.71"
+        "unixVer": "4.71",
+        "unixVaporVer": "5.08"
       }
     },
     "web": {

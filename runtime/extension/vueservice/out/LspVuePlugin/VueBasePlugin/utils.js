@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.insertUniPlatForm=void 0;const utils_1=require("../../../../utils");function insertUniPlatForm(i,t,s){const e=new utils_1.UniPlatFormParser(i);e._isUniAppx=t.isUniAppX,e._isUniAppXDom2=t.isUniAppXDom2,s.push(e.getHtml())}exports.insertUniPlatForm=insertUniPlatForm;

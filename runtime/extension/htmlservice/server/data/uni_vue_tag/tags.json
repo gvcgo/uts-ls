@@ -11,6 +11,14 @@
       "hover-stay-time"
     ]
   },
+  "glass-effect-view": {
+    "description": "玻璃效果视图容器",
+    "attributes": [
+      "glass-style",
+      "interactive",
+      "tint-color"
+    ]
+  },
   "scroll-view": {
     "description": "可滚动视图区域",
     "attributes": [
@@ -37,6 +45,20 @@
       "min-height",
       "max-height",
       "orientation"
+    ]
+  },
+  "page-container": {
+    "description": "页面容器组件",
+    "attributes": [
+      "show",
+      "duration",
+      "z-index",
+      "overlay",
+      "position",
+      "round",
+      "close-on-slide-down",
+      "overlay-style",
+      "custom-style"
     ]
   },
   "swiper": {

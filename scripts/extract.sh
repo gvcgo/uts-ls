@@ -90,4 +90,8 @@ fi
 mkdir -p "$ROOT/.data/hx/HBuilder X/newIndexDb"
 mkdir -p "$ROOT/.data/hx/HBuilder X/indexdb"
 
+if [ ! -f "$ROOT/runtime/extension/jsonservice/out/server/server.js" ]; then
+  echo "warning: extracted package has no jsonservice; bin/uts-ls-json requires the HBuilderV runtime" >&2
+fi
+
 echo "extracted to $ROOT/runtime/extension"

@@ -1,6 +1,0 @@
-export enum Type {
-    SUBSTITUTE_HANDLING,
-    DIALECT_HANDLING,
-    CAPITALIZATION,
-    DISPLAY_LENGTH,
-}

@@ -36,6 +36,12 @@ declare namespace string {
   interface ColorString extends String {}
 
   /**
+   * @description CSS属性和属性值的组合字符串
+   * @module dom
+   */
+  interface CSSString extends String {}
+
+  /**
    * @description 提示common模块 以及js文件路径
    * @module vue
    */
@@ -204,19 +210,19 @@ declare namespace string {
   interface ScriptImportURIString extends String {}
 
   /**
-   * @description css文件可以引用的文件的文件路径, 后缀为`[".css"]`的文件路径 例: `@import url('xxx.css')`
+   * @description css 文件可引用的文件路径，文件后缀为 `.css`。例如：`@import url('xxx.css')`
    * @module uri
    */
   interface CssImportURIString extends String {}
 
   /**
-   * @description scss文件可以引用的文件的文件路径, 后缀为`[".scss", ".css"]`的文件路径, 例: `@import 'xxx.scss'`
+   * @description scss 文件可引用的文件路径，文件后缀为 `.scss` 或 `.css`。例如：`@import 'xxx.scss'`
    * @module uri
    */
   interface ScssImportURIString extends String {}
 
   /**
-   * @description less文件可以引用的文件的文件路径, 后缀为`[".less", ".css"]`的文件路径, 例: `@import 'xxx.less'`
+   * @description less 文件可引用的文件路径，文件后缀为 `.less` 或 `.css`。例如：`@import 'xxx.less'`
    * @module uri
    */
   interface LessImportURIString extends String {}

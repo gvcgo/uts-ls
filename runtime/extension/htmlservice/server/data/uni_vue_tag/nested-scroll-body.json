@@ -1,27 +1,27 @@
 {
   "name": "nested-scroll-body",
   "attributes": [],
-  "type": "UniNestedScrollHeaderElement",
+  "type": "UniNestedScrollBodyElement",
   "description": {
-    "value": " scroll-view 嵌套模式场景中属于嵌套内层 scroll-view 的父节点，仅支持作为 <scroll-view type='nested'> 嵌套模式的直接子节点。不支持复数子节点，渲染时会取其第一个子节点来渲染",
+    "value": " scroll-view 嵌套模式场景中属于嵌套内层 scroll-view 的父节点，仅支持作为 <scroll-view type='nested'\\> 嵌套模式的直接子节点。不支持复数子节点，渲染时会取其第一个子节点来渲染",
     "kind": "markdown"
   },
   "uniPlatform": {
     "app": {
       "android": {
-        "osVer": "5.0",
         "uniVer": "x",
-        "unixVer": "4.11"
+        "unixVer": "4.11",
+        "unixVaporVer": "5.21"
       },
       "ios": {
-        "osVer": "12.0",
         "uniVer": "x",
-        "unixVer": "4.11"
+        "unixVer": "4.11",
+        "unixVaporVer": "5.11"
       },
       "harmony": {
-        "osVer": "x",
         "uniVer": "x",
-        "unixVer": "4.61"
+        "unixVer": "4.61",
+        "unixVaporVer": "5.0"
       }
     },
     "mp": {
@@ -32,8 +32,8 @@
         "unixVer": "x"
       },
       "alipay": {
-        "hostVer": "√",
-        "uniVer": "√",
+        "hostVer": "x",
+        "uniVer": "x",
         "unixVer": "x"
       },
       "baidu": {

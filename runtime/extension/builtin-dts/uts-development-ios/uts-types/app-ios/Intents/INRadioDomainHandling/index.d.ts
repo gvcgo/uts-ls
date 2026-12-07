@@ -1,2 +1,0 @@
-export interface INRadioDomainHandling<INRadioDomainHandling> extends INSetRadioStationIntentHandling, NSObjectProtocol{
-}
