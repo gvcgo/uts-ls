@@ -57,7 +57,7 @@ const extraArgs = [
   "--indexServerPipeName", indexPipe,
   "--indexServerType", isSyntaxServer ? "syntax" : "main",
   "--vscodeEnvAppData", process.env.UTS_LS_APPDATA || path.join(ROOT, ".data", "hx"),
-  "--appVersion", "5.38.2026113003",
+  "--appVersion", "5.39.2026120809",
   "--clientProcessId", String(process.ppid)
 ];
 process.argv.push(...extraArgs);
