@@ -14,7 +14,7 @@ bun install          # 或 npm install
 ```
 
 `runtime/` 已随仓库提供，克隆后即可使用。当前 `runtime/extension` 取自
-HBuilderV 5.38 内置的 `hbuilderx-language-services`，比 Open VSX 发布的
+HBuilderV 5.39 内置的 `hbuilderx-language-services`，比 Open VSX 发布的
 4.87.0 新。
 
 如需从 Open VSX 更新 DCloud 语言服务：
